@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P00452",
+    "evidence": "E. coli ribonucleoside-diphosphate reductase 1 subunit alpha (NrdA/NrdE counterpart), forms active R1R2 complex with the beta subunit NrdB; directly catalyzes EC 1.17.4.1 reduction of ribonucleotides."
+  },
+  {
+    "uniprot_id": "P39452",
+    "evidence": "E. coli ribonucleoside-diphosphate reductase 2 subunit alpha (NrdE), class Ib RNR catalytic subunit performing EC 1.17.4.1 activity, functional homolog within the NrdB-related system."
+  },
+  {
+    "uniprot_id": "P37146",
+    "evidence": "E. coli ribonucleoside-diphosphate reductase 2 subunit beta (NrdF), class Ib tyrosyl-radical/Mn beta subunit homologous to NrdB, partners catalytic alpha for EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Human ribonucleoside-diphosphate reductase large subunit (RRM1), eukaryotic ortholog of the catalytic alpha subunit; couples with R2 to perform EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Human ribonucleoside-diphosphate reductase subunit M2 (RRM2), tyrosyl-radical diiron beta subunit, direct functional ortholog of NrdB providing the radical for EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "Q7LG56",
+    "evidence": "Yeast (S. cerevisiae) ribonucleotide reductase small subunit RNR2, diiron tyrosyl-radical beta subunit homologous to NrdB, essential for EC 1.17.4.1 catalysis."
+  },
+  {
+    "uniprot_id": "P21524",
+    "evidence": "Yeast ribonucleotide reductase large subunit RNR1, catalytic alpha subunit performing EC 1.17.4.1, functional partner of the NrdB-like small subunit."
+  },
+  {
+    "uniprot_id": "P50620",
+    "evidence": "Yeast ribonucleotide reductase small subunit RNR4, NrdB-homologous beta subunit forming the active radical-generating heterodimer for EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P69924",
+    "evidence": "E. coli aerobic ribonucleoside-triphosphate reductase / NrdD-associated activase context; class I RNR family member functionally linked to NrdB-type ribonucleotide reduction (EC 1.17.4.x)."
+  },
+  {
+    "uniprot_id": "P0A772",
+    "evidence": "E. coli NrdH-redoxin associated with class Ib RNR (NrdEF) system, functionally coupled to NrdB-like beta subunit activity supporting EC 1.17.4.1 turnover."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q13907",
+    "evidence": "Human IDI1 (Isopentenyl-diphosphate delta-isomerase 1). This is the direct human ortholog of the query P15496 (plant IDI). It catalyzes the identical reaction (EC 5.3.3.2), interconverting isopentenyl diphosphate (IPP) and dimethylallyl diphosphate (DMAPP) in the mevalonate pathway, and shares high sequence similarity."
+  },
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Human IDI2 (Isopentenyl-diphosphate delta-isomerase 2). A peroxisomally localized paralog of IDI1 with confirmed EC 5.3.3.2 activity. It is functionally redundant to IDI1 in IPP/DMAPP isomerization, providing an alternative route for DMAPP supply."
+  },
+  {
+    "uniprot_id": "Q46822",
+    "evidence": "E. coli Idi (Isopentenyl-diphosphate delta-isomerase). The bacterial type I IPP isomerase. It catalyzes the same essential step in isoprenoid biosynthesis via the mevalonate pathway, using a protonation/deprotonation mechanism, and is structurally homologous to eukaryotic IDIs."
+  },
+  {
+    "uniprot_id": "O35586",
+    "evidence": "Mouse Idi1 (Isopentenyl-diphosphate delta-isomerase 1). The murine ortholog of human IDI1, possessing confirmed EC 5.3.3.2 activity. It is essential for cholesterol and isoprenoid biosynthesis, demonstrating functional conservation across mammals."
+  },
+  {
+    "uniprot_id": "Q10132",
+    "evidence": "S. pombe Idi1 (Isopentenyl-diphosphate delta-isomerase). Fission yeast IDI with characterized EC 5.3.3.2 activity. It is functionally linked to the ergosterol pathway, and its deletion causes IPP accumulation and DMAPP auxotrophy, identical to the function of P15496."
+  },
+  {
+    "uniprot_id": "P15496",
+    "evidence": "The query itself, C. roseus IDI (Isopentenyl-diphosphate delta-isomerase). It is the canonical plant type I IPP isomerase, providing the baseline for EC 5.3.3.2 activity and serving as the reference for functional relatedness in terpenoid indole alkaloid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q39472",
+    "evidence": "A. thaliana IDI1 (Isopentenyl-diphosphate delta-isomerase 1). The major Arabidopsis IDI isoform with confirmed EC 5.3.3.2 activity. It is functionally related to P15496 as the primary isomerase supplying DMAPP for both cytosolic and plastidial isoprenoid biosynthesis in plants."
+  },
+  {
+    "uniprot_id": "Q9FKK7",
+    "evidence": "A. thaliana IDI2 (Isopentenyl-diphosphate delta-isomerase 2). A second functional IPP isomerase in Arabidopsis. It complements IDI1 mutants and possesses EC 5.3.3.2 activity, playing a specific role in plastidial tocopherol and carotenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q8L5Z0",
+    "evidence": "O. sativa IDI (Isopentenyl-diphosphate delta-isomerase). Rice IPP isomerase with demonstrated EC 5.3.3.2 activity. It is functionally related to P15496 in the context of plant terpenoid metabolism, including gibberellin and chlorophyll side-chain biosynthesis."
+  },
+  {
+    "uniprot_id": "P58044",
+    "evidence": "S. cerevisiae IDI1 (Isopentenyl-diphosphate delta-isomerase). The sole IPP isomerase in budding yeast, essential for viability. It catalyzes the EC 5.3.3.2 reaction in the mevalonate pathway, providing the activated C5 units for ergosterol and prenyl-protein biosynthesis."
+  }
+]

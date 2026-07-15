@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q07353",
+    "evidence": "Flavanone 3-hydroxylase (F3H) from Petunia hybrida; 2-oxoglutarate-dependent dioxygenase (EC 1.14.11.9) catalyzing hydroxylation of flavanones to dihydroflavonols, directly orthologous function to query."
+  },
+  {
+    "uniprot_id": "Q9SBP9",
+    "evidence": "Naringenin 3-dioxygenase (F3H) from Citrus; same EC 1.14.11.9 activity, conserved Fe(II)/2OG dioxygenase domain."
+  },
+  {
+    "uniprot_id": "P41090",
+    "evidence": "Flavanone 3-hydroxylase from Malus domestica (apple); catalyzes formation of dihydroflavonols, functionally identical to F3H."
+  },
+  {
+    "uniprot_id": "Q9ZWQ9",
+    "evidence": "Flavanone 3-hydroxylase from Arabidopsis thaliana (TT6); 2OG-Fe(II) oxygenase superfamily, EC 1.14.11.9, key flavonoid biosynthesis enzyme."
+  },
+  {
+    "uniprot_id": "P51091",
+    "evidence": "Flavanone 3-hydroxylase from Zea mays; classic monocot F3H, conserved His-X-Asp-X-His iron-binding motif."
+  },
+  {
+    "uniprot_id": "Q43224",
+    "evidence": "Naringenin,2-oxoglutarate 3-dioxygenase from Hordeum vulgare (barley); EC 1.14.11.9 with strong sequence homology to query F3H."
+  },
+  {
+    "uniprot_id": "P51092",
+    "evidence": "Flavanone 3-hydroxylase from Antirrhinum majus; functionally characterized 2OG dioxygenase in anthocyanin pathway."
+  },
+  {
+    "uniprot_id": "O04395",
+    "evidence": "Flavanone 3-hydroxylase from Vitis vinifera; produces dihydroflavonols, member of plant 2OG oxygenase family related to F3H."
+  },
+  {
+    "uniprot_id": "Q96323",
+    "evidence": "Flavanone 3-hydroxylase from Solanum tuberosum; conserved DIOX_N and 2OG-FeII_Oxy domains, EC 1.14.11.9 activity."
+  },
+  {
+    "uniprot_id": "Q9FYW1",
+    "evidence": "Flavanone 3-hydroxylase from Glycine max; soybean F3H catalyzing 3-hydroxylation of flavanones, high homology to query enzyme."
+  }
+]

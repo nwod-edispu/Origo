@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q14376",
+    "evidence": "Human GALE; UniProt-reviewed UDP-galactose/UDP-glucose 4-epimerase annotated with EC 5.1.3.2; canonical NAD-dependent SDR epimerase orthologous to fungal/plant UGE."
+  },
+  {
+    "uniprot_id": "P09147",
+    "evidence": "Escherichia coli GalE; experimentally characterized UDP-glucose 4-epimerase, EC 5.1.3.2; bacterial benchmark homolog of UGE/GALE enzymes."
+  },
+  {
+    "uniprot_id": "P04397",
+    "evidence": "Saccharomyces cerevisiae GAL10; contains the UDP-glucose 4-epimerase activity in the galactose pathway; strong fungal functional homolog of Schizosaccharomyces UGE Q9Y7X5."
+  },
+  {
+    "uniprot_id": "Q9LZ56",
+    "evidence": "Arabidopsis thaliana UGE-family protein; annotated UDP-glucose 4-epimerase with EC 5.1.3.2-like activity; plant UGE ortholog involved in UDP-galactose supply."
+  },
+  {
+    "uniprot_id": "Q9S9U6",
+    "evidence": "Arabidopsis thaliana UGE-family member; annotated as UDP-glucose 4-epimerase/UDP-galactose 4-epimerase; conserved SDR catalytic/NAD-binding features."
+  },
+  {
+    "uniprot_id": "Q9C5C9",
+    "evidence": "Arabidopsis UGE isoform; functionally assigned to UDP-glucose ⇄ UDP-galactose epimerization; close paralog within the plant UGE clade."
+  },
+  {
+    "uniprot_id": "Q9C5I1",
+    "evidence": "Arabidopsis UGE4/MUR4; implicated in cell-wall galactose metabolism and annotated as UDP-glucose 4-epimerase, EC 5.1.3.2-like."
+  },
+  {
+    "uniprot_id": "Q9M0Y8",
+    "evidence": "Arabidopsis UGE5; UGE/GALE-family sugar-nucleotide 4-epimerase; predicted/annotated to catalyze UDP-glucose–UDP-galactose interconversion."
+  },
+  {
+    "uniprot_id": "P0A1C3",
+    "evidence": "Salmonella enterica GalE; close bacterial GalE ortholog of E. coli UDP-glucose 4-epimerase with conserved active-site SDR residues and galactose-pathway role."
+  },
+  {
+    "uniprot_id": "P39579",
+    "evidence": "Bacillus subtilis GalE-like protein; annotated UDP-glucose 4-epimerase in galactose/sugar-nucleotide metabolism; conserved UGE/GALE fold and catalytic motif."
+  }
+]

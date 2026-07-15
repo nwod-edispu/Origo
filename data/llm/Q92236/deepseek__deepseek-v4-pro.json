@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human geranylgeranyl pyrophosphate synthase (GGPS1), direct ortholog of mouse GGPPS (Q92236), catalyzes the same reaction (EC 2.5.1.29) and shares high sequence identity and conserved aspartate-rich motifs."
+  },
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl pyrophosphate synthase (FDPS), a closely related trans-prenyltransferase that catalyzes farnesyl diphosphate formation (EC 2.5.1.10), shares structural homology and conserved DDXXD motifs with GGPPS."
+  },
+  {
+    "uniprot_id": "P38137",
+    "evidence": "Saccharomyces cerevisiae geranylgeranyl diphosphate synthase (BTS1), functionally equivalent to mouse GGPPS, catalyzes geranylgeranyl diphosphate synthesis and is essential for protein geranylgeranylation."
+  },
+  {
+    "uniprot_id": "P08524",
+    "evidence": "Saccharomyces cerevisiae farnesyl diphosphate synthase (ERG20), a prenyltransferase that produces farnesyl diphosphate, shares sequence similarity and the same catalytic mechanism as GGPPS."
+  },
+  {
+    "uniprot_id": "P0AD57",
+    "evidence": "Escherichia coli farnesyl diphosphate synthase (ispA), a bacterial trans-prenyltransferase with conserved active site residues, catalyzes condensation reactions analogous to GGPPS."
+  },
+  {
+    "uniprot_id": "Q9SXZ5",
+    "evidence": "Arabidopsis thaliana geranylgeranyl pyrophosphate synthase 1 (GGPPS1), a plant ortholog of mouse GGPPS, catalyzes geranylgeranyl diphosphate formation and shares significant sequence identity."
+  },
+  {
+    "uniprot_id": "Q9FXR7",
+    "evidence": "Arabidopsis thaliana geranyl diphosphate synthase small subunit 1 (GPPS.SSU1), homologous to GGPPS, forms a heterodimer with a large subunit to catalyze EC 2.5.1.1 activity, demonstrating functional relatedness."
+  },
+  {
+    "uniprot_id": "Q920E5",
+    "evidence": "Mus musculus farnesyl diphosphate synthase (Fdps), the mouse paralog of GGPPS, catalyzes farnesyl diphosphate synthesis and shares a common evolutionary origin and conserved prenyltransferase domain."
+  },
+  {
+    "uniprot_id": "P9WKH5",
+    "evidence": "Mycobacterium tuberculosis geranylgeranyl diphosphate synthase (Rv0562), a bacterial GGPPS that produces geranylgeranyl diphosphate, structurally and functionally similar to mouse GGPPS."
+  },
+  {
+    "uniprot_id": "Q09152",
+    "evidence": "Arabidopsis thaliana farnesyl diphosphate synthase 1 (FPS1), a plant prenyltransferase that synthesizes farnesyl diphosphate, closely related to GGPPS in sequence and catalytic mechanism."
+  }
+]

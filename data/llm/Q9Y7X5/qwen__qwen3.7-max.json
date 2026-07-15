@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P09147",
+    "evidence": "Classic bacterial ortholog; extensively studied structural model for EC 5.1.3.2 activity, sharing the conserved NAD+ binding Rossmann fold and catalytic tyrosine with human GALE (Q9Y7X5)."
+  },
+  {
+    "uniprot_id": "P09368",
+    "evidence": "Primary yeast ortholog; essential for galactose metabolism via the Leloir pathway and exhibits strict UDP-glucose 4-epimerase activity highly homologous to the human enzyme."
+  },
+  {
+    "uniprot_id": "Q9LX68",
+    "evidence": "Plant ortholog; functions in cell wall biosynthesis by providing UDP-galactose, sharing the characteristic short-chain dehydrogenase/reductase (SDR) fold required for EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9S7Q3",
+    "evidence": "Plant paralog of UGE1; functionally redundant in UDP-galactose production for glycosylation pathways, maintaining high sequence identity in the active site with human GALE."
+  },
+  {
+    "uniprot_id": "Q9M0A4",
+    "evidence": "Arabidopsis epimerase isoform; specifically expressed in certain tissues to supply UDP-galactose, possessing the conserved catalytic machinery (Tyr-X-X-X-Lys motif) typical of EC 5.1.3.2 enzymes."
+  },
+  {
+    "uniprot_id": "Q9FK22",
+    "evidence": "Functionally related plant epimerase; known to complement yeast gal10 mutants, confirming its direct EC 5.1.3.2 activity and functional equivalence to human GALE."
+  },
+  {
+    "uniprot_id": "Q8L7G8",
+    "evidence": "Fifth Arabidopsis UGE isoform; involved in pollen tube growth and cell wall formation, retaining the essential NAD+ cofactor binding residues characteristic of the GALE family."
+  },
+  {
+    "uniprot_id": "Q9DCW0",
+    "evidence": "Direct mammalian ortholog to human GALE; shares >90% sequence identity, identical tissue expression patterns, and identical EC 5.1.3.2 kinetic parameters."
+  },
+  {
+    "uniprot_id": "Q59P85",
+    "evidence": "Fungal ortholog; critical for cell wall galactomannan synthesis, possessing the conserved SDR fold and EC 5.1.3.2 catalytic mechanism homologous to human GALE."
+  },
+  {
+    "uniprot_id": "P45322",
+    "evidence": "Gram-negative bacterial ortholog; vital for lipopolysaccharide biosynthesis, exhibiting high structural similarity in the active site and identical EC 5.1.3.2 epimerization chemistry to human GALE."
+  }
+]

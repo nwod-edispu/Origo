@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q42524",
+    "evidence": "4-coumarate-CoA ligase 1 from Arabidopsis thaliana (4CL1), EC 6.2.1.12, catalyzes formation of hydroxycinnamoyl-CoA thioesters in phenylpropanoid pathway; high sequence homology to Q9S725."
+  },
+  {
+    "uniprot_id": "Q9S777",
+    "evidence": "4-coumarate-CoA ligase 2 (4CL2) from Arabidopsis thaliana, EC 6.2.1.12, AMP-binding enzyme catalyzing CoA ligation of p-coumarate, functionally redundant with 4CL1."
+  },
+  {
+    "uniprot_id": "Q9LU25",
+    "evidence": "4-coumarate-CoA ligase-like protein from Arabidopsis, member of AMP-forming acyl-CoA synthetase family, activates hydroxycinnamic acids."
+  },
+  {
+    "uniprot_id": "P31687",
+    "evidence": "4-coumarate-CoA ligase from Petroselinum crispum (parsley), EC 6.2.1.12, classic phenylpropanoid 4CL involved in lignin/flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "O24145",
+    "evidence": "4-coumarate-CoA ligase from Nicotiana tabacum, EC 6.2.1.12, catalyzes ATP-dependent CoA ligation of 4-coumarate, related to Q9S725."
+  },
+  {
+    "uniprot_id": "Q8H6S9",
+    "evidence": "4-coumarate-CoA ligase from Oryza sativa, EC 6.2.1.12, conserved AMP-binding domain, monolignol biosynthesis enzyme."
+  },
+  {
+    "uniprot_id": "Q9SMT7",
+    "evidence": "4-coumarate-CoA ligase from Populus tremuloides, EC 6.2.1.12, key lignin biosynthesis enzyme with high homology to plant 4CLs."
+  },
+  {
+    "uniprot_id": "Q42558",
+    "evidence": "4-coumarate-CoA ligase from Glycine max (soybean), EC 6.2.1.12, activates p-coumaric and ferulic acids in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "P14912",
+    "evidence": "4-coumarate-CoA ligase from Solanum tuberosum, EC 6.2.1.12, classic CoA ligase forming hydroxycinnamoyl-CoA thioesters."
+  },
+  {
+    "uniprot_id": "Q9FXE8",
+    "evidence": "4-coumarate-CoA ligase 3 (4CL3) from Arabidopsis thaliana, EC 6.2.1.12, broad substrate specificity toward hydroxycinnamates, related isoform to Q9S725."
+  }
+]

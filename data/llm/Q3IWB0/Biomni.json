@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q1LRV9",
+    "evidence": "Tyrosine ammonia-lyase (EC 4.3.1.23) from Cupriavidus metallidurans; reviewed Swiss-Prot, protein-level evidence. Direct same-EC homolog of Q3IWB0. Catalyzes L-tyrosine -> (E)-4-coumarate + NH4+ (identical reaction). Experimentally shown to reject L-histidine and L-phenylalanine, confirming strict TAL specificity. TAL/TAM family, MIO-dependent."
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase (EC 4.3.1.25) from Rhodotorula toruloides (yeast); reviewed, protein-level evidence, 3 PDB structures (1T6J, 1T6P, 1Y2M). Explicitly catalyzes both L-phenylalanine -> cinnamate AND L-tyrosine -> (E)-4-coumarate + NH4+ 'with similar efficiencies'. PAL/histidase family, MIO-dependent. Best-characterized bifunctional PTAL."
+  },
+  {
+    "uniprot_id": "Q8VXG7",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase (EC 4.3.1.25) from Zea mays (maize); reviewed, protein-level evidence, gene PAL1. Explicitly catalyzes L-tyrosine -> (E)-4-coumarate + NH4+ with similar efficiency to Phe. This is the maize PAL with documented TAL activity first reported by Rosler et al. (1997). PAL/histidase family, MIO-dependent."
+  },
+  {
+    "uniprot_id": "P0DO55",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase 1 (EC 4.3.1.25) from Fritillaria unibracteata (plant); reviewed, protein-level evidence, gene PAL1. Catalytic activity explicitly includes L-tyrosine -> (E)-4-coumarate + NH4+. Experimentally characterized (PubMed:35643154). PAL/histidase family, MIO-dependent."
+  },
+  {
+    "uniprot_id": "Q8GMG0",
+    "evidence": "MIO-dependent tyrosine 2,3-aminomutase (EC 5.4.3.6) from Streptomyces globisporus; reviewed, protein-level evidence, 6 PDB structures (2OHY, 2QVE, 2RJR, 2RJS, 3KDY, 3KDZ). Catalytic activity includes L-tyrosine -> (E)-4-coumarate + NH4+ (TAL reaction). MIO-dependent deamination of L-tyrosine confirmed. TAL/TAM family, structurally characterized."
+  },
+  {
+    "uniprot_id": "Q0VZ68",
+    "evidence": "Tyrosine 2,3-aminomutase (EC 5.4.3.6) from Chondromyces crocatus; reviewed, protein-level evidence, gene cmdF. Has aminomutase and, to a lesser extent, ammonia-lyase activity. Catalytic activity includes L-tyrosine -> (E)-4-coumarate + NH4+ (TAL reaction). TAL/TAM family, MIO-dependent."
+  },
+  {
+    "uniprot_id": "B8ZV93",
+    "evidence": "Tyrosine 2,3-aminomutase (EC 5.4.3.6) from Myxococcus fulvus; reviewed, protein-level evidence, gene tam. Has aminomutase and ammonia-lyase activity on L-tyrosine. Catalytic activity includes L-tyrosine -> (E)-4-coumarate + NH4+ (TAL reaction). TAL/TAM family, MIO-dependent."
+  },
+  {
+    "uniprot_id": "B2J528",
+    "evidence": "Phenylalanine ammonia-lyase (EC 4.3.1.24) from Nostoc punctiforme (cyanobacterium); reviewed, protein-level evidence, PDB structure (2NYF). Bacterial PAL structurally characterized (Moffitt/Louie 2007), mechanistically closest bacterial homolog to TAL. PAL/histidase family, MIO-dependent. TAL/PAL specificities interconvertible (H89F in Q3IWB0) supports TAL-like capacity."
+  },
+  {
+    "uniprot_id": "Q3M5Z3",
+    "evidence": "Phenylalanine ammonia-lyase (EC 4.3.1.24) from Trichormus variabilis (cyanobacterium); reviewed, protein-level evidence, 3 PDB structures (2NYN, 3CZO, 5LTM). Structurally characterized bacterial PAL with kinetic data (Km Phe 60 uM). PAL/histidase family, MIO-dependent. Same mechanistic class as Q3IWB0; TAL/PAL interconvertibility supports TAL-like activity."
+  },
+  {
+    "uniprot_id": "Q2EYY5",
+    "evidence": "Tyrosine ammonia-lyase (sam8 gene product) from Saccharothrix espanaensis (actinomycete); TrEMBL entry, gene sam8. Literature-confirmed TAL: Berner et al. (2006, J Bacteriol) demonstrated heterologous expression of sam8 produces trans-p-coumaric acid from L-tyrosine, confirming bona fide TAL activity in caffeic acid biosynthesis. PAL/histidase family (IPR001106), MIO-dependent."
+  }
+]

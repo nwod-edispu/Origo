@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q6R6F6",
+    "evidence": "Vitis vinifera CCD1; annotated/characterized carotenoid cleavage dioxygenase closely homologous to Arabidopsis CCD1 (O65572), producing C13 apocarotenoid volatiles via 9,10/9',10'-type cleavage."
+  },
+  {
+    "uniprot_id": "Q6R6F5",
+    "evidence": "Fragaria x ananassa CCD1; fruit CCD1 ortholog with reported carotenoid-cleavage activity linked to norisoprenoid aroma formation; conserved carotenoid oxygenase domain."
+  },
+  {
+    "uniprot_id": "Q6Q2B7",
+    "evidence": "Solanum lycopersicum CCD1A; tomato CCD1 paralog/ortholog of O65572, experimentally associated with beta-carotene/lycopene cleavage and apocarotenoid volatile production."
+  },
+  {
+    "uniprot_id": "Q6Q2B6",
+    "evidence": "Solanum lycopersicum CCD1B; CCD1-family paralog with conserved non-heme Fe carotenoid oxygenase motifs and functional association with tomato apocarotenoid formation."
+  },
+  {
+    "uniprot_id": "Q6Q2B5",
+    "evidence": "Petunia hybrida CCD1; floral CCD1 enzyme implicated in beta-ionone/norisoprenoid scent biosynthesis, a hallmark product profile of EC 1.13.11.69-like CCD1 activity."
+  },
+  {
+    "uniprot_id": "Q6Q2B4",
+    "evidence": "Rosa damascena CCD1; rose CCD1 homolog linked to carotenoid-derived aroma volatile production; retains the conserved CCD catalytic domain related to O65572."
+  },
+  {
+    "uniprot_id": "Q84VQ0",
+    "evidence": "Crocus sativus carotenoid cleavage dioxygenase; experimentally connected to apocarotenoid/saffron pigment-aroma metabolism and belongs to the same plant CCD non-heme iron oxygenase family."
+  },
+  {
+    "uniprot_id": "Q6Q2B8",
+    "evidence": "Plant CCD1-family protein annotated as carotenoid cleavage dioxygenase; sequence/functionally grouped with characterized CCD1 enzymes that catalyze 9,10/9',10'-carotenoid bond cleavage."
+  },
+  {
+    "uniprot_id": "Q9BYV7",
+    "evidence": "Human BCO2; an eccentric carotenoid oxygenase that cleaves carotenoids at 9',10'-type double bonds, making it mechanistically EC 1.13.11.69-like despite being an animal CCD/BCO homolog."
+  },
+  {
+    "uniprot_id": "Q9VHS2",
+    "evidence": "Drosophila NinaB carotenoid isomerooxygenase; experimentally cleaves carotenoids using the conserved CCD/RPE65 non-heme Fe oxygenase fold, supporting functional relatedness to CCD1-like carotenoid cleavage."
+  }
+]

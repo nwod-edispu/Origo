@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9SZC4",
+    "evidence": "Characterized as 3-ketoacyl-CoA synthase 1 (KCS1) in Arabidopsis thaliana, sharing high sequence similarity and conserved condensing domains with KCS17 for very-long-chain fatty acid synthesis."
+  },
+  {
+    "uniprot_id": "Q9FGM5",
+    "evidence": "Characterized as 3-ketoacyl-CoA synthase 2 (KCS2), which catalyzes the condensation of malonyl-CoA with acyl-CoA, showing functional relationship and sequence homology to KCS17."
+  },
+  {
+    "uniprot_id": "Q9FGM4",
+    "evidence": "Characterized as 3-ketoacyl-CoA synthase 20 (KCS20), a close paralog of KCS2 and functionally related to KCS17 in the elongation of very-long-chain fatty acids."
+  },
+  {
+    "uniprot_id": "Q9S784",
+    "evidence": "Characterized as 3-ketoacyl-CoA synthase 9 (KCS9), which is involved in the biosynthesis of C24 and C26 fatty acids and shares conserved active site residues with KCS17."
+  },
+  {
+    "uniprot_id": "O22142",
+    "evidence": "Characterized as 3-ketoacyl-CoA synthase 6 (KCS6/CUT1), essential for cuticular wax production and highly homologous to KCS17."
+  },
+  {
+    "uniprot_id": "P43135",
+    "evidence": "Characterized as 3-ketoacyl-CoA synthase 18 (FAE1), the founding member of the plant KCS family, sharing the characteristic chalcone synthase-like fold and condensing activity."
+  },
+  {
+    "uniprot_id": "Q940E4",
+    "evidence": "Identified as 3-ketoacyl-CoA synthase 4 (KCS4), possessing high sequence identity and conserved functional motifs required for EC 2.3.1.199-like condensing activity."
+  },
+  {
+    "uniprot_id": "Q93Y61",
+    "evidence": "Identified as 3-ketoacyl-CoA synthase 11 (KCS11), sharing significant sequence homology and predicted involvement in very-long-chain fatty acid elongation."
+  },
+  {
+    "uniprot_id": "Q9FJQ1",
+    "evidence": "Characterized as 3-ketoacyl-CoA synthase 5 (KCS5), which is highly similar to KCS6 and KCS17, playing a role in wax biosynthesis through fatty acid elongation."
+  },
+  {
+    "uniprot_id": "Q9M1Y5",
+    "evidence": "Identified as 3-ketoacyl-CoA synthase 12 (KCS12), a member of the KCS family sharing conserved sequence motifs and predicted 3-ketoacyl-CoA synthase activity."
+  }
+]

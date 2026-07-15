@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P00452",
+    "evidence": "Escherichia coli NrdA; reviewed ribonucleoside-diphosphate reductase 1 alpha/large subunit with EC 1.17.4.1 annotation; direct bacterial ortholog of NRDA-type catalytic subunit."
+  },
+  {
+    "uniprot_id": "P39452",
+    "evidence": "Escherichia coli NrdE; class Ib ribonucleoside-diphosphate reductase alpha/large subunit; catalyzes the same deoxyribonucleotide biosynthesis reaction and is functionally analogous to NrdA."
+  },
+  {
+    "uniprot_id": "O34714",
+    "evidence": "Bacillus subtilis NrdE; annotated ribonucleoside-diphosphate reductase large subunit; class Ib RNR alpha homolog with conserved catalytic/allosteric RNR features."
+  },
+  {
+    "uniprot_id": "P9WNP5",
+    "evidence": "Mycobacterium tuberculosis NrdE/RNR large subunit; annotated as ribonucleoside-diphosphate reductase catalytic subunit; functional counterpart of bacterial NRDA in dNTP synthesis."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Human RRM1; reviewed ribonucleoside-diphosphate reductase large subunit with EC 1.17.4.1; eukaryotic R1 catalytic homolog of bacterial NrdA."
+  },
+  {
+    "uniprot_id": "P07742",
+    "evidence": "Mouse Rrm1; ribonucleoside-diphosphate reductase large subunit/R1; ortholog of human RRM1 and functionally equivalent to NRDA-type alpha subunits."
+  },
+  {
+    "uniprot_id": "P50638",
+    "evidence": "Rat Rrm1; annotated RNR large subunit involved in ribonucleoside diphosphate reduction; conserved R1/NRDA catalytic-subunit homolog."
+  },
+  {
+    "uniprot_id": "P21524",
+    "evidence": "Saccharomyces cerevisiae RNR1; reviewed ribonucleoside-diphosphate reductase large subunit; EC 1.17.4.1-associated R1 enzyme component homologous to NrdA."
+  },
+  {
+    "uniprot_id": "P21672",
+    "evidence": "Saccharomyces cerevisiae RNR3; inducible RNR large subunit paralog; performs NRDA-like catalytic role in deoxyribonucleotide biosynthesis under DNA-damage/replication stress."
+  },
+  {
+    "uniprot_id": "P36616",
+    "evidence": "Schizosaccharomyces pombe Cdc22; ribonucleoside-diphosphate reductase large subunit; R1/alpha-family enzyme component functionally related to bacterial NRDA."
+  }
+]

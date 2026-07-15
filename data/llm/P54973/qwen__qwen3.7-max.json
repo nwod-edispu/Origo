@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P73622",
+    "evidence": "Cyanobacterial ortholog of CrtZ; catalyzes the 3-hydroxylation of beta-carotene to zeaxanthin; contains the conserved non-heme di-iron binding histidine motifs (HXXXH) characteristic of EC 1.14.15.24 enzymes."
+  },
+  {
+    "uniprot_id": "Q9S7E2",
+    "evidence": "Plant non-heme beta-carotene hydroxylase; functionally complements bacterial crtZ mutants; possesses the characteristic membrane-bound di-iron oxygenase topology and catalytic residues."
+  },
+  {
+    "uniprot_id": "Q94FQ5",
+    "evidence": "Paralog of BCH1 in Arabidopsis; exhibits identical beta-ring 3-hydroxylase activity; shares highly conserved catalytic histidine boxes with bacterial CrtZ."
+  },
+  {
+    "uniprot_id": "Q7XJ82",
+    "evidence": "Rice beta-carotene hydroxylase; catalyzes the conversion of beta-carotene to zeaxanthin in the xanthophyll cycle; structurally and functionally homologous to the reference CrtZ."
+  },
+  {
+    "uniprot_id": "Q9XGM5",
+    "evidence": "Pepper beta-carotene hydroxylase involved in capsanthin/capsorubin biosynthesis; possesses confirmed EC 1.14.15.24 activity and conserved di-iron coordinating histidine residues."
+  },
+  {
+    "uniprot_id": "P54974",
+    "evidence": "Direct bacterial ortholog from a closely related species; shares >90% sequence identity with P54973 and exhibits identical enzymatic function and membrane topology."
+  },
+  {
+    "uniprot_id": "Q8YV64",
+    "evidence": "Filamentous cyanobacterial beta-carotene hydroxylase; essential for zeaxanthin and myxoxanthophyll biosynthesis; contains the canonical CrtZ non-heme di-iron binding motifs."
+  },
+  {
+    "uniprot_id": "P58262",
+    "evidence": "Cyanobacterial CrtZ ortholog; mediates beta-carotene 3-hydroxylation; shares the strictly conserved H-X(3,4)-H and H-X(3,4)-H di-iron binding signatures required for EC 1.14.15.24 activity."
+  },
+  {
+    "uniprot_id": "Q9ZEA9",
+    "evidence": "Bacterial CrtZ widely utilized in metabolic engineering for astaxanthin biosynthesis; hydroxylates beta-carotene and exhibits the typical membrane-bound non-heme di-iron oxygenase structure."
+  },
+  {
+    "uniprot_id": "Q9FXT6",
+    "evidence": "Green algal beta-carotene hydroxylase; crucial for massive astaxanthin accumulation under stress; functionally equivalent to bacterial CrtZ with highly conserved catalytic di-iron domains."
+  }
+]

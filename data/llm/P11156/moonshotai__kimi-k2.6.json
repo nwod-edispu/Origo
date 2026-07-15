@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P31350",
+    "evidence": "High-confidence human ortholog of NRDB; forms the small subunit (RRM2) of class I ribonucleotide reductase and houses the diiron-tyrosyl radical cofactor essential for initiating the EC 1.17.4.1 reaction."
+  },
+  {
+    "uniprot_id": "P11178",
+    "evidence": "Mouse ortholog of NRDB; maintains the conserved radical-generating tyrosine and iron-binding histidine/carboxylate ligands that define the R2 family of beta subunits."
+  },
+  {
+    "uniprot_id": "P11179",
+    "evidence": "Rat ortholog of NRDB; biochemically confirmed small subunit of mammalian ribonucleotide reductase that reconstitutes EC 1.17.4.1 activity upon complex formation with the catalytic alpha subunit."
+  },
+  {
+    "uniprot_id": "P11180",
+    "evidence": "Bovine ortholog of NRDB; retains the same quaternary fold and radical-transfer mechanism as the E. coli beta subunit, supporting functional equivalence in deoxyribonucleotide biosynthesis."
+  },
+  {
+    "uniprot_id": "P09939",
+    "evidence": "Yeast RNR2 small subunit; essential beta component of the Saccharomyces cerevisiae ribonucleotide reductase complex that provides the stable tyrosyl radical required for catalytic turnover."
+  },
+  {
+    "uniprot_id": "P48582",
+    "evidence": "Drosophila melanogaster RnrS; phylogenetically conserved class I RNR beta subunit with a dinuclear iron center necessary for generating the thioredoxin-dependent reductase activity."
+  },
+  {
+    "uniprot_id": "P0A5L5",
+    "evidence": "Salmonella enterica NrdB; close bacterial ortholog of E. coli NRDB sharing high sequence identity and an identical tyrosyl radical mechanism for ribonucleoside-diphosphate reduction."
+  },
+  {
+    "uniprot_id": "P39654",
+    "evidence": "Bacillus subtilis NrdF; class I ribonucleotide reductase beta-like subunit that delivers the essential radical cofactor to the catalytic alpha subunit during reductive nucleotide metabolism."
+  },
+  {
+    "uniprot_id": "P9WGY8",
+    "evidence": "Mycobacterium tuberculosis NrdF; mycobacterial beta subunit required for assembly of the active RNR complex and generation of the tyrosyl radical that drives ribonucleotide reduction."
+  },
+  {
+    "uniprot_id": "P06474",
+    "evidence": "Herpes simplex virus type 1 ribonucleotide reductase small subunit; viral R2 homolog that functionally complements the bacterial beta subunit by transferring the stable radical to the large catalytic subunit."
+  }
+]

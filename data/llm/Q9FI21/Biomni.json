@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30986",
+    "evidence": "Reviewed reticuline oxidase (EC 1.21.3.3) from Eschscholzia californica; canonical berberine bridge enzyme (BBE) catalyzing the oxidative C-C bond formation in benzylisoquinoline alkaloid biosynthesis; 10 PDB structure(s) (e.g. 3D2D); Pfam PF08031 (BBE) + PF01565 (FAD-binding); FAD-binding/oxidoreductase GO terms; 35.4% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "P93479",
+    "evidence": "Reviewed reticuline oxidase (EC 1.21.3.3) from Papaver somniferum; canonical berberine bridge enzyme (BBE) catalyzing the oxidative C-C bond formation in benzylisoquinoline alkaloid biosynthesis; no PDB; Pfam PF08031 (BBE) + PF01565 (FAD-binding); FAD-binding/oxidoreductase GO terms; 34.0% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "Q8GTB6",
+    "evidence": "Reviewed tetrahydrocannabinolic acid synthase (EC 1.21.3.7) from Cannabis sativa; BBE-family FAD-dependent oxidase catalyzing oxidative cyclization of cannabigerolic acid, mechanistically analogous to BBE; 1 PDB structure(s) (e.g. 3VTE); Pfam PF08031; 37.5% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "A6P6V9",
+    "evidence": "Reviewed cannabidiolic acid synthase (EC 1.21.3.8) from Cannabis sativa; BBE-family FAD-dependent oxidative cyclase, same fold/catalytic mechanism as THCA synthase and BBE; Pfam PF08031 + PF01565; FAD-binding GO; 35.8% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "O64743",
+    "evidence": "Reviewed Monolignol oxidoreductase AtBBE-like 15 from Arabidopsis thaliana; close Arabidopsis paralog of Q9FI21 in the BBE family (Pfam PF08031); characterized FAD-dependent oxidoreductase (EC 1.1.99.-) acting on monolignols in lignin biosynthesis; 1 PDB structure(s) (e.g. 4UD8); 35.7% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "Q93ZA3",
+    "evidence": "Reviewed Monolignol oxidoreductase AtBBE-like 13 from Arabidopsis thaliana; close Arabidopsis paralog of Q9FI21 in the BBE family (Pfam PF08031); characterized FAD-dependent oxidoreductase (EC 1.1.99.-) acting on monolignols in lignin biosynthesis; no PDB; 34.9% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "Q9LPC3",
+    "evidence": "Reviewed Berberine bridge enzyme-like 1 from Arabidopsis thaliana; Arabidopsis BBE-like paralog of Q9FI21 (Pfam PF08031, FAD-binding/oxidoreductase GO, EC 1.1.1.-); shares the BBE FAD-oxidase fold and likely oxidoreductase activity; 34.6% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "Q9FZC4",
+    "evidence": "Reviewed Berberine bridge enzyme-like 3 from Arabidopsis thaliana; Arabidopsis BBE-like paralog of Q9FI21 (Pfam PF08031, FAD-binding/oxidoreductase GO, EC 1.1.1.-); shares the BBE FAD-oxidase fold and likely oxidoreductase activity; 33.0% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "Q6PW77",
+    "evidence": "Reviewed Glucooligosaccharide oxidase from Sarocladium strictum; BBE-family (Pfam PF08031) FAD-dependent oxidoreductase (EC 1.1.3.-) with conserved catalytic mechanism and bicovalent FAD linkage characteristic of the BBE family; 3 PDB structure(s) (e.g. 1ZR6); structurally characterized, confirming shared BBE fold; 24.6% sequence identity to Q9FI21."
+  },
+  {
+    "uniprot_id": "G2QG48",
+    "evidence": "Reviewed Xylooligosaccharide oxidase from Thermothelomyces thermophilus (strain ATCC 42464 / BCRC 31852 / DSM 1799); BBE-family (Pfam PF08031) FAD-dependent oxidoreductase (EC 1.1.3.-) with conserved catalytic mechanism and bicovalent FAD linkage characteristic of the BBE family; 3 PDB structure(s) (e.g. 5K8E); structurally characterized, confirming shared BBE fold; 24.7% sequence identity to Q9FI21."
+  }
+]

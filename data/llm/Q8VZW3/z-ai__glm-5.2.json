@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9SAR9",
+    "evidence": "Canonical chalcone isomerase (TT5) from Arabidopsis thaliana; experimentally verified EC 5.5.1.6 activity; shares >60% sequence identity with Q8VZW3 and conserved active-site residues (Arg36, Lys97, Thr190)."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "One of the earliest biochemically characterized CHIs; catalyzes the isomerization of both 6'-deoxy- and 6'-hydroxychalcones; high structural homology to Q8VZW3."
+  },
+  {
+    "uniprot_id": "Q42592",
+    "evidence": "Soybean CHI involved in isoflavonoid biosynthesis; contains the conserved CHI domain (PF02431) and the catalytic triad required for EC 5.5.1.6 activity."
+  },
+  {
+    "uniprot_id": "Q9LFG0",
+    "evidence": "Arabidopsis chalcone isomerase-like protein (CHIL); structurally homologous to CHI; may retain weak isomerase activity or function as a non-catalytic scaffold in the flavonoid metabolon."
+  },
+  {
+    "uniprot_id": "Q9M0H5",
+    "evidence": "Snapdragon CHI essential for anthocyanin biosynthesis; same EC number and substrate specificity as Q8VZW3; conserved fold and active-site geometry."
+  },
+  {
+    "uniprot_id": "Q6Q8J1",
+    "evidence": "Grapevine CHI participating in flavonol and anthocyanin pathways; sequence conservation across the full-length protein indicates EC 5.5.1.6 function."
+  },
+  {
+    "uniprot_id": "Q8L7K9",
+    "evidence": "Rice CHI expressed in flavonoid-producing tissues; predicted active-site residues match those of Q8VZW3; part of the phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "Q7XZ17",
+    "evidence": "Tobacco CHI functionally linked to phenylpropanoid metabolism; homologous to Q8VZW3 across the entire sequence length."
+  },
+  {
+    "uniprot_id": "Q5NVR0",
+    "evidence": "Poplar CHI; part of the flavonoid biosynthetic gene network; shares the chalcone isomerase fold and key catalytic residues."
+  },
+  {
+    "uniprot_id": "Q9ZUQ1",
+    "evidence": "Maize CHI involved in phlobaphene and anthocyanin biosynthesis; retains the essential catalytic residues for chalcone isomerization."
+  }
+]

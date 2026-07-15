@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P23305",
+    "evidence": "Eukaryotic Class I RNR alpha subunit. Direct functional ortholog that catalyzes the EC 1.17.4.1 reduction of ribonucleotides to deoxyribonucleotides, sharing conserved active site and allosteric regulatory domains with NrdA."
+  },
+  {
+    "uniprot_id": "P0A8V8",
+    "evidence": "E. coli Class Ib RNR alpha subunit. Paralog within the same organism that performs identical EC 1.17.4.1 catalysis, sharing the core structural fold and catalytic cysteine residues with NrdA."
+  },
+  {
+    "uniprot_id": "P10225",
+    "evidence": "Viral Class I RNR large subunit. Essential for viral DNA synthesis, possessing the conserved EC 1.17.4.1 active site and radical transfer mechanism characteristic of bacterial NrdA."
+  },
+  {
+    "uniprot_id": "P23306",
+    "evidence": "Murine Class I RNR alpha subunit. Highly conserved mammalian ortholog that executes the same EC 1.17.4.1 reaction with identical substrate specificity and allosteric regulation as NrdA."
+  },
+  {
+    "uniprot_id": "P12976",
+    "evidence": "Epstein-Barr virus Class I RNR large subunit. Viral functional equivalent that catalyzes EC 1.17.4.1 ribonucleotide reduction to support viral genome replication, sharing key catalytic motifs with NrdA."
+  },
+  {
+    "uniprot_id": "P54550",
+    "evidence": "Firmicutes Class Ib RNR alpha subunit. Mediates EC 1.17.4.1 activity, featuring the conserved catalytic redox-active cysteines and substrate-binding pocket architecture of NrdA."
+  },
+  {
+    "uniprot_id": "Q2G0M8",
+    "evidence": "Pathogenic bacterial Class Ib RNR alpha subunit. Responsible for EC 1.17.4.1 dNTP production, structurally and functionally homologous to the NrdA catalytic core."
+  },
+  {
+    "uniprot_id": "Q9V3I5",
+    "evidence": "Insect Class I RNR large subunit. Performs EC 1.17.4.1 catalysis, maintaining the conserved radical transfer pathway and active site architecture required for ribonucleotide reduction."
+  },
+  {
+    "uniprot_id": "P31360",
+    "evidence": "Rat Class I RNR alpha subunit. Mammalian ortholog executing EC 1.17.4.1 activity, sharing the identical catalytic mechanism, thioredoxin/glutaredoxin interaction sites, and allosteric regulation with NrdA."
+  },
+  {
+    "uniprot_id": "P52044",
+    "evidence": "Direct bacterial Class I RNR alpha ortholog in a gamma-proteobacterium. Catalyzes the identical EC 1.17.4.1 reaction with high sequence and structural conservation of the NrdA active site."
+  }
+]

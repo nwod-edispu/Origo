@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P09147",
+    "evidence": "Human ortholog of UDP-glucose 4-epimerase, shares conserved catalytic triad and NAD-binding domain with Q9Y7X5."
+  },
+  {
+    "uniprot_id": "P0A6T9",
+    "evidence": "Well-characterized E. coli GalE, a classic UDP-glucose 4-epimerase with established EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "P04385",
+    "evidence": "Saccharomyces cerevisiae GAL10 bifunctional enzyme with UDP-glucose 4-epimerase activity, closely related to S. pombe UGE."
+  },
+  {
+    "uniprot_id": "P13123",
+    "evidence": "Streptomyces lividans UDP-glucose 4-epimerase, structurally and functionally homologous to eukaryotic UGEs."
+  },
+  {
+    "uniprot_id": "Q9X7B5",
+    "evidence": "Arabidopsis thaliana UGE1, experimentally verified to interconvert UDP-glucose and UDP-galactose."
+  },
+  {
+    "uniprot_id": "Q9SZZ9",
+    "evidence": "Arabidopsis thaliana UGE2, an isoform involved in cell wall carbohydrate metabolism with EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9SZZ8",
+    "evidence": "Arabidopsis thaliana UGE3, functions in the synthesis of galactose-containing polymers via UDP-glucose 4-epimerase activity."
+  },
+  {
+    "uniprot_id": "P50910",
+    "evidence": "Haemophilus influenzae GalE, essential for lipooligosaccharide biosynthesis through UDP-galactose production."
+  },
+  {
+    "uniprot_id": "P23650",
+    "evidence": "Erwinia amylovora GalE, required for amylovoran production and exhibits confirmed EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "P27815",
+    "evidence": "Neisseria gonorrhoeae GalE, a key enzyme in lipooligosaccharide synthesis with UDP-glucose 4-epimerase function."
+  }
+]

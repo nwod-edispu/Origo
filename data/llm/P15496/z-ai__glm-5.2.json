@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Human IDI2, a direct paralog of IDI1. It catalyzes the exact same EC 5.3.3.2 reaction (isomerization of IPP to DMAPP) but via a distinct flavin-dependent mechanism."
+  },
+  {
+    "uniprot_id": "Q46858",
+    "evidence": "E. coli IDI1 ortholog. Well-characterized metal-dependent enzyme with the same EC 5.3.3.2 activity, sharing structural homology with human IDI1."
+  },
+  {
+    "uniprot_id": "P61624",
+    "evidence": "S. cerevisiae IDI1. Essential yeast ortholog involved in the mevalonate pathway, possessing the same EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9V3P4",
+    "evidence": "Drosophila melanogaster IDI1. Animal ortholog with high sequence conservation and identical EC 5.3.3.2 activity in isoprenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9S2P1",
+    "evidence": "Arabidopsis thaliana IDI1. Plant ortholog localized to chloroplasts/cytosol, catalyzing the same EC 5.3.3.2 reaction for terpenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P0A6A3",
+    "evidence": "Mycobacterium tuberculosis IDI1. Bacterial ortholog with a structurally characterized active site, confirming EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9H0U4",
+    "evidence": "Rattus norvegicus IDI1. Mammalian ortholog of human IDI1, highly conserved and functionally interchangeable in the mevalonate pathway."
+  },
+  {
+    "uniprot_id": "Q8K2T5",
+    "evidence": "Rattus norvegicus IDI2. Type 2 IPP isomerase ortholog, functionally related to IDI1 and catalyzing the same EC 5.3.3.2 reaction."
+  },
+  {
+    "uniprot_id": "P54873",
+    "evidence": "Schizosaccharomyces pombe IDI1. Fungal ortholog with conserved active site residues, exhibiting EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9ZJQ2",
+    "evidence": "Mus musculus IDI2. Mouse type 2 IPP isomerase, functionally related to IDI1 and sharing the same EC 5.3.3.2 activity."
+  }
+]

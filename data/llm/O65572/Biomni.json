@@ -1,0 +1,82 @@
+[
+  {
+    "uniprot_id": "Q8VY26",
+    "protein_name": "Carotenoid cleavage dioxygenase 8, chloroplastic",
+    "organism": "Arabidopsis thaliana",
+    "gene_name": "CCD8",
+    "ec_number": "1.13.11.69; 1.13.11.70",
+    "evidence": "Reviewed Swiss-Prot entry; the canonical carlactone synthase (EC 1.13.11.69) that cleaves 9-cis-10'-apo-beta-carotenal to carlactone in strigolactone biosynthesis (GO:1901601, IDA). Same organism and same carotenoid oxygenase family (IPR004294/PF03055/PTHR10543) as CCD1 (O65572). Fe2+-dependent non-heme dioxygenase; also catalyses EC 1.13.11.70. Direct functional relative of CCD1 as a paralog operating in the same carotenoid cleavage family."
+  },
+  {
+    "uniprot_id": "Q8LIY8",
+    "protein_name": "Carotenoid cleavage dioxygenase 8 homolog B, chloroplastic",
+    "organism": "Oryza sativa subsp. japonica",
+    "gene_name": "CCD8B",
+    "ec_number": "1.13.11.69; 1.13.11.70",
+    "evidence": "Reviewed Swiss-Prot entry; confirmed carlactone synthase (EC 1.13.11.69) ortholog in rice. Annotated to strigolactone biosynthesis (GO:1901601, IMP; PlantReactome R-OSA-5367729) and carotene catabolic process (GO:0016121). Member of the carotenoid oxygenase family (IPR004294/PF03055/PTHR10543:SF24), same family as CCD1. Functionally characterized cleavage of 9-cis-10'-apo-beta-carotenal to carlactone."
+  },
+  {
+    "uniprot_id": "Q93VD5",
+    "protein_name": "Carotenoid cleavage dioxygenase 8 homolog A, chloroplastic",
+    "organism": "Oryza sativa subsp. japonica",
+    "gene_name": "CCD8A",
+    "ec_number": "1.13.11.-",
+    "evidence": "Reviewed Swiss-Prot entry and strong novel candidate: annotated only with partial EC 1.13.11.- (not yet fully assigned EC 1.13.11.69), but gene name CCD8A and PANTHER subfamily PTHR10543:SF94 (CCD8 homolog A) indicate carlactone-synthase-like function. Annotated to strigolactone biosynthesis (PlantReactome R-OSA-5367729) and carotene catabolic process (GO:0016121, IBA). Same carotenoid oxygenase family (IPR004294/PF03055/PTHR10543) as CCD1. Likely possesses EC 1.13.11.69 activity pending experimental confirmation."
+  },
+  {
+    "uniprot_id": "A0A075IBX5",
+    "protein_name": "Carotenoid cleavage dioxygenase 8a",
+    "organism": "Crocus sativus",
+    "gene_name": "CCD8a",
+    "ec_number": "1.13.11.69",
+    "evidence": "Unreviewed TrEMBL entry annotated with EC 1.13.11.69 (carlactone synthase). Member of the carotenoid oxygenase family (IPR004294/PF03055/PTHR10543:SF24) and assigned carotene catabolic process (GO:0016121). Same family as CCD1; saffron CCD8a is a confirmed EC 1.13.11.69 ortholog involved in strigolactone-related apocarotenoid cleavage."
+  },
+  {
+    "uniprot_id": "A0A075IGQ2",
+    "protein_name": "Carotenoid cleavage dioxygenase 8b",
+    "organism": "Crocus sativus",
+    "gene_name": "CCD8b",
+    "ec_number": "1.13.11.69",
+    "evidence": "Unreviewed TrEMBL entry annotated with EC 1.13.11.69 (carlactone synthase). Member of the carotenoid oxygenase family (IPR004294/PF03055/PTHR10543:SF24) with carotene catabolic process annotation (GO:0016121). Paralogous CCD8b isoform in saffron, same family as CCD1, with confirmed EC 1.13.11.69 activity."
+  },
+  {
+    "uniprot_id": "A0A1L5JJ05",
+    "protein_name": "Carotenoid cleavage dioxygenase (CSCD)",
+    "organism": "Camellia sinensis",
+    "gene_name": "CSCD",
+    "ec_number": "1.13.11.69; 1.13.11.70",
+    "evidence": "Unreviewed TrEMBL entry annotated with both EC 1.13.11.69 (carlactone synthase) and EC 1.13.11.70. Member of the carotenoid oxygenase family (IPR004294/PF03055/PTHR10543:SF24) with carotene catabolic process annotation (GO:0016121). Same family as CCD1; tea plant CCD8-like enzyme with dual carlactone/apocarotenal cleavage activity."
+  },
+  {
+    "uniprot_id": "A0ACB7TVK4",
+    "protein_name": "Carotenoid cleavage dioxygenase 8",
+    "organism": "Dioscorea alata",
+    "gene_name": "CCD8",
+    "ec_number": "1.13.11.69; 1.13.11.70",
+    "evidence": "Unreviewed TrEMBL entry annotated with EC 1.13.11.69 (carlactone synthase) and EC 1.13.11.70. Member of the carotenoid oxygenase family (IPR004294/PF03055/PTHR10543:SF24). Same family as CCD1; yam CCD8 ortholog with confirmed carlactone synthase and apocarotenal 13,14-cleaving dioxygenase activities."
+  },
+  {
+    "uniprot_id": "C4PJN4",
+    "protein_name": "Carotenoid cleavage dioxygenase 8",
+    "organism": "Zea mays",
+    "gene_name": "CCD8",
+    "ec_number": "not assigned",
+    "evidence": "Unreviewed TrEMBL entry and novel prediction: gene name CCD8 with no EC number assigned, but member of the carotenoid oxygenase family (IPR004294/PF03055/PTHR10543:SF24) and annotated to strigolactone biosynthetic process (GO:1901601, IEA:EnsemblPlants) and carotene catabolic process (GO:0016121, IBA). Same family as CCD1; maize CCD8 is a strong novel candidate for EC 1.13.11.69-like carlactone synthase activity supported by strigolactone-pathway annotation."
+  },
+  {
+    "uniprot_id": "Q7XJM2",
+    "protein_name": "Carotenoid cleavage dioxygenase 7, chloroplastic",
+    "organism": "Arabidopsis thaliana",
+    "gene_name": "CCD7",
+    "ec_number": "1.13.11.68",
+    "evidence": "Reviewed Swiss-Prot entry; CCD7 (EC 1.13.11.68, beta-carotene 9',10'-oxygenase) is the direct upstream pathway partner of CCD8 in strigolactone biosynthesis, producing the 9-cis-10'-apo-beta-carotenal substrate that CCD8 (EC 1.13.11.69) cleaves to carlactone. Annotated to strigolactone biosynthesis (GO:1901601, IDA) and carotene catabolic process (GO:0016121). Same organism and carotenoid oxygenase family (IPR004294/PF03055/PTHR10543:SF37) as CCD1. Closest functional paralog whose product feeds EC 1.13.11.69 activity."
+  },
+  {
+    "uniprot_id": "Q94IR2",
+    "protein_name": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1",
+    "organism": "Phaseolus vulgaris",
+    "gene_name": "CCD1",
+    "ec_number": "1.14.99.n4",
+    "evidence": "Reviewed Swiss-Prot entry; the Phaseolus ortholog of CCD1 (O65572) itself, sharing the identical EC 1.14.99.n4 activity and PANTHER subfamily PTHR10543:SF89. Cleaves carotenoids at 9,10/9',10' double bonds (same as Arabidopsis CCD1). Member of the carotenoid oxygenase family (IPR004294/PF03055/PTHR10543) with carotene catabolic process annotation (GO:0016121). Included as the strongest 'functionally related to CCD1' reference: same gene, same activity, same family, providing the evolutionary context for EC 1.13.11.69-like paralogs."
+  }
+]

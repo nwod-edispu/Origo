@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q012G3",
+    "evidence": "Characterized as Sam8, a tyrosine ammonia-lyase (TAL) from Saccharothrix espanaensis involved in saccharomicin biosynthesis, showing high substrate specificity for L-tyrosine."
+  },
+  {
+    "uniprot_id": "Q93Y35",
+    "evidence": "Characterized as SgTAL from Streptomyces globisporus, a tyrosine ammonia-lyase involved in the biosynthesis of the enediyne antitumor antibiotic C-1027."
+  },
+  {
+    "uniprot_id": "A5FP90",
+    "evidence": "Characterized as FjTAL from Flavobacterium johnsoniae, a highly active tyrosine ammonia-lyase widely used in metabolic engineering for p-coumaric acid production."
+  },
+  {
+    "uniprot_id": "Q2G1A3",
+    "evidence": "Tyrosine ammonia-lyase from Rhodobacter capsulatus, sharing high sequence similarity and functional characteristics with the reference Q3IWB0 from Rhodobacter sphaeroides."
+  },
+  {
+    "uniprot_id": "Q948L4",
+    "evidence": "Bifunctional phenylalanine/tyrosine ammonia-lyase (PTAL) from Zea mays, which efficiently utilizes L-tyrosine as a substrate to bypass the traditional phenylalanine pathway for lignin."
+  },
+  {
+    "uniprot_id": "I1N0C1",
+    "evidence": "Bifunctional PTAL1 from Brachypodium distachyon, exhibiting high tyrosine ammonia-lyase activity and playing a key role in grass cell wall lignification."
+  },
+  {
+    "uniprot_id": "C5WXX7",
+    "evidence": "Bifunctional PAL/TAL from Sorghum bicolor, showing significant enzymatic activity towards L-tyrosine for the synthesis of monolignols."
+  },
+  {
+    "uniprot_id": "Q68SB9",
+    "evidence": "BoPAL1 from Bambusa oldhamii, a bifunctional enzyme with demonstrated tyrosine ammonia-lyase activity alongside its phenylalanine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Phenylalanine ammonia-lyase from Rhodotorula toruloides (R. glutinis) that exhibits substantial cross-reactivity with L-tyrosine, serving as a classic model for PAL/TAL activity."
+  },
+  {
+    "uniprot_id": "A9B2J9",
+    "evidence": "Tyrosine ammonia-lyase from Herpetosiphon aurantiacus, possessing high selectivity for L-tyrosine over L-phenylalanine, containing the characteristic MIO cofactor."
+  }
+]

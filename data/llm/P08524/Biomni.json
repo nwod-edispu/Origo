@@ -1,0 +1,82 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "protein_name": "Farnesyl pyrophosphate synthase",
+    "gene": "FDPS",
+    "organism": "Homo sapiens (Human)",
+    "ec_number": "2.5.1.10; 2.5.1.1",
+    "evidence": "Human ortholog of ERG20; identical EC 2.5.1.10 activity; shares Pfam PF00348 polyprenyl_synt domain and IPR000092; mevalonate-pathway FPP synthase producing FPP for sterol/prenylation."
+  },
+  {
+    "uniprot_id": "O95749",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase",
+    "gene": "GGPS1",
+    "organism": "Homo sapiens (Human)",
+    "ec_number": "2.5.1.29; 2.5.1.10; 2.5.1.1",
+    "evidence": "Human short-chain prenyltransferase paralog of ERG20; carries PF00348/IPR000092; extends FPP to GGPP (EC 2.5.1.29) and also displays FPP synthase (EC 2.5.1.10) activity; same mevalonate pathway."
+  },
+  {
+    "uniprot_id": "Q12051",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase BTS1",
+    "gene": "BTS1",
+    "organism": "Saccharomyces cerevisiae (Baker's yeast)",
+    "ec_number": "2.5.1.29; 2.5.1.10; 2.5.1.1",
+    "evidence": "Yeast paralog of ERG20 in the same organism; shares PF00348/IPR000092; converts FPP to GGPP (EC 2.5.1.29) with residual FPP synthase (EC 2.5.1.10) activity; ergosterol/isoprenoid pathway neighbor."
+  },
+  {
+    "uniprot_id": "O14230",
+    "protein_name": "Farnesyl pyrophosphate synthase",
+    "gene": "fps1",
+    "organism": "Schizosaccharomyces pombe (Fission yeast)",
+    "ec_number": "2.5.1.10; 2.5.1.1",
+    "evidence": "Fungal ortholog of ERG20 (fission yeast ERG20 equivalent); identical EC 2.5.1.10; carries PF00348/IPR000092; sterol biosynthesis FPP synthase."
+  },
+  {
+    "uniprot_id": "Q09152",
+    "protein_name": "Farnesyl pyrophosphate synthase 1, mitochondrial",
+    "gene": "FPS1",
+    "organism": "Arabidopsis thaliana (Mouse-ear cress)",
+    "ec_number": "2.5.1.10; 2.5.1.1",
+    "evidence": "Plant ortholog of ERG20; identical EC 2.5.1.10; carries PF00348/IPR000092; mitochondrial FPP synthase supplying sterol and sesquiterpene biosynthesis."
+  },
+  {
+    "uniprot_id": "Q43315",
+    "protein_name": "Farnesyl pyrophosphate synthase 2",
+    "gene": "FPS2",
+    "organism": "Arabidopsis thaliana (Mouse-ear cress)",
+    "ec_number": "2.5.1.10; 2.5.1.1",
+    "evidence": "Plant paralog/isoform of ERG20 ortholog FPS1; identical EC 2.5.1.10; carries PF00348/IPR000092; cytosolic FPP synthase in isoprenoid metabolism."
+  },
+  {
+    "uniprot_id": "P22939",
+    "protein_name": "Farnesyl diphosphate synthase",
+    "gene": "ispA",
+    "organism": "Escherichia coli (strain K12)",
+    "ec_number": "2.5.1.10",
+    "evidence": "Bacterial ortholog of ERG20; identical EC 2.5.1.10; carries PF00348/IPR000092; E. coli FPP synthase in the MEP/isoprenoid pathway supplying ubiquinone and prenylation."
+  },
+  {
+    "uniprot_id": "P05369",
+    "protein_name": "Farnesyl pyrophosphate synthase",
+    "gene": "Fdps",
+    "organism": "Rattus norvegicus (Rat)",
+    "ec_number": "2.5.1.10; 2.5.1.1",
+    "evidence": "Mammalian ortholog of ERG20; identical EC 2.5.1.10; carries PF00348/IPR000092; rat FPP synthase in cholesterol biosynthesis; well-characterized bisphosphonate target."
+  },
+  {
+    "uniprot_id": "Q920E5",
+    "protein_name": "Farnesyl pyrophosphate synthase",
+    "gene": "Fdps",
+    "organism": "Mus musculus (Mouse)",
+    "ec_number": "2.5.1.10; 2.5.1.1",
+    "evidence": "Mammalian ortholog of ERG20; identical EC 2.5.1.10; carries PF00348/IPR000092; mouse FPP synthase in mevalonate/cholesterol pathway; model-organism counterpart of human FDPS."
+  },
+  {
+    "uniprot_id": "P49350",
+    "protein_name": "Farnesyl pyrophosphate synthase",
+    "gene": "FPS1",
+    "organism": "Artemisia annua (Sweet wormwood)",
+    "ec_number": "2.5.1.10; 2.5.1.1",
+    "evidence": "Plant ortholog of ERG20; identical EC 2.5.1.10; carries PF00348/IPR000092; supplies FPP for sesquiterpene (artemisinin) biosynthesis in A. annua."
+  }
+]

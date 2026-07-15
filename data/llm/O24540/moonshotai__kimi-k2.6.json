@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P31686",
+    "evidence": "Direct ortholog of O24540 (~72% identity) with experimentally validated EC 6.2.1.12 activity on 4-coumarate, caffeate and ferulate; contains the diagnostic AMP-binding Box I/II and C-terminal CoA-binding motifs; essential for lignin and flavonoid biosynthesis in Arabidopsis."
+  },
+  {
+    "uniprot_id": "P31687",
+    "evidence": "Paralogous Arabidopsis 4CL isoform that shares the ANL superfamily architecture; confirmed ATP-dependent CoA ligation of hydroxycinnamates (EC 6.2.1.12); exhibits a distinct, broader substrate preference toward sinapate and ferulate compared with 4CL1."
+  },
+  {
+    "uniprot_id": "P42946",
+    "evidence": "Closely related Arabidopsis paralog retaining the conserved catalytic GEICIRG motif and Lys residues required for adenylation/thioester formation; demonstrated 4-coumarate-CoA ligase activity; preferentially associated with flavonoid and anthocyanin branches."
+  },
+  {
+    "uniprot_id": "Q9LDA2",
+    "evidence": "Fourth Arabidopsis 4CL paralog nested within the phenylpropanoid clade; retains the PF00501 AMP-binding domain and all signature 4CL active-site determinants; functionally implicated in hydroxycinnamate metabolism with distinct spatiotemporal expression."
+  },
+  {
+    "uniprot_id": "P14913",
+    "evidence": "Same-species (Petroselinum crispum) paralog of O24540 with >80% sequence identity and identical domain organization; biochemically confirmed to possess EC 6.2.1.12 activity; differentially regulated upon fungal-elicitor treatment."
+  },
+  {
+    "uniprot_id": "Q8LPS5",
+    "evidence": "Eudicot ortholog from tomato; functionally complements 4CL deficiency in heterologous systems; catalyzes ATP-dependent activation of 4-coumarate to its CoA ester; involved in phenylpropanoid metabolism and stress responses."
+  },
+  {
+    "uniprot_id": "Q9SPK9",
+    "evidence": "Ortholog from Lithospermum erythrorhizon required for shikonin specialized metabolism; experimentally shown to convert 4-coumarate to 4-coumaroyl-CoA; harbors the diagnostic Box I (VIGLTSGTT) and Box II (GEICIRG) sequences."
+  },
+  {
+    "uniprot_id": "Q6Z7T5",
+    "evidence": "Monocot ortholog from rice with validated EC 6.2.1.12 activity; plays a role in lignin deposition; conserves the C-terminal CoA-binding signature and the catalytic dyad characteristic of the ANL superfamily."
+  },
+  {
+    "uniprot_id": "Q9AR07",
+    "evidence": "Woody plant ortholog from quaking aspen; biochemically characterized to activate 4-coumarate and caffeate; central to lignin biosynthesis; high structural homology to O24540 across both the adenylation and thioester-forming domains."
+  },
+  {
+    "uniprot_id": "Q9ZPB5",
+    "evidence": "Gymnosperm ortholog from loblolly pine; confirmed 4-coumarate-CoA ligase activity supporting conifer lignin formation; shares the conserved ATP/Mg²⁺-binding and CoA-recognition determinants that define EC 6.2.1.12 enzymes."
+  }
+]

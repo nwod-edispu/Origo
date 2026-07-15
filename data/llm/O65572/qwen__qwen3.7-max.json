@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9LZU4",
+    "evidence": "Belongs to the same carotenoid oxygenase family (RPE65 domain) as CCD1; catalyzes the cleavage of carotenoids at specific double bonds to produce apocarotenoids, sharing high sequence and structural homology with O65572."
+  },
+  {
+    "uniprot_id": "Q94JB3",
+    "evidence": "Functionally related carotenoid cleavage dioxygenase involved in the strigolactone biosynthesis pathway; shares the conserved RPE65 domain and iron-coordinating histidine residues essential for EC 1.13.11.- dioxygenase activity."
+  },
+  {
+    "uniprot_id": "Q9C5U8",
+    "evidence": "Another carotenoid cleavage dioxygenase acting downstream of CCD7 in strigolactone biosynthesis; possesses the characteristic carotenoid oxygenase fold and non-heme iron-dependent catalytic mechanism similar to CCD1."
+  },
+  {
+    "uniprot_id": "O65573",
+    "evidence": "Shares the RPE65 structural fold and non-heme iron-dependent dioxygenase mechanism with CCD1; cleaves 9-cis-epoxycarotenoids in ABA biosynthesis, representing a closely related functional clade within the carotenoid oxygenase superfamily."
+  },
+  {
+    "uniprot_id": "Q8VYI9",
+    "evidence": "Direct ortholog of Arabidopsis CCD1 in tomato; exhibits identical EC 1.13.11.69-like carotenoid cleavage activity at the 9,10 and 9',10' double bonds to produce volatile apocarotenoids, with high sequence identity to O65572."
+  },
+  {
+    "uniprot_id": "Q8VYI8",
+    "evidence": "Close paralog of LeCCD1A in tomato; shares high sequence identity with O65572 and catalyzes the same oxidative cleavage of carotenoids, contributing to flavor and aroma compound biosynthesis via the same enzymatic mechanism."
+  },
+  {
+    "uniprot_id": "Q7XJ82",
+    "evidence": "Direct ortholog of CCD1 in rice; functionally characterized to cleave various carotenoid substrates at the 9,10 double bond, possessing the conserved catalytic histidines and RPE65 domain required for dioxygenase activity."
+  },
+  {
+    "uniprot_id": "Q8W4K2",
+    "evidence": "Belongs to the CCD family and cleaves zeaxanthin to produce crocetin; shares the non-heme iron-dependent oxygenase mechanism, RPE65 structural fold, and substrate-binding pocket characteristics with CCD1."
+  },
+  {
+    "uniprot_id": "Q8W4K3",
+    "evidence": "CCD1 ortholog in petunia; functionally characterized for the cleavage of carotenoids to produce beta-ionone and other volatiles, sharing high sequence similarity and identical catalytic residues with O65572."
+  },
+  {
+    "uniprot_id": "A5B8W2",
+    "evidence": "Direct CCD1 ortholog in grapevine involved in the production of C13 apocarotenoid volatiles; shares the conserved RPE65 domain, iron-coordinating residues, and specific 9,10-cleavage catalytic mechanism with O65572."
+  }
+]

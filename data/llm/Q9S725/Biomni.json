@@ -1,0 +1,72 @@
+[
+  {
+    "uniprot_id": "Q42524",
+    "protein_name": "4-coumarate--CoA ligase 1",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed paralog of the reference Q9S725 (4CL2); exact EC 6.2.1.12 annotation with experimental evidence (PubMed:10417722); catalyzes CoA thioester formation of hydroxy-/methoxy-cinnamic acids for phenylpropanoid-derived compounds (lignin, flavonoids, anthocyanins, suberin); shares the two-step adenylation/thioesterification ANL mechanism and 24 ATP/AMP-binding-site residues with Q9S725."
+  },
+  {
+    "uniprot_id": "P41636",
+    "protein_name": "4-coumarate--CoA ligase",
+    "organism": "Pinus taeda (loblolly pine, gymnosperm)",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed gymnosperm 4CL; exact EC 6.2.1.12; annotated as carboxylate--CoA ligase using 4-coumarate via the two-step adenylation/thioesterification mechanism; represents the lignin-biosynthesis 4CL lineage in conifers, functionally orthologous to Q9S725 in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "P31687",
+    "protein_name": "4-coumarate--CoA ligase 2",
+    "organism": "Glycine max (soybean, legume)",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed legume 4CL; exact EC 6.2.1.12; annotated 4-coumarate carboxylate--CoA ligase using the canonical ANL two-step mechanism; functions in phenylpropanoid/lignin biosynthesis, directly comparable to Q9S725."
+  },
+  {
+    "uniprot_id": "P17814",
+    "protein_name": "4-coumarate--CoA ligase 1",
+    "organism": "Oryza sativa subsp. japonica (rice, monocot)",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed monocot 4CL; exact EC 6.2.1.12 with experimental evidence (PubMed:21807887, PubMed:23246835); activates multiple hydroxycinnamates (cinnamate, 4-coumarate, caffeate, ferulate) for monolignol and phenolic secondary-metabolite biosynthesis; 24 ATP/AMP-binding-site residues confirm ANL superfamily membership; functionally orthologous to Q9S725."
+  },
+  {
+    "uniprot_id": "O54075",
+    "protein_name": "4-coumarate--CoA ligase",
+    "organism": "Cereibacter sphaeroides (proteobacterium)",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed bacterial 4CL; exact EC 6.2.1.12; converts p-coumaric acid into p-coumaryl-CoA to activate the photoactive yellow protein (PYP) chromophore; demonstrates that bona fide 4-coumarate-CoA ligase activity exists outside plants within the ANL superfamily, functionally parallel to Q9S725 despite a distinct biological role."
+  },
+  {
+    "uniprot_id": "O69140",
+    "protein_name": "4-coumarate--CoA ligase",
+    "organism": "Rhodobacter capsulatus (proteobacterium)",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed bacterial 4CL; exact EC 6.2.1.12; converts p-coumaric acid into p-coumaryl-CoA for PYP chromophore activation (by similarity to Cereibacter ortholog); a second independent bacterial lineage with confirmed 4-coumarate-CoA ligase activity, reinforcing cross-kingdom conservation of the Q9S725 catalytic function."
+  },
+  {
+    "uniprot_id": "P42516",
+    "protein_name": "4-coumarate--CoA ligase",
+    "organism": "Halorhodospira halophila (purple sulfur bacterium)",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed bacterial 4CL; exact EC 6.2.1.12; converts p-coumaric acid into p-coumaryl-CoA for PYP chromophore activation; a third bacterial lineage (halophilic gammaproteobacterium) with the same 4-coumarate-CoA ligase activity as Q9S725, illustrating broad bacterial conservation of this ANL-superfamily enzyme."
+  },
+  {
+    "uniprot_id": "Q54P77",
+    "protein_name": "Probable 4-coumarate--CoA ligase 1",
+    "organism": "Dictyostelium discoideum (cellular slime mold, amoeba)",
+    "ec_number": "6.2.1.12",
+    "evidence": "Swiss-Prot reviewed amoebal 4CL; exact EC 6.2.1.12; annotated carboxylate--CoA ligase that may use 4-coumarate via the two-step adenylation/thioesterification ANL mechanism; the only non-plant/non-bacterial eukaryote with curated EC 6.2.1.12 annotation, extending the functional relatedness to Q9S725 into Amoebozoa."
+  },
+  {
+    "uniprot_id": "S5M744",
+    "protein_name": "Feruloyl-CoA synthase",
+    "organism": "Streptomyces sp. (actinobacterium)",
+    "ec_number": "6.2.1.34",
+    "evidence": "Swiss-Prot reviewed actinobacterial acyl-CoA ligase; EC 6.2.1.34 (ferulate--CoA ligase, a sibling phenylpropanoid CoA-ligase in the ANL superfamily); experimentally characterized substrate profile explicitly states 'Active also with caffeate and 4-coumarate', providing direct evidence of EC 6.2.1.12-like activity on the canonical 4CL substrate; 4 ATP/AMP-binding-site residues; involved in lignin-derived aromatic degradation."
+  },
+  {
+    "uniprot_id": "Q9EY88",
+    "protein_name": "Feruloyl-CoA synthase",
+    "organism": "Amycolatopsis sp. (actinobacterium)",
+    "ec_number": "6.2.1.34",
+    "evidence": "Swiss-Prot reviewed actinobacterial acyl-CoA ligase; EC 6.2.1.34 (ferulate--CoA ligase, sibling phenylpropanoid CoA-ligase); catalyzes ferulate->feruloyl-CoA via the two-step ANL adenylation/thioesterification mechanism; 7 ATP/AMP-binding-site residues; catalyzes the first step in converting ferulic acid (a hydroxycinnamate overlapping the 4CL substrate class) to vanillin, functionally related to Q9S725 in hydroxycinnamate activation."
+  }
+]

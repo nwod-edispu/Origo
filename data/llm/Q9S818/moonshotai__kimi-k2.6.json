@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P41090",
+    "evidence": "Direct ortholog of Arabidopsis F3H (Q9S818) from Solanaceae; catalyzes the identical 3β-hydroxylation of flavanones (e.g., naringenin → dihydrokaempferol) using Fe(II) and 2-oxoglutarate; shares the canonical 2-His-1-carboxylate facial triad and >70 % sequence identity with Q9S818."
+  },
+  {
+    "uniprot_id": "Q9XHP5",
+    "evidence": "Monocot F3H ortholog (Oryza sativa); functionally validated in anthocyanin and flavonoid pathways; exhibits the same substrate preference for flavanones and identical EC 1.14.11.9 chemistry, with conserved active-site residues for 2-OG coordination."
+  },
+  {
+    "uniprot_id": "Q8W1C8",
+    "evidence": "Grass-family F3H (Zea mays) required for 3-deoxyflavonoid and phlobaphene pigment biosynthesis; performs the same dioxygenation of flavanones to dihydroflavonols, indicating EC 1.14.11.9-like activity and pathway functional equivalence."
+  },
+  {
+    "uniprot_id": "A5BCJ7",
+    "evidence": "Eudicot F3H from grape (Vitis vinifera); catalyzes the committed step toward proanthocyanidin and anthocyanin synthesis; high structural conservation with Q9S818 and identical substrate/cofactor requirements."
+  },
+  {
+    "uniprot_id": "Q9XHP4",
+    "evidence": "Dicot F3H ortholog (Perilla frutescens); cloned flavonoid 2-ODD that hydroxylates flavanones at C-3; same enzymatic mechanism and product profile as Q9S818, supporting EC 1.14.11.9 functional orthology."
+  },
+  {
+    "uniprot_id": "O22204",
+    "evidence": "Arabidopsis flavonol synthase 1 (FLS1, EC 1.14.11.23); phylogenetically the closest paralog to F3H in Arabidopsis; acts on dihydroflavonols (the direct products of F3H) via the same 2-oxoglutarate/Fe(II)-dependent dioxygenase mechanism and shares the same structural fold."
+  },
+  {
+    "uniprot_id": "Q96323",
+    "evidence": "Arabidopsis anthocyanidin synthase (ANS/LDOX, EC 1.14.11.19); downstream flavonoid 2-ODD that oxidizes leucoanthocyanidins to anthocyanidins; phylogenetically co-clustered with F3H and utilizes identical cofactors, reflecting EC 1.14.11.9-like dioxygenase chemistry on a related flavonoid skeleton."
+  },
+  {
+    "uniprot_id": "Q7XZQ8",
+    "evidence": "Parsley flavone synthase I (FNS I, EC 1.14.11.22); a 2-ODD that competes with F3H for the same flavanone substrates at a metabolic branch point; catalyzes oxidative desaturation of the C-ring, demonstrating substrate-overlap and mechanistic similarity to F3H."
+  },
+  {
+    "uniprot_id": "Q9FMM9",
+    "evidence": "Arabidopsis flavonol synthase 3 (FLS3); paralog of FLS1 and F3H; maintains the conserved 2-OG/Fe(II)-dependent dioxygenase active site; functionally redundant in converting dihydroflavonols to flavonols, thereby extending the F3H reaction sequence."
+  },
+  {
+    "uniprot_id": "Q6U5L5",
+    "evidence": "Grape anthocyanidin synthase (Vitis vinifera ANS); ortholog of Arabidopsis LDOX; functionally coupled to F3H in the anthocyanin pathway; catalyzes C-3 hydroxylation/oxidation of leucoanthocyanidins with the same 2-ODD mechanism, representing a direct downstream functional relative."
+  }
+]

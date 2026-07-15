@@ -1,0 +1,62 @@
+[
+  {
+    "uniprot_id": "P04035",
+    "organism": "Homo sapiens",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase (HMGCR)",
+    "evidence": "Reviewed Swiss-Prot, PE1 (protein-level evidence). Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Carries Pfam PF00368, InterPro IPR004554 (class I), and all four PROSITE HMG-CoA reductase motifs with conserved active-site residues. GO:0004420 (NADPH-dependent HMGR activity) and mevalonate-pathway/cholesterol biosynthesis annotations. Most experimentally characterized class I HMGR: 24 PDB structures (e.g. 1DQ8, 3BGL) including statin-bound complexes; the molecular target of statin drugs. Same enzyme family and catalytic mechanism as the reference."
+  },
+  {
+    "uniprot_id": "P12683",
+    "organism": "Saccharomyces cerevisiae",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase 1 (HMG1)",
+    "evidence": "Reviewed Swiss-Prot, PE1. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), full PROSITE motif set, conserved active sites. GO:0004420 and ergosterol/isoprenoid biosynthesis annotations. Canonical fungal class I HMGR; HMG1 is the rate-limiting mevalonate-pathway enzyme in yeast and a classic model for ER-membrane HMGR regulation, directly analogous to the reference's role in plant isoprenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P12684",
+    "organism": "Saccharomyces cerevisiae",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase 2 (HMG2)",
+    "evidence": "Reviewed Swiss-Prot, PE1. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Same domain architecture as HMG1 (Pfam PF00368, InterPro IPR004554 class I, PROSITE motifs, conserved active sites) and GO:0004420/ergosterol biosynthesis. Functionally redundant paralog of HMG1; together they represent the duplicated HMGR gene pair seen across eukaryotes, mirroring the HMGR1/HMGR2 paralogy in Panax and Arabidopsis."
+  },
+  {
+    "uniprot_id": "P14891",
+    "organism": "Arabidopsis thaliana",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase 1 (HMGR1)",
+    "evidence": "Reviewed Swiss-Prot, PE1. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), PROSITE motifs, conserved active sites; 2 PDB structures (7ULI, 8ECG). GO:0004420 and sterol/isoprenoid biosynthesis via mevalonate pathway. Direct plant ortholog of PgHMGR1 and the best-characterized plant class I HMGR; the reference's own FUNCTION annotation is inferred by similarity to this entry (ECO:0000250|UniProtKB:P14891), making it the closest functionally characterized relative."
+  },
+  {
+    "uniprot_id": "P43256",
+    "organism": "Arabidopsis thaliana",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase 2 (HMGR2)",
+    "evidence": "Reviewed Swiss-Prot, PE2 (transcript-level). Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), PROSITE motifs, conserved active sites. GO:0004420 plus sterol and triterpenoid biosynthesis annotations. Paralog of Arabidopsis HMGR1; the HMGR1/HMGR2 pair in Arabidopsis parallels the PgHMGR1/PgHMGR2 pair in Panax, and its triterpenoid-biosynthesis GO term directly matches the reference's ginsenoside-pathway role."
+  },
+  {
+    "uniprot_id": "Q03163",
+    "organism": "Catharanthus roseus",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+    "evidence": "Reviewed Swiss-Prot, PE2. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), PROSITE motifs, conserved active sites. GO:0004420 plus saponin, triterpenoid, and sterol biosynthesis and jasmonate-response annotations. A medicinal-plant HMGR that, like PgHMGR1, supplies the mevalonate precursor for specialized triterpenoid/monoterpenoid alkaloid biosynthesis; its saponin-biosynthesis GO term is the same pathway term annotated on the reference (GO:0016135)."
+  },
+  {
+    "uniprot_id": "Q0DY59",
+    "organism": "Oryza sativa subsp. japonica",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase 1",
+    "evidence": "Reviewed Swiss-Prot, PE2. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), PROSITE motifs, conserved active sites. GO:0004420 and sterol/isoprenoid biosynthesis annotations. Monocot class I HMGR providing the mevalonate-pathway committed step for phytosterol and isoprenoid production; extends the plant functional-analog set beyond eudicots, confirming EC 1.1.1.34-like activity is conserved across angiosperm lineages."
+  },
+  {
+    "uniprot_id": "Q4WHZ1",
+    "organism": "Aspergillus fumigatus",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase 1",
+    "evidence": "Reviewed Swiss-Prot, PE1. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), full PROSITE motif set, conserved active sites. GO:0004420 and ergosterol/isoprenoid biosynthesis annotations. Filamentous-fungal class I HMGR; the mevalonate-pathway committed step supplying ergosterol and non-ribosomal peptide (siderophore) isoprenoid precursors, demonstrating the same EC 1.1.1.34 activity in a distinct fungal lineage."
+  },
+  {
+    "uniprot_id": "Q3S2U3",
+    "organism": "Monascus pilosus",
+    "protein_name": "3-hydroxy-3-methylglutaryl coenzyme A reductase mokG",
+    "evidence": "Reviewed Swiss-Prot, PE1. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), PROSITE motifs, conserved active sites. GO:0004420 and ergosterol/isoprenoid biosynthesis. Functionally distinctive: encoded by the mokG gene in the monacolin K (lovastatin) biosynthetic gene cluster of Monascus, directly linking EC 1.1.1.34 activity to specialized isoprenoid/statin metabolism — a fungal parallel to the reference's specialized triterpenoid (ginsenoside) pathway role."
+  },
+  {
+    "uniprot_id": "Q10283",
+    "organism": "Schizosaccharomyces pombe",
+    "protein_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+    "evidence": "Reviewed Swiss-Prot, PE1. Curated EC 1.1.1.34 with identical catalytic reaction to A0A0A1C3I2. Pfam PF00368, InterPro IPR004554 (class I), PROSITE motifs, conserved active sites. GO:0004420 plus ergosterol and farnesyl/isopentenyl diphosphate biosynthesis via mevalonate pathway. The sole HMGR in fission yeast and a well-studied model for sterol-sensing / ER-degradation regulation of class I HMGR, providing an evolutionarily distinct fungal representative of the same enzyme family and pathway."
+  }
+]

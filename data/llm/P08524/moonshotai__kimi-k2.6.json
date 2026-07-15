@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Direct human ortholog of ERG20 with identical EC 2.5.1.10 activity; ~38% sequence identity; functionally complements yeast erg20Δ; contains two conserved DDXXD motifs characteristic of trans-prenyltransferases."
+  },
+  {
+    "uniprot_id": "P22938",
+    "evidence": "Bacterial FPP synthase (EC 2.5.1.10); ~28% identity to ERG20; essential for E. coli isoprenoid biosynthesis; crystal structure (PDB 1UBW) shows superimposable homodimeric active site and DDXXD motifs."
+  },
+  {
+    "uniprot_id": "Q38858",
+    "evidence": "Plant cytosolic FPP synthase (EC 2.5.1.10); ~35% identity to ERG20; possesses tandem DDXXD motifs; generates FPP for sterol and sesquiterpene pathways; functionally complements yeast erg20Δ."
+  },
+  {
+    "uniprot_id": "Q03252",
+    "evidence": "Mammalian FPP synthase ortholog; >90% identity to human FDPS; identical EC 2.5.1.10 activity; essential for embryonic development; conserved trans-prenyltransferase domain architecture."
+  },
+  {
+    "uniprot_id": "P54371",
+    "evidence": "Gram-positive bacterial FPP synthase (EC 2.5.1.10); ~30% identity to ERG20; produces FPP for menaquinone and dolichol biosynthesis; contains the characteristic catalytic DDXXD motifs."
+  },
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human geranylgeranyl diphosphate synthase (EC 2.5.1.29); ~30% identity to ERG20; uses FPP as a direct substrate to add a third IPP unit; shares homodimeric structure and DDXXD motifs; sequential metabolic partner in the pathway."
+  },
+  {
+    "uniprot_id": "P78740",
+    "evidence": "Yeast paralog of ERG20; catalyzes FPP + IPP → GGPP; ~25% identity; same all-alpha fold and DDXXD signatures; genetically interacts with ERG20 as the immediate downstream prenyltransferase."
+  },
+  {
+    "uniprot_id": "P9WGR1",
+    "evidence": "Essential mycobacterial FPP synthase (EC 2.5.1.10); ~32% identity to ERG20; validated drug target; crystal structures with bisphosphonate inhibitors reveal a conserved active site topology."
+  },
+  {
+    "uniprot_id": "Q8I3W2",
+    "evidence": "Apicomplexan FPP synthase (EC 2.5.1.10); ~30% identity to ERG20; essential for parasite isoprenoid metabolism; inhibited by bisphosphonates targeting the DDXXD pocket; functionally complements yeast erg20Δ."
+  },
+  {
+    "uniprot_id": "Q57648",
+    "evidence": "Hyperthermophilic archaeal FPP synthase (EC 2.5.1.10); ~28% identity to ERG20; thermostable ortholog with conserved DDXXD motifs; structural studies confirm the canonical trans-prenyltransferase fold."
+  }
+]

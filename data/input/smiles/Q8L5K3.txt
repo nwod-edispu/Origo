@@ -1,0 +1,1 @@
+CC(C)=CCC\C(C)=C\COP([O-])(=O)OP([O-])([O-])=O

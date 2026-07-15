@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9Z0G9",
+    "evidence": "High sequence identity to Q8L5K3; characterized as (-)-limonene synthase in Mentha x piperita."
+  },
+  {
+    "uniprot_id": "Q8L5K2",
+    "evidence": "Orthologous (-)-limonene synthase from Mentha aquatica, sharing high homology with Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q4U3F4",
+    "evidence": "Characterized (+)-limonene synthase from Citrus limon, sharing the conserved terpene synthase domain."
+  },
+  {
+    "uniprot_id": "Q8H2B4",
+    "evidence": "Citrus sinensis (+)-limonene synthase, functionally related to Q8L5K3 with EC 4.2.3.20 activity."
+  },
+  {
+    "uniprot_id": "Q9XF03",
+    "evidence": "Perilla frutescens (-)-limonene synthase, shares conserved active site motifs with Mentha spicata synthase."
+  },
+  {
+    "uniprot_id": "O81193",
+    "evidence": "Schizonepeta tenuifolia (-)-limonene synthase, a Lamiaceae family ortholog of Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q94G53",
+    "evidence": "Abies grandis (-)-limonene synthase, a gymnosperm terpene synthase with EC 4.2.3.20 activity."
+  },
+  {
+    "uniprot_id": "Q8W275",
+    "evidence": "Citrus unshiu (+)-limonene synthase, catalyzes the same biochemical reaction (EC 4.2.3.20)."
+  },
+  {
+    "uniprot_id": "Q84M14",
+    "evidence": "Carica papaya limonene synthase, functionally related plant terpene synthase."
+  },
+  {
+    "uniprot_id": "Q2XCV5",
+    "evidence": "Pinus sitchensis (+)-limonene synthase, shares the core terpene synthase fold and limonene-producing activity."
+  }
+]

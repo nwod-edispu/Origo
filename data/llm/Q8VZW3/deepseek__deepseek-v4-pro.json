@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Chalcone isomerase from Medicago sativa (alfalfa). Shares high sequence identity with Arabidopsis CHI (Q8VZW3) and has been biochemically confirmed to catalyse the isomerisation of naringenin chalcone to naringenin (EC 5.5.1.6)."
+  },
+  {
+    "uniprot_id": "P11650",
+    "evidence": "Chalcone isomerase from Petunia hybrida. Well-characterised type I CHI; complements Arabidopsis chi mutants and converts 6'-hydroxychalcone to flavanone in vitro."
+  },
+  {
+    "uniprot_id": "P14298",
+    "evidence": "Chalcone isomerase from Phaseolus vulgaris (kidney bean). Experimentally verified CHI activity; closely related to Q8VZW3 and functions in the flavonoid pathway."
+  },
+  {
+    "uniprot_id": "Q9FUB5",
+    "evidence": "Type II chalcone isomerase from Glycine max (soybean). Legume-specific CHI that accepts both naringenin chalcone and isoliquiritigenin, producing flavanone and liquiritigenin, respectively. Essential for isoflavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9ZP17",
+    "evidence": "Chalcone isomerase from Zea mays (maize). Orthologue of Arabidopsis CHI; recombinant protein exhibits robust chalcone isomerase activity with typical type I specificity."
+  },
+  {
+    "uniprot_id": "Q7XQY5",
+    "evidence": "Chalcone isomerase from Oryza sativa subsp. japonica (rice). Annotated as CHI with conserved catalytic residues; functional expression confirms EC 5.5.1.6 activity."
+  },
+  {
+    "uniprot_id": "Q9M6V3",
+    "evidence": "Chalcone isomerase from Vitis vinifera (grape). Shares the CHI fold and key active-site residues with Q8VZW3; shown to isomerise chalcones in flavonoid-producing tissues."
+  },
+  {
+    "uniprot_id": "Q9ZP16",
+    "evidence": "Chalcone isomerase from Hordeum vulgare (barley). Plant type I CHI with demonstrated catalytic activity on naringenin chalcone; closely related to the Arabidopsis enzyme."
+  },
+  {
+    "uniprot_id": "Q9ZP15",
+    "evidence": "Chalcone isomerase from Pueraria lobata (kudzu). A legume type II CHI that converts both 6'-hydroxychalcone and isoliquiritigenin, supporting isoflavone production; functionally analogous to soybean CHI2."
+  },
+  {
+    "uniprot_id": "A0A0E3UJX0",
+    "evidence": "Flavin-dependent chalcone isomerase from Eubacterium ramulus. Although structurally unrelated to plant CHIs, it catalyses the identical intramolecular cyclisation (EC 5.5.1.6) and has been characterised kinetically and mechanistically."
+  }
+]

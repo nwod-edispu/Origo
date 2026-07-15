@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P24482",
+    "evidence": "Direct paralog of P24481 in Solanum tuberosum (PAL2) sharing extremely high sequence identity and identical active site residues for EC 4.3.1.24 activity."
+  },
+  {
+    "uniprot_id": "P45728",
+    "evidence": "Nicotiana tabacum PAL, a closely related Solanaceae family member with high sequence homology and conserved Ala-Ser-Gly triad required for MIO cofactor formation."
+  },
+  {
+    "uniprot_id": "P07218",
+    "evidence": "Arabidopsis thaliana PAL1, a well-characterized plant aromatic amino acid lyase with demonstrated EC 4.3.1.24 activity and high sequence similarity."
+  },
+  {
+    "uniprot_id": "P19142",
+    "evidence": "Arabidopsis thaliana PAL2, a closely related isoform involved in phenylpropanoid biosynthesis sharing conserved catalytic machinery with P24481."
+  },
+  {
+    "uniprot_id": "P11522",
+    "evidence": "Phaseolus vulgaris PAL1, a highly conserved legume PAL with verified phenylalanine ammonia-lyase activity and conserved active site architecture."
+  },
+  {
+    "uniprot_id": "P14717",
+    "evidence": "Petunia hybrida PAL, another Solanaceae family PAL sharing high sequence similarity and conserved substrate-binding residues."
+  },
+  {
+    "uniprot_id": "Q42667",
+    "evidence": "Oryza sativa subsp. japonica PAL, a monocot homolog containing the conserved active site residues and MIO-forming motif."
+  },
+  {
+    "uniprot_id": "Q9SMK9",
+    "evidence": "Zea mays PAL, a monocot enzyme with high sequence similarity and demonstrated phenylalanine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Rhodotorula toruloides PAL, a well-studied fungal PAL that shares the conserved MIO-dependent catalytic mechanism and structural homology."
+  },
+  {
+    "uniprot_id": "P25872",
+    "evidence": "Ipomoea batatas PAL, a closely related Solanales PAL sharing high sequence identity and conserved catalytic residues with P24481."
+  }
+]

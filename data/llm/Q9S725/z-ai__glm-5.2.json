@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O24591",
+    "evidence": "4-coumarate--CoA ligase 2, involved in phenylpropanoid pathway, shares high sequence similarity with Q9S725."
+  },
+  {
+    "uniprot_id": "Q9SUR6",
+    "evidence": "4-coumarate--CoA ligase-like 1, functionally related to phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "Q9S725",
+    "evidence": "The query protein itself, 4-coumarate--CoA ligase 1, EC 6.2.1.12."
+  },
+  {
+    "uniprot_id": "Q9LZU4",
+    "evidence": "4-coumarate--CoA ligase-like 3, involved in secondary metabolite biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9S726",
+    "evidence": "4-coumarate--CoA ligase 3, shares functional similarity and substrate specificity."
+  },
+  {
+    "uniprot_id": "Q9FZS2",
+    "evidence": "4-coumarate--CoA ligase-like 2, related to phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "P31689",
+    "evidence": "4-coumarate--CoA ligase, well-characterized enzyme in the phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "Q42589",
+    "evidence": "4-coumarate--CoA ligase, involved in lignin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9SP04",
+    "evidence": "4-coumarate--CoA ligase-like 4, predicted to have similar ligase activity."
+  },
+  {
+    "uniprot_id": "Q9M0A3",
+    "evidence": "4-coumarate--CoA ligase-like 5, involved in phenylpropanoid biosynthesis."
+  }
+]

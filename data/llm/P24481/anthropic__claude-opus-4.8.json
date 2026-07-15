@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P45728",
+    "evidence": "Phenylalanine ammonia-lyase from Rhodosporidium toruloides; well-characterized PAL with EC 4.3.1.24 activity, catalyzes deamination of L-phenylalanine to trans-cinnamate."
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Phenylalanine ammonia-lyase from Petroselinum crispum (parsley); classic plant PAL with MIO-cofactor, EC 4.3.1.24 activity, structurally homologous to P24481."
+  },
+  {
+    "uniprot_id": "Q68G84",
+    "evidence": "Phenylalanine ammonia-lyase from Nicotiana tabacum; plant PAL catalyzing conversion of L-Phe to cinnamic acid in phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Phenylalanine ammonia-lyase 1 (PAL1) from Arabidopsis thaliana; key entry enzyme of phenylpropanoid biosynthesis, EC 4.3.1.24."
+  },
+  {
+    "uniprot_id": "P45724",
+    "evidence": "Phenylalanine ammonia-lyase from Solanum tuberosum (potato); plant PAL homolog with MIO catalytic mechanism and ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P14166",
+    "evidence": "Phenylalanine ammonia-lyase from Glycine max (soybean); functions in lignin/flavonoid biosynthesis, EC 4.3.1.24 like P24481."
+  },
+  {
+    "uniprot_id": "Q9SMK9",
+    "evidence": "Phenylalanine ammonia-lyase from Pinus taeda; gymnosperm PAL with conserved Ala-Ser-Gly MIO motif and PAL catalytic activity."
+  },
+  {
+    "uniprot_id": "P19142",
+    "evidence": "Phenylalanine ammonia-lyase from Phaseolus vulgaris (bean); well-studied plant PAL involved in defense phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "P24481",
+    "evidence": "Reference Phenylalanine ammonia-lyase (Petroselinum/Phaseolus PAL); the query enzyme itself, EC 4.3.1.24."
+  },
+  {
+    "uniprot_id": "Q42609",
+    "evidence": "Phenylalanine ammonia-lyase from Medicago sativa (alfalfa); plant PAL homolog with deaminase activity converting Phe to trans-cinnamate."
+  }
+]

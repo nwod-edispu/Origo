@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Isozyme of P24481 in Arabidopsis thaliana (PAL2) with confirmed phenylalanine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P45724",
+    "evidence": "Arabidopsis thaliana PAL3, a functionally related isozyme involved in the phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "Q9SS45",
+    "evidence": "Arabidopsis thaliana PAL4, shares high sequence homology and EC 4.3.1.24 activity with PAL1."
+  },
+  {
+    "uniprot_id": "P10248",
+    "evidence": "Petroselinum crispum (Parsley) PAL, a well-characterized plant homolog with identical catalytic function."
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Solanum tuberosum (Potato) PAL, functionally related enzyme involved in plant defense and secondary metabolism."
+  },
+  {
+    "uniprot_id": "P27991",
+    "evidence": "Glycine max (Soybean) PAL, shares the conserved MIO prosthetic group required for EC 4.3.1.24 activity."
+  },
+  {
+    "uniprot_id": "P14166",
+    "evidence": "Oryza sativa (Rice) PAL, a monocot ortholog that catalyzes the same deamination of L-phenylalanine."
+  },
+  {
+    "uniprot_id": "Q01861",
+    "evidence": "Nicotiana sylvestris PAL, exhibits strong structural and functional conservation with Arabidopsis PALs."
+  },
+  {
+    "uniprot_id": "P45726",
+    "evidence": "Phaseolus vulgaris (Kidney bean) PAL, experimentally validated EC 4.3.1.24 activity in legume phenylpropanoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P11543",
+    "evidence": "Rhodosporidium toruloides PAL, a fungal homolog that shares the same catalytic mechanism and MIO active site as plant PALs."
+  }
+]

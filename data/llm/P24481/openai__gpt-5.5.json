@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P11544",
+    "evidence": "UniProt-annotated phenylalanine ammonia-lyase; MIO-dependent aromatic amino-acid ammonia-lyase homolog, matching EC 4.3.1.24 chemistry of P24481."
+  },
+  {
+    "uniprot_id": "P45724",
+    "evidence": "Annotated PAL/EC 4.3.1.24-like plant ammonia-lyase; close functional paralog/homolog of the P24481 PAL family."
+  },
+  {
+    "uniprot_id": "P45725",
+    "evidence": "PAL-family entry annotated for phenylalanine deamination to trans-cinnamate; shares the conserved MIO-forming active-site motif characteristic of EC 4.3.1.24 enzymes."
+  },
+  {
+    "uniprot_id": "P14717",
+    "evidence": "Plant phenylalanine ammonia-lyase homolog; UniProt functional annotation and family membership support EC 4.3.1.24-like PAL activity."
+  },
+  {
+    "uniprot_id": "P19142",
+    "evidence": "Annotated phenylalanine ammonia-lyase; involved in phenylpropanoid metabolism and expected to catalyze L-phenylalanine ammonia elimination like P24481."
+  },
+  {
+    "uniprot_id": "P10248",
+    "evidence": "Reviewed PAL-family protein annotated with phenylalanine ammonia-lyase activity; conserved MIO enzyme architecture supports EC 4.3.1.24-like function."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Arabidopsis/plant PAL homolog annotated as phenylalanine ammonia-lyase; functionally tied to cinnamate/phenylpropanoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9S7G6",
+    "evidence": "PAL isoform homolog with UniProt annotation consistent with phenylalanine ammonia-lyase activity; same MIO-dependent aromatic amino-acid ammonia-lyase family as P24481."
+  },
+  {
+    "uniprot_id": "Q3M5Z3",
+    "evidence": "Cyanobacterial aromatic amino-acid ammonia-lyase characterized/annotated with PAL-like activity; MIO-dependent enzyme capable of phenylalanine deamination."
+  },
+  {
+    "uniprot_id": "Q9M0K9",
+    "evidence": "Plant PAL-family homolog annotated as phenylalanine ammonia-lyase-like; conserved catalytic machinery and pathway context indicate EC 4.3.1.24-like activity."
+  }
+]

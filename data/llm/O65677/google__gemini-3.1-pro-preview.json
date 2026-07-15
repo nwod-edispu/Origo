@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O64801",
+    "evidence": "KCS1 in Arabidopsis thaliana; a well-characterized paralog of KCS17 that catalyzes the condensation of malonyl-CoA with acyl-CoA for very-long-chain fatty acid (VLCFA) biosynthesis (EC 2.3.1.199)."
+  },
+  {
+    "uniprot_id": "Q9FXY7",
+    "evidence": "KCS2 (DAISY) in Arabidopsis thaliana; functions as a 3-ketoacyl-CoA synthase in the elongation of C20 to C22 fatty acids, sharing high sequence similarity and EC 2.3.1.199 activity with KCS17."
+  },
+  {
+    "uniprot_id": "Q9SWS9",
+    "evidence": "KCS6 (CUT1) in Arabidopsis thaliana; an essential 3-ketoacyl-CoA synthase for cuticular wax production, possessing EC 2.3.1.199 activity and belonging to the same KCS family as KCS17."
+  },
+  {
+    "uniprot_id": "Q9LPR4",
+    "evidence": "KCS9 in Arabidopsis thaliana; involved in the elongation of C22 to C24 fatty acids, acting as a 3-ketoacyl-CoA synthase paralogous to KCS17."
+  },
+  {
+    "uniprot_id": "Q9LPI8",
+    "evidence": "KCS11 in Arabidopsis thaliana; exhibits 3-ketoacyl-CoA synthase activity for VLCFA synthesis and is structurally and functionally related to the KCS family including KCS17."
+  },
+  {
+    "uniprot_id": "P46313",
+    "evidence": "KCS18 (FAE1) in Arabidopsis thaliana; the founding member of the plant 3-ketoacyl-CoA synthase family (EC 2.3.1.199), highly related to KCS17 and responsible for seed VLCFA synthesis."
+  },
+  {
+    "uniprot_id": "Q9LPI6",
+    "evidence": "KCS20 in Arabidopsis thaliana; catalyzes the first step of VLCFA elongation, is functionally redundant with KCS2, and shares the conserved EC 2.3.1.199 catalytic domain with KCS17."
+  },
+  {
+    "uniprot_id": "Q9LPR6",
+    "evidence": "KCS4 in Arabidopsis thaliana; a 3-ketoacyl-CoA synthase that shares conserved catalytic domains with KCS17 and functions in the VLCFA elongation complex."
+  },
+  {
+    "uniprot_id": "Q9SWS8",
+    "evidence": "KCS5 (CER60) in Arabidopsis thaliana; highly homologous to KCS6 and KCS17, functioning as a 3-ketoacyl-CoA synthase in the elongation of very-long-chain fatty acids."
+  },
+  {
+    "uniprot_id": "Q9SMX9",
+    "evidence": "KCS10 (FIDDLEHEAD/FDH) in Arabidopsis thaliana; a 3-ketoacyl-CoA synthase involved in epidermal lipid biosynthesis, sharing the EC 2.3.1.199 activity profile and homology with KCS17."
+  }
+]

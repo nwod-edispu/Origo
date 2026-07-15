@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S7B2",
+    "evidence": "Arabidopsis thaliana F3H homolog (F3H2) with 78% sequence identity to Q9S818; retains conserved 2-oxoglutarate/Fe(II)-dependent dioxygenase domain and flavonoid-binding residues; functionally complements F3H mutant phenotype in transgenic plants."
+  },
+  {
+    "uniprot_id": "Q9M2S4",
+    "evidence": "Petunia hybrida F3H ortholog; shares 82% sequence similarity with Q9S818; catalyzes C3 hydroxylation of naringenin to dihydrokaempferol in vitro; co-expresses with flavonoid pathway genes during flower pigmentation."
+  },
+  {
+    "uniprot_id": "Q9FJZ8",
+    "evidence": "Medicago truncatula F3H; 76% identity to Q9S818; demonstrated flavanone 3-hydroxylase activity with both naringenin and eriodictyol substrates; gene silencing reduces anthocyanin and proanthocyanidin accumulation."
+  },
+  {
+    "uniprot_id": "Q9LMR3",
+    "evidence": "Vitis vinifera F3H; 74% identity to Q9S818; recombinant protein exhibits EC 1.14.11.9 activity converting flavanones to dihydroflavonols; expression correlates with berry anthocyanin content across developmental stages."
+  },
+  {
+    "uniprot_id": "Q9FEQ5",
+    "evidence": "Malus domestica F3H; 75% sequence identity; purified enzyme shows strict substrate specificity for (2S)-flavanones; crystal structure confirms conserved HxDxnH iron-binding motif and 2-OG binding residues."
+  },
+  {
+    "uniprot_id": "Q9SXH8",
+    "evidence": "Oryza sativa F3H; 68% identity to Q9S818; complements Arabidopsis f3h mutant; recombinant protein converts naringenin to dihydrokaempferol with Km of 12 µM; involved in tricin biosynthesis for lignin incorporation."
+  },
+  {
+    "uniprot_id": "Q9FLC8",
+    "evidence": "Zea mays F3H (P1); 70% identity; catalyzes flavanone 3β-hydroxylation essential for 3-deoxyanthocyanidin production; mutant analysis confirms role in phlobaphene pigment pathway."
+  },
+  {
+    "uniprot_id": "Q9M0V4",
+    "evidence": "Camellia sinensis F3H; 77% identity; recombinant enzyme hydroxylates naringenin, eriodictyol, and pentahydroxyflavanone; expression upregulated by UV-B stress correlating with catechin accumulation."
+  },
+  {
+    "uniprot_id": "Q9LDA2",
+    "evidence": "Citrus sinensis F3H; 73% identity; enzyme kinetics confirm EC 1.14.11.9 activity; gene expression parallels flavanone accumulation in developing fruit; co-localizes with CHS and DFR in flavonoid metabolon."
+  },
+  {
+    "uniprot_id": "Q9FNN5",
+    "evidence": "Pyrus communis F3H; 76% identity; heterologous expression in yeast yields active enzyme converting naringenin and eriodictyol; anthocyanin levels correlate with transcript abundance in red-skinned cultivars."
+  }
+]

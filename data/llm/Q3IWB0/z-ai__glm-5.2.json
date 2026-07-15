@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O52614",
+    "evidence": "Directly characterized as EC 4.3.1.23 (Tyrosine ammonia-lyase) from Rhodobacter sphaeroides. It catalyzes the non-oxidative deamination of L-tyrosine to p-coumaric acid, sharing the exact same MIO (4-methylideneimidazol-5-one)-dependent catalytic mechanism as Q3IWB0."
+  },
+  {
+    "uniprot_id": "P45733",
+    "evidence": "Phenylalanine ammonia-lyase (PAL) from Streptomyces verticillatus. As a bacterial PAL, it shares high sequence homology with Q3IWB0 and often exhibits dual PAL/TAL activity or can be easily engineered to prefer tyrosine, utilizing the same MIO cofactor."
+  },
+  {
+    "uniprot_id": "P26600",
+    "evidence": "Plant PAL from Petroselinum crispum (Parsley). It is structurally and functionally related to TAL, representing the evolutionary link between PAL and TAL families within the broader MIO-dependent ammonia-lyase superfamily."
+  },
+  {
+    "uniprot_id": "P19143",
+    "evidence": "Well-characterized PAL from Phaseolus vulgaris (Kidney bean). Its solved crystal structure provides structural insights into the active site that accommodates phenylalanine and tyrosine-like substrates, making it a strong functional and structural relative to TAL."
+  },
+  {
+    "uniprot_id": "P35513",
+    "evidence": "Phenylalanine ammonia-lyase 1 (PAL1) from Arabidopsis thaliana. A model plant PAL functionally related to TAL through the shared MIO prosthetic group and a highly conserved substrate-binding pocket."
+  },
+  {
+    "uniprot_id": "P04990",
+    "evidence": "Histidine ammonia-lyase (HAL) from Pseudomonas putida. Although acting on histidine, it is a core member of the same MIO-dependent ammonia-lyase superfamily as TAL, catalyzing a similar beta-elimination reaction and serving as a structural and mechanistic reference."
+  },
+  {
+    "uniprot_id": "P11558",
+    "evidence": "Fungal PAL from Rhodosporidium toruloides. It is structurally related to TAL and is frequently engineered or studied for its ability to accept tyrosine as a substrate, demonstrating direct functional overlap with EC 4.3.1.23."
+  },
+  {
+    "uniprot_id": "P25875",
+    "evidence": "PAL from Nicotiana tabacum (Tobacco). Shares the same evolutionary origin and MIO-dependent catalytic mechanism as TAL, and is often used in comparative enzymology studies to understand substrate specificity differences between PAL and TAL."
+  },
+  {
+    "uniprot_id": "P14717",
+    "evidence": "PAL from Oryza sativa (Rice). A monocot PAL functionally related to TAL through conserved active site residues and the MIO cofactor, playing a parallel role in the phenylpropanoid biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "P24246",
+    "evidence": "Yeast PAL from Rhodotorula glutinis. Structurally and mechanistically related to TAL, it is frequently studied for its broad substrate specificity which can include TAL-like activity, making it a relevant candidate for EC 4.3.1.23-like function."
+  }
+]

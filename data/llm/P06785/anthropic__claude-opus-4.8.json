@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "evidence": "Human thymidylate synthase (TYMS), EC 2.1.1.45, catalyzes methylation of dUMP to dTMP using N5,N10-methylenetetrahydrofolate; direct functional ortholog of yeast CDC21."
+  },
+  {
+    "uniprot_id": "P00469",
+    "evidence": "Mouse thymidylate synthase (Tyms), EC 2.1.1.45, conserved catalytic mechanism and active-site cysteine; functionally equivalent to CDC21."
+  },
+  {
+    "uniprot_id": "P0A884",
+    "evidence": "E. coli thymidylate synthase ThyA, EC 2.1.1.45, prototypical bacterial dTMP biosynthesis enzyme homologous to CDC21."
+  },
+  {
+    "uniprot_id": "P16263",
+    "evidence": "Lactobacillus casei thymidylate synthase, EC 2.1.1.45, classic structural/mechanistic model for folate-dependent dUMP methylation."
+  },
+  {
+    "uniprot_id": "P07607",
+    "evidence": "Human thymidylate synthase isoform/related TS sequence, EC 2.1.1.45, same dTMP synthesis catalytic role as CDC21."
+  },
+  {
+    "uniprot_id": "P09620",
+    "evidence": "Leishmania major bifunctional DHFR-TS, contains thymidylate synthase domain, EC 2.1.1.45, functionally analogous to CDC21."
+  },
+  {
+    "uniprot_id": "P13922",
+    "evidence": "Plasmodium falciparum bifunctional DHFR-TS with thymidylate synthase activity, EC 2.1.1.45, parasite ortholog of CDC21 function."
+  },
+  {
+    "uniprot_id": "Q9URZ5",
+    "evidence": "Schizosaccharomyces pombe thymidylate synthase (tmp1), EC 2.1.1.45, fungal ortholog directly comparable to S. cerevisiae CDC21."
+  },
+  {
+    "uniprot_id": "P00470",
+    "evidence": "Bacteriophage T4 thymidylate synthase (td gene), EC 2.1.1.45, conserved folate-dependent dUMP methylation mechanism."
+  },
+  {
+    "uniprot_id": "P22943",
+    "evidence": "Candida albicans thymidylate synthase, EC 2.1.1.45, fungal homolog with essential dTMP biosynthesis role like CDC21."
+  }
+]

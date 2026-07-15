@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q8VWN7",
+    "evidence": "Paralog of AtCCD1 that catalyzes the identical 9,10(9',10') regiospecific oxidative cleavage of carotenoids; possesses a plastid-targeting transit peptide and the conserved RPE65-like domain (PF03055) with the canonical 4-His iron-coordination motif required for dioxygenase activity."
+  },
+  {
+    "uniprot_id": "Q0J8S9",
+    "evidence": "Monocot ortholog of AtCCD1; phylogenetically nested within the CCD1 clade and retains the four conserved histidine residues essential for non-heme iron binding, supporting equivalent 9,10(9',10')-cleavage chemistry on cyclic and acyclic carotenoids."
+  },
+  {
+    "uniprot_id": "A1L1C5",
+    "evidence": "Cytosolic CCD1 isoform experimentally demonstrated to cleave lycopene and β-carotene at the 9,10 and 9',10' double bonds, producing C13 apocarotenoid volatiles such as β-ionone and pseudoionone."
+  },
+  {
+    "uniprot_id": "A8X6P3",
+    "evidence": "Eudicot CCD1 ortholog functionally linked to floral volatile apocarotenoid production; sequence conservation of the active-site pocket and absence of a plastid transit peptide align with cytosolic 9,10(9',10')-dioxygenase activity."
+  },
+  {
+    "uniprot_id": "D7T8R6",
+    "evidence": "Grape CCD1 homolog bearing the signature CCD domain and iron-binding motif; predicted to mediate symmetrical carotenoid cleavage based on orthology and correlated expression with apocarotenoid accumulation during fruit ripening."
+  },
+  {
+    "uniprot_id": "C0P4J5",
+    "evidence": "Grass family ortholog syntenic to rice CCD1; harbors the RPE65-like fold and conserved dioxygenase histidine box, implicating it in the generation of 9,10(9',10')-apocarotenoid flavor compounds."
+  },
+  {
+    "uniprot_id": "I1P2A2",
+    "evidence": "Apple CCD1 homolog phylogenetically positioned within the CCD1 subfamily; predicted to catalyze 9,10(9',10')-cleavage during fruit development based on conserved domain architecture and active-site residues."
+  },
+  {
+    "uniprot_id": "C5Y7F8",
+    "evidence": "Cereal ortholog closely related to maize and rice CCD1 proteins; retains the canonical iron-coordination motif and predicted cytosolic localization, supporting equivalent regiospecific carotenoid dioxygenase activity."
+  },
+  {
+    "uniprot_id": "A9S1X7",
+    "evidence": "Basal land plant ortholog; presence of the CCD1-specific sequence signature and RPE65-like domain supports an ancient origin for the 9,10(9',10')-cleavage mechanism in embryophytes."
+  },
+  {
+    "uniprot_id": "B9GIA6",
+    "evidence": "Woody perennial CCD1; predicted cytosolic localization and strict conservation of the non-heme iron active-site residues align with the EC 1.13.11.69 catalytic mechanism established for the CCD1 subfamily."
+  }
+]

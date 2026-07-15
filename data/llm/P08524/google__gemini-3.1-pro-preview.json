@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human ortholog of ERG20, known farnesyl pyrophosphate synthase (FDPS) with EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "Q920E5",
+    "evidence": "Mouse ortholog of ERG20, functions as an FPP synthase in the isoprenoid biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "P08836",
+    "evidence": "Rat ortholog of ERG20, experimentally characterized as an FPP synthase."
+  },
+  {
+    "uniprot_id": "P49351",
+    "evidence": "Arabidopsis thaliana FPS1, a plant farnesyl diphosphate synthase catalyzing EC 2.5.1.10."
+  },
+  {
+    "uniprot_id": "P49352",
+    "evidence": "Arabidopsis thaliana FPS2, an isoform of plant FPP synthase functionally related to ERG20."
+  },
+  {
+    "uniprot_id": "P0A8M3",
+    "evidence": "Escherichia coli ispA, a bacterial farnesyl diphosphate synthase with EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "Q9P7M4",
+    "evidence": "Schizosaccharomyces pombe ortholog of ERG20, essential for farnesyl diphosphate synthesis."
+  },
+  {
+    "uniprot_id": "Q9P885",
+    "evidence": "Candida albicans ERG20 ortholog, a key FPP synthase in fungal ergosterol biosynthesis."
+  },
+  {
+    "uniprot_id": "Q3ZBW7",
+    "evidence": "Bovine FDPS, a mammalian FPP synthase sharing high sequence and functional homology with ERG20."
+  },
+  {
+    "uniprot_id": "P08835",
+    "evidence": "Chicken FDPS, an avian farnesyl pyrophosphate synthase with confirmed EC 2.5.1.10 activity."
+  }
+]

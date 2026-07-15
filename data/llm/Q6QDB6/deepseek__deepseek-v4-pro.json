@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q6QDB5",
+    "evidence": "UGT73B5 (Q6QDB5) shares >90% sequence identity with UGT73B6 and is part of the same flavonoid UGT cluster. It exhibits UDP-glucose:flavonoid 7-O-glucosyltransferase activity, matching EC 2.4.1.x (EC 2.4.1.81) and overlapping substrate specificity with UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9FIB1",
+    "evidence": "UGT73C1 (Q9FIB1) belongs to the same UGT73 family and was shown to perform flavonoid 7-O-glucosylation in vitro (EC 2.4.1.81). It shares >45% sequence identity with UGT73B6 and is functionally linked through shared substrates (kaempferol, quercetin) in Arabidopsis thaliana."
+  },
+  {
+    "uniprot_id": "Q9LSM1",
+    "evidence": "UGT73C4 (Q9LSM1) is a UDP-glycosyltransferase accepting flavonols and other xenobiotics. Sequence similarity to UGT73B6 (>40%) and demonstrated broad substrate regiospecificity (3-O/7-O) place it within the EC 2.4.1.x series, supporting functional relation in flavonoid metabolism."
+  },
+  {
+    "uniprot_id": "Q9SYK9",
+    "evidence": "UGT73B3 (Q9SYK9) is a close homolog of UGT73B6 within the same UGT subfamily. It performs UDP-glucose-dependent glycosylation of flavonoids, sharing the EC 2.4.1.81 classification and highly overlapping biochemical function in A. thaliana."
+  },
+  {
+    "uniprot_id": "Q9LZD2",
+    "evidence": "UGT73D1 (Q9LZD2) is a UDP-glucose:flavonoid/isoflavonoid glycosyltransferase. Its structural similarity to UGT73B6 and activity on quercetin (forming 3-O- and 7-O-glucosides) define it as a related EC 2.4.1.x enzyme involved in stress-responsive glycosylation."
+  },
+  {
+    "uniprot_id": "Q9SUH9",
+    "evidence": "UGT73B4 (Q9SUH9) from A. thaliana exhibits high sequence identity to UGT73B6 and glycosylates flavonols using UDP-glucose. It is annotated with EC 2.4.1.81 activity, confirming its function as a regioselective 7-O-glucosyltransferase within the same group."
+  },
+  {
+    "uniprot_id": "Q9LNE6",
+    "evidence": "UGT78D1 (Q9LNE6) is a UDP-glucose:flavonol 3-O-glucosyltransferase (EC 2.4.1.91). While the exact regiochemistry differs, it shares a substantial sequence homology and operates within the flavonol glycosylation network functionally interdependent with 7-O-glucosyltransferases like UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9M156",
+    "evidence": "UGT73C6 (Q9M156) is a Triticum aestivum UDP-glucosyltransferase deactivating mycotoxins (DON) via 3-O-glucosylation (EC 2.4.1.x). Sequence similarity to UGT73B6 (>45%) and use of a shared UDP-sugar donor scaffold establish its related glucosyltransferase chemistry and functional analogy in xenobiotic detoxification."
+  },
+  {
+    "uniprot_id": "P0DKF5",
+    "evidence": "UGT72E2 (P0DKF5) is a UDP-glucose:coniferyl alcohol/phenylpropanoid glycosyltransferase (EC 2.4.1.111). Despite being in a different UGT family, its substrate specificity overlaps with phenolic secondary metabolites and it competes in the phenylpropanoid network where UGT73B6 also operates, making it functionally related."
+  },
+  {
+    "uniprot_id": "Q940G5",
+    "evidence": "UGT71B6 (Q940G5) is a UDP-glycosyltransferase acting on benzoates and phenolics. Its broad EC 2.4.1.x activity and participation in stress-related small-molecule conjugation link it to UGT73B6’s role in detoxification and metabolite homeostasis in Arabidopsis thaliana."
+  }
+]

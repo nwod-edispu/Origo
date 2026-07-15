@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O60223",
+    "evidence": "Direct human ortholog of GGPPS; catalyzes GGPP biosynthesis via sequential IPP condensation; shares conserved aspartate-rich FARM/SARM motifs and type I prenyltransferase fold with EC 2.5.1.1-like enzymes."
+  },
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human FPPS with EC 2.5.1.10 activity; closely related short-chain prenyltransferase sharing structural homology, catalytic mechanism, and conserved aspartate motifs with GGPPS."
+  },
+  {
+    "uniprot_id": "P22939",
+    "evidence": "Yeast FPPS with EC 2.5.1.10 activity; essential isoprenoid pathway enzyme sharing conserved prenyltransferase fold and catalytic aspartate-rich motifs with GGPPS."
+  },
+  {
+    "uniprot_id": "P53609",
+    "evidence": "Yeast GGPPS ortholog with EC 2.5.1.29 activity; functionally equivalent to Q92236, catalyzes GGPP formation for protein prenylation and carotenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P08524",
+    "evidence": "Rat FPPS with well-characterized EC 2.5.1.10 activity; shares high sequence identity and conserved catalytic architecture with GGPPS family prenyltransferases."
+  },
+  {
+    "uniprot_id": "Q9C093",
+    "evidence": "Mouse FPPS ortholog with EC 2.5.1.10 activity; shares conserved type I prenyltransferase fold, catalytic mechanism, and substrate specificity determinants with GGPPS."
+  },
+  {
+    "uniprot_id": "P53610",
+    "evidence": "Plant GGPPS ortholog with EC 2.5.1.29 activity; essential for chlorophyll, carotenoid, and gibberellin biosynthesis; shares conserved prenyltransferase catalytic motifs."
+  },
+  {
+    "uniprot_id": "Q9UBI1",
+    "evidence": "Human long-chain prenyltransferase; catalyzes decaprenyl diphosphate synthesis for CoQ10 biosynthesis; shares type I prenyltransferase fold and sequential IPP condensation mechanism with GGPPS."
+  },
+  {
+    "uniprot_id": "Q86Y22",
+    "evidence": "Human polyprenyltransferase subunit; forms functional heterotetramer with PDSS1 for decaprenyl diphosphate synthesis; shares structural and mechanistic features with GGPPS."
+  },
+  {
+    "uniprot_id": "P53611",
+    "evidence": "Yeast polyprenyltransferase for CoQ6 biosynthesis; catalyzes hexaprenyl diphosphate formation via sequential IPP additions; shares conserved prenyltransferase architecture with GGPPS."
+  }
+]

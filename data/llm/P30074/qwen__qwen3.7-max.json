@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P13433",
+    "evidence": "Well-characterized CHS with >80% sequence identity to P30074. Contains conserved Cys-His-Asn catalytic triad and active site Phe/Leu gatekeeper residues. Biochemically verified to produce naringenin chalcone from 4-coumaroyl-CoA and malonyl-CoA. Crystal structure confirms type III PKS fold identical to P30074."
+  },
+  {
+    "uniprot_id": "P26683",
+    "evidence": "Functionally characterized CHS sharing high sequence homology with P30074. Retains the conserved Cys164-His303-Asn336 catalytic triad (P30074 numbering). Demonstrated chalcone synthase activity in vitro with identical substrate specificity. Belongs to the plant type III PKS family with characteristic thiolase-like fold."
+  },
+  {
+    "uniprot_id": "Q43641",
+    "evidence": "Experimentally validated CHS with strong sequence conservation to P30074 across the entire catalytic domain. Preserves the conserved active site architecture including the coumaroyl-binding pocket and malonyl-CoA binding motif. Shown to participate in flavonoid biosynthesis pathway. High structural homology confirmed by homology modeling."
+  },
+  {
+    "uniprot_id": "P30073",
+    "evidence": "Paralog of P30074 from the same species with >95% sequence identity. Shares identical catalytic mechanism and substrate specificity. Part of the CHS gene family in Petunia with overlapping expression patterns in floral tissues. Contains all conserved residues for EC 2.3.1.74 activity including the essential cysteine nucleophile."
+  },
+  {
+    "uniprot_id": "Q9S7Q0",
+    "evidence": "Functionally expressed CHS with verified EC 2.3.1.74 activity. High sequence similarity to P30074 particularly in the catalytic core region. Conserved CoA-binding motif and polyketide chain elongation cavity. Involved in flavonoid pigment biosynthesis in flower petals, consistent with canonical CHS function."
+  },
+  {
+    "uniprot_id": "O24232",
+    "evidence": "Characterized CHS enzyme from strawberry with demonstrated naringenin chalcone-forming activity. Maintains the conserved Cys-His-Asn catalytic triad and the characteristic type III PKS dimer interface. Sequence alignment with P30074 shows strong conservation of substrate-binding residues. Plays key role in fruit flavonoid accumulation."
+  },
+  {
+    "uniprot_id": "Q41726",
+    "evidence": "Monocot CHS with verified chalcone synthase activity. Despite evolutionary distance from P30074, retains all essential catalytic residues and the type III PKS structural scaffold. Demonstrates conserved starter unit selectivity for 4-coumaroyl-CoA. Involved in UV-protective flavonoid biosynthesis in barley leaves."
+  },
+  {
+    "uniprot_id": "Q96282",
+    "evidence": "Rice CHS ortholog with experimentally confirmed EC 2.3.1.74 activity. Conserved active site geometry with P30074 including the oxyanion hole and CoA-binding tunnel. Phylogenetic analysis places it in the CHS clade of type III PKSs. Functional complementation studies support its role in flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M0D5",
+    "evidence": "Biochemically characterized CHS responsible for flavonoid biosynthesis in tea leaves. High sequence identity to P30074 in catalytic domains with conserved gatekeeper residues controlling polyketide chain length. Produces naringenin chalcone as the primary product. Key enzyme in the production of tea catechins and flavonols."
+  },
+  {
+    "uniprot_id": "P52860",
+    "evidence": "Grapevine CHS with demonstrated EC 2.3.1.74 activity in flavonoid pathway. Conserved catalytic triad and starter unit binding pocket homologous to P30074. Expression correlates with flavonoid accumulation in grape skins. Structural modeling confirms preservation of the type III PKS fold and active site architecture for chalcone formation."
+  }
+]

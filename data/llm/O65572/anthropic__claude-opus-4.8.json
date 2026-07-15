@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9LRT7",
+    "evidence": "Arabidopsis thaliana carotenoid cleavage dioxygenase 1 (AtCCD1), close ortholog of O65572, catalyzes symmetric cleavage of carotenoids at 9,10 (9',10') bonds, consistent with EC 1.13.11.69."
+  },
+  {
+    "uniprot_id": "Q84KG5",
+    "evidence": "Tomato (Solanum lycopersicum) CCD1 cleaves carotenoids to produce volatile apocarotenoids; shares conserved Fe-binding histidine residues and CCD family fold with O65572."
+  },
+  {
+    "uniprot_id": "Q6E4P3",
+    "evidence": "Vitis vinifera CCD1 catalyzes 9,10/9',10' double cleavage of carotenoids producing C13 norisoprenoids, functionally analogous to O65572."
+  },
+  {
+    "uniprot_id": "Q700B2",
+    "evidence": "Petunia hybrida CCD1 produces volatile apocarotenoids via symmetric cleavage; high sequence homology and conserved catalytic His residues with O65572."
+  },
+  {
+    "uniprot_id": "B6CG39",
+    "evidence": "Crocus sativus CCD1 cleaves zeaxanthin/carotenoids contributing to apocarotenoid biosynthesis; member of CCD1 subfamily with EC 1.13.11.69 activity."
+  },
+  {
+    "uniprot_id": "A0A0A0YQS9",
+    "evidence": "Zea mays CCD1 catalyzes 9,10(9',10') cleavage of carotenoids; orthologous to O65572 with conserved iron-coordinating histidines."
+  },
+  {
+    "uniprot_id": "Q9FGO5",
+    "evidence": "Arabidopsis CCD4 catalyzes oxidative cleavage of carotenoids; same CCD dioxygenase family using non-heme Fe(II) and four-His coordination characteristic of EC 1.13.11.69-like enzymes."
+  },
+  {
+    "uniprot_id": "Q8GUJ6",
+    "evidence": "Osmanthus fragrans CCD1 generates floral apocarotenoid volatiles through 9,10 carotenoid cleavage, sharing catalytic mechanism with O65572."
+  },
+  {
+    "uniprot_id": "Q9SQR8",
+    "evidence": "Phaseolus vulgaris CCD1-like dioxygenase exhibits carotenoid cleavage activity producing C13/C14 dialdehyde products consistent with EC 1.13.11.69."
+  },
+  {
+    "uniprot_id": "A8DUH7",
+    "evidence": "Bixa orellana CCD1 cleaves carotenoids to bixin precursor apocarotenoids; conserved seven-bladed beta-propeller fold and Fe-His motif like O65572."
+  }
+]

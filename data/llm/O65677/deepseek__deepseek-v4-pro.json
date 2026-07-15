@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9C9P5",
+    "evidence": "Shows 3-ketoacyl-CoA synthase activity (EC 2.3.1.199) and is part of the same KCS family, involved in VLCFA elongation like KCS17."
+  },
+  {
+    "uniprot_id": "O48770",
+    "evidence": "Closely related to KCS17 in Arabidopsis; functions as a β-ketoacyl-CoA synthase specifically involved in cuticular wax and suberin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9LXD8",
+    "evidence": "Arabidopsis KCS with demonstrated 3-ketoacyl-CoA synthase activity; coexpressed with wax biosynthesis genes similar to KCS17."
+  },
+  {
+    "uniprot_id": "Q9LVV9",
+    "evidence": "Characterized β-ketoacyl-CoA synthase required for the elongation of C22 to C24 fatty acids, sharing functional redundancy with KCS17 in seed and cuticle wax synthesis."
+  },
+  {
+    "uniprot_id": "Q9T0A3",
+    "evidence": "Phylogenetic neighbor of KCS17 in the FAE1/CUT1 subfamily; extends VLCFA precursors essential for sphingolipid and wax pathways."
+  },
+  {
+    "uniprot_id": "Q9SH63",
+    "evidence": "Very long-chain fatty acid condensing enzyme (CUT1) with EC 2.3.1.199 activity; involved in stem cuticular wax production, a process tightly associated with KCS17 function."
+  },
+  {
+    "uniprot_id": "F4JPP2",
+    "evidence": "Annotations indicate 3-ketoacyl-CoA synthase activity and role in general VLCFA elongation; high sequence identity to the KCS17 catalytic domain."
+  },
+  {
+    "uniprot_id": "Q9FND1",
+    "evidence": "KCS enzyme responsible for suberin-related VLCFA elongation; previous publications note a functional relationship with KCS17 in root suberin aliphatic monomer supply."
+  },
+  {
+    "uniprot_id": "Q9M678",
+    "evidence": "Canonical member of the KCS17 subclade with documented β-ketoacyl-CoA synthase activity; shares substrate preference for C20–C24 acyl-CoA elongation."
+  },
+  {
+    "uniprot_id": "Q8RXK3",
+    "evidence": "Possesses EC 2.3.1.199-like activity and participates in the production of VLCFA derivatives that overlap with the developmental and stress-related expression pattern of KCS17."
+  }
+]

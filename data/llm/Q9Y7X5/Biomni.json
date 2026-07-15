@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q42605",
+    "evidence": "Bifunctional UDP-glucose 4-epimerase / UDP-xylose 4-epimerase 1 (UGE1) from Arabidopsis thaliana; EC 5.1.3.2 + 5.1.3.5. Catalyzes UDP-alpha-D-glucose = UDP-alpha-D-galactose, the exact donor pool UGT73B6 (Q6QDB6) consumes for glycosylation. Experimental evidence (IDA:TAIR, IDA:UniProtKB) for both activities. Same NAD(P)-dependent epimerase family (IPR005886, cd05247, PF16363) as the Q9Y7X5 anchor; plant kingdom matches UGT73B6. Pathway: galactose metabolism + nucleotide-sugar/cell-wall biosynthesis."
+  },
+  {
+    "uniprot_id": "Q8LDN8",
+    "evidence": "Bifunctional UDP-glucose 4-epimerase / UDP-xylose 4-epimerase 3 (UGE3) from Arabidopsis thaliana; EC 5.1.3.2 + 5.1.3.5. Interconverts UDP-glucose/UDP-galactose and UDP-arabinose/UDP-xylose, overlapping the plant nucleotide-sugar donor pool used by UGT73B6. Experimental evidence (IDA:TAIR, IDA:UniProtKB) for both activities. Same epimerase family (IPR005886, cd05247, PF16363); plant kingdom. Pathway: galactose + nucleotide-sugar + cell-wall biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9C7W7",
+    "evidence": "UDP-glucose 4-epimerase 4 (UGE4) from Arabidopsis thaliana; EC 5.1.3.2. Catalyzes UDP-alpha-D-glucose = UDP-alpha-D-galactose, directly controlling the donor substrate UGT73B6 binds (ChEBI:58885). Experimental evidence (IDA:TAIR). Same epimerase family (IPR005886, cd05247, PF16363); plant kingdom matches UGT73B6. Pathway: galactose metabolism."
+  },
+  {
+    "uniprot_id": "Q9T0A7",
+    "evidence": "UDP-glucose 4-epimerase 2 (UGE2) from Arabidopsis thaliana; EC 5.1.3.2. Catalyzes UDP-alpha-D-glucose = UDP-alpha-D-galactose, the core donor pool for UGT73B6 glycosylation. Experimental evidence (IDA:TAIR); also binds salicylic acid (HDA:TAIR), linking sugar metabolism to plant defense signaling where UGTs act. Same epimerase family (IPR005886, cd05247, PF16363); plant kingdom. Pathway: galactose metabolism."
+  },
+  {
+    "uniprot_id": "Q9SN58",
+    "evidence": "UDP-glucose 4-epimerase 5 (UGE5) from Arabidopsis thaliana; EC 5.1.3.2. Catalyzes UDP-alpha-D-glucose = UDP-alpha-D-galactose, directly supplying the UDP-sugar donor pool UGT73B6 consumes. Experimental evidence (IDA:TAIR). Same epimerase family (IPR005886, cd05247, PF16363); plant kingdom. Pathway: galactose metabolism."
+  },
+  {
+    "uniprot_id": "B0M3E8",
+    "evidence": "Bifunctional UDP-glucose 4-epimerase / UDP-xylose 4-epimerase 1 (UGE1) from Pisum sativum (pea); EC 5.1.3.2 + 5.1.3.5. Interconverts UDP-glucose/galactose and UDP-arabinose/xylose, overlapping plant nucleotide-sugar donors used by UGT73B6. Experimental evidence (IDA:UniProtKB). Same epimerase family (IPR005886, cd05247, PF16363); plant kingdom (adds organism diversity beyond Arabidopsis). Pathway: galactose + nucleotide-sugar + cell-wall biosynthesis."
+  },
+  {
+    "uniprot_id": "Q14376",
+    "evidence": "UDP-glucose 4-epimerase (GALE) from Homo sapiens; EC 5.1.3.2. Best-characterized eukaryotic UGE; catalyzes UDP-glucose = UDP-galactose and UDP-GlcNAc = UDP-GalNAc, sharing the UDP-sugar donor chemistry central to UGT73B6 function. Experimental evidence at protein level (IDA:UniProtKB); homodimer (IPI). Same epimerase family (IPR005886, cd05247, PF16363). Included as a cross-kingdom, mechanistically benchmarked reference for EC 5.1.3.2 activity. Pathway: galactose metabolism."
+  },
+  {
+    "uniprot_id": "Q9Y7X5",
+    "evidence": "UDP-glucose 4-epimerase uge1 (UGE1) from Schizosaccharomyces pombe; EC 5.1.3.2. Catalyzes UDP-alpha-D-glucose = UDP-alpha-D-galactose; major UGE under glucose-rich conditions for protein galactosylation. Experimental evidence (IMP:PomBase, mutational). Same epimerase family (IPR005886, cd05247, PF16363). Serves as the sequence-homology anchor for EC 5.1.3.2 activity named in the original query; functionally linked to UGT73B6 via the shared UDP-glucose/galactose metabolite pool. Pathway: galactose metabolism."
+  },
+  {
+    "uniprot_id": "Q9SA77",
+    "evidence": "UDP-arabinose 4-epimerase 1 (ARAE1/MUR4) from Arabidopsis thaliana; EC 5.1.3.5. Catalyzes UDP-beta-L-arabinopyranose = UDP-alpha-D-xylose, a plant nucleotide-sugar interconversion feeding the donor pool for glycosyltransferases including UGT73B6. Experimental evidence (IDA:TAIR). Same epimerase family (IPR005886, cd05247, PF16363); plant kingdom. Pathway: nucleotide-sugar + cell-wall polysaccharide biosynthesis. Broadens the candidate set beyond EC 5.1.3.2 per the broad-epimerase-family scope."
+  },
+  {
+    "uniprot_id": "Q93VR3",
+    "evidence": "GDP-mannose 3,5-epimerase (GME) from Arabidopsis thaliana; EC 5.1.3.18. Catalyzes GDP-alpha-D-mannose = GDP-beta-L-gulose = GDP-beta-L-galactose, producing GDP-L-galactose for L-ascorbate (vitamin C) biosynthesis. Experimental evidence (IDA:TAIR; NAD binding TAS:TAIR). NAD(P)-dependent epimerase family (IPR001509, PF01370); plant kingdom. Functionally related to UGT73B6 via the broader plant nucleotide-sugar metabolic network; represents the GDP-sugar tier of the broad epimerase family. Pathway: L-ascorbate biosynthesis via GDP-mannose."
+  }
+]

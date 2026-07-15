@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q42524",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase 1; close paralog of Q9S725 and annotated with 4CL/EC 6.2.1.12 phenylpropanoid CoA-ligase function."
+  },
+  {
+    "uniprot_id": "Q9S726",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase 4; tandem/close family member of Q9S725, catalyzes hydroxycinnamate CoA ester formation in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "P14912",
+    "evidence": "Parsley 4-coumarate--CoA ligase isoenzyme; classic experimentally characterized plant 4CL with EC 6.2.1.12 activity and conserved AMP-forming ligase motifs."
+  },
+  {
+    "uniprot_id": "P14913",
+    "evidence": "Parsley 4CL isoform; annotated/characterized as 4-coumarate--CoA ligase and phylogenetically within plant bona fide 4CL enzymes."
+  },
+  {
+    "uniprot_id": "P31694",
+    "evidence": "Plant 4-coumarate--CoA ligase entry; annotated as hydroxycinnamate:CoA ligase/EC 6.2.1.12 and shares the adenylate-forming 4CL catalytic domain with Q9S725."
+  },
+  {
+    "uniprot_id": "P31695",
+    "evidence": "Plant 4CL homolog annotated as 4-coumarate--CoA ligase; expected to activate p-coumarate/cinnamate derivatives to CoA thioesters like Q9S725."
+  },
+  {
+    "uniprot_id": "O24146",
+    "evidence": "Brassica 4-coumarate--CoA ligase homolog; Brassicaceae ortholog/paralog related to Arabidopsis 4CLs and annotated for phenylpropanoid CoA-ligase activity."
+  },
+  {
+    "uniprot_id": "O24147",
+    "evidence": "Brassica 4CL-family protein; close plant homolog of Arabidopsis 4CL enzymes with conserved AMP-binding and CoA-ligase catalytic features."
+  },
+  {
+    "uniprot_id": "Q43003",
+    "evidence": "Populus 4-coumarate--CoA ligase; lignin/phenylpropanoid-associated enzyme annotated as 4CL and functionally equivalent to Arabidopsis Q9S725."
+  },
+  {
+    "uniprot_id": "Q6ZAC1",
+    "evidence": "Rice 4CL/4CL-like AMP-forming acyl-CoA synthetase; annotated as a hydroxycinnamate CoA ligase candidate and homologous to plant 4CL enzymes including Q9S725."
+  }
+]

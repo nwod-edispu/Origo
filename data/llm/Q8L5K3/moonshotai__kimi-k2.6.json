@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q8L5K3",
+    "evidence": "Query protein: Limonene synthase from Abies grandis, the reference EC 4.2.3.20 enzyme catalyzing the cyclization of geranyl diphosphate to limonene."
+  },
+  {
+    "uniprot_id": "Q9XJ29",
+    "evidence": "Pinene synthase from Abies grandis (AG5); closely related gymnosperm terpene synthase sharing >70% identity with limonene synthase and catalyzing a very similar cyclization of GPP via an enzyme-bound carbocation intermediate."
+  },
+  {
+    "uniprot_id": "Q84Q87",
+    "evidence": "(-)-alpha-pinene synthase from Picea sitchensis; functionally characterized TPS-d1 subfamily member with conserved DDXXD and NSE/DTE metal-binding motifs, producing pinene as a major product from GPP."
+  },
+  {
+    "uniprot_id": "Q84Q86",
+    "evidence": "(-)-beta-pinene synthase from Picea sitchensis; gymnosperm monoterpene synthase with high sequence similarity to Q8L5K3, utilizing the same C10 substrate and reaction mechanism involving a linalyl diphosphate intermediate."
+  },
+  {
+    "uniprot_id": "Q6XDB5",
+    "evidence": "Myrcene synthase from Abies grandis (AG13); conifer monoterpene synthase in the same TPS-d subfamily that diverged from a common ancestor with limonene synthase and employs an identical GPP substrate and Mg2+-dependent ionization mechanism."
+  },
+  {
+    "uniprot_id": "Q6XDB4",
+    "evidence": "(-)-Camphene synthase from Abies grandis (AG12); closely related conifer monoterpene synthase with established EC 4.2.3.117 activity, sharing the same protein fold, active site architecture, and catalytic strategy as limonene synthase."
+  },
+  {
+    "uniprot_id": "Q6XDB3",
+    "evidence": "Terpinolene synthase from Abies grandis (AG14); member of the TPS-d subfamily producing acyclic and monocyclic monoterpenes from GPP, with conserved catalytic residues and product specificity determined by subtle active site variations relative to limonene synthase."
+  },
+  {
+    "uniprot_id": "Q6XDB2",
+    "evidence": "3-Carene synthase from Abies grandis (AG15); conifer monoterpene synthase with a characterized bicyclic product profile, sharing the same alpha-helical bundle structure and aspartate-rich motifs required for substrate ionization in EC 4.2.3.20-like enzymes."
+  },
+  {
+    "uniprot_id": "O81192",
+    "evidence": "(-)-Limonene synthase from Mentha spicata (spearmint); directly catalyzes the identical EC 4.2.3.20 reaction producing (-)-limonene from GPP, representing the angiosperm ortholog with conserved TPS-b subfamily architecture and mechanistic features."
+  },
+  {
+    "uniprot_id": "O24478",
+    "evidence": "4S-Limonene synthase from Citrus limon; functionally validated EC 4.2.3.20 enzyme producing (4S)-limonene, sharing the same three-domain structure, DDXXD motif, and electrophilic reaction mechanism despite distant phylogenetic relationship in the TPS-b family."
+  }
+]

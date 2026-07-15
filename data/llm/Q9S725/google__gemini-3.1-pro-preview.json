@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S777",
+    "evidence": "Arabidopsis thaliana 4CL2, a direct paralog of Q9S725 (4CL1). It is experimentally characterized to possess EC 6.2.1.12 activity and is primarily involved in lignin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9S776",
+    "evidence": "Arabidopsis thaliana 4CL3, an isozyme of Q9S725. It has been experimentally shown to catalyze the formation of 4-coumaroyl-CoA, specifically directing carbon flow into flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P14912",
+    "evidence": "Petroselinum crispum (Parsley) 4CL1. It is one of the earliest and most extensively characterized 4-coumarate:CoA ligases, sharing high sequence identity and conserved catalytic AMP-binding domains with Arabidopsis 4CLs."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Glycine max (Soybean) 4CL1. An experimentally verified 4-coumarate--CoA ligase involved in the phenylpropanoid pathway in soybean, functionally orthologous to Q9S725."
+  },
+  {
+    "uniprot_id": "Q9S775",
+    "evidence": "Populus tremuloides (Quaking aspen) 4CL1. A well-characterized tree 4CL enzyme that regulates lignin biosynthesis, sharing the conserved adenylate-forming enzyme motifs characteristic of EC 6.2.1.12."
+  },
+  {
+    "uniprot_id": "Q8H0G3",
+    "evidence": "Oryza sativa (Rice) 4CL1. The major 4-coumarate--CoA ligase in rice, experimentally demonstrated to have high affinity for 4-coumaric acid and ferulic acid, functioning similarly to Q9S725 in monocots."
+  },
+  {
+    "uniprot_id": "O24145",
+    "evidence": "Nicotiana tabacum (Tobacco) 4CL1. An experimentally characterized EC 6.2.1.12 enzyme in tobacco, highly homologous to Q9S725 and essential for lignin and soluble phenylpropanoid production."
+  },
+  {
+    "uniprot_id": "P53363",
+    "evidence": "Pinus taeda (Loblolly pine) 4CL1. A gymnosperm ortholog of 4CL, experimentally shown to activate cinnamic acid derivatives to CoA thioesters, demonstrating the deep evolutionary conservation of this activity."
+  },
+  {
+    "uniprot_id": "Q42524",
+    "evidence": "Solanum tuberosum (Potato) 4CL1. An experimentally verified 4-coumarate--CoA ligase involved in suberin and lignin biosynthesis in potato tubers, sharing high structural similarity with Q9S725."
+  },
+  {
+    "uniprot_id": "O22403",
+    "evidence": "Lithospermum erythrorhizon 4CL. A characterized 4-coumarate--CoA ligase involved in the biosynthesis of the secondary metabolite shikonin, possessing the signature AMP-binding domain required for EC 6.2.1.12 activity."
+  }
+]

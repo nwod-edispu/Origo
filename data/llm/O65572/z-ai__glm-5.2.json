@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q7XJM2",
+    "evidence": "Known as MAX4 in Arabidopsis thaliana, this is the founding member of the CCD8 family. It directly catalyzes the EC 1.13.11.69 reaction (converting 9-cis-β-carotene to carlactone) and belongs to the same Carotenoid Cleavage Dioxygenase (CCD) protein family as CCD1 (O65572)."
+  },
+  {
+    "uniprot_id": "Q6Z8L4",
+    "evidence": "The rice (Oryza sativa) ortholog of CCD8, known as D10. It has been functionally characterized as a carlactone synthase involved in strigolactone biosynthesis, sharing structural homology and the non-heme iron-dependent dioxygenase domain with CCD1."
+  },
+  {
+    "uniprot_id": "Q9ATQ1",
+    "evidence": "Maize (Zea mays) CCD8. It has been shown to functionally complement Arabidopsis max4 mutants, demonstrating EC 1.13.11.69 activity and confirming its functional relation to the broader CCD family, including CCD1."
+  },
+  {
+    "uniprot_id": "Q8GVE3",
+    "evidence": "Pea (Pisum sativum) RMS1, a well-characterized CCD8 ortholog that produces carlactone. It operates in the same carotenoid catabolic pathway as CCD1, regulating plant architecture through strigolactone synthesis."
+  },
+  {
+    "uniprot_id": "Q8L660",
+    "evidence": "Petunia (Petunia hybrida) DAD1, a characterized CCD8 with carlactone synthase activity. It shares the conserved iron-binding histidine residues and the non-heme dioxygenase fold typical of CCD1."
+  },
+  {
+    "uniprot_id": "Q8RVK2",
+    "evidence": "Tomato (Solanum lycopersicum) CCD8. It has been experimentally shown to cleave 9-cis-β-carotene to form carlactone, belonging to the same enzyme family as CCD1 and participating in apocarotenoid signaling."
+  },
+  {
+    "uniprot_id": "A5B9L4",
+    "evidence": "Grapevine (Vitis vinifera) CCD8. Identified as a functional ortholog involved in strigolactone synthesis, it retains the conserved active site residues typical of CCD1 and other carotenoid cleavage dioxygenases."
+  },
+  {
+    "uniprot_id": "G7JZG5",
+    "evidence": "Medicago truncatula CCD8. Involved in strigolactone biosynthesis and arbuscular mycorrhizal symbiosis, it is functionally related to CCD1 via the carotenoid cleavage dioxygenase superfamily and exhibits EC 1.13.11.69-like activity."
+  },
+  {
+    "uniprot_id": "I1LZI6",
+    "evidence": "Soybean (Glycine max) CCD8. A functionally characterized carlactone synthase that shares sequence and structural homology with Arabidopsis CCD1, playing a key role in strigolactone production."
+  },
+  {
+    "uniprot_id": "B9GJZ8",
+    "evidence": "Poplar (Populus trichocarpa) CCD8. Involved in strigolactone signaling and branching control, it shares the same evolutionary origin and non-heme iron(II)-dependent dioxygenase mechanism as CCD1."
+  }
+]

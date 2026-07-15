@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P32283",
+    "evidence": "This is NRDB, the small subunit (beta) of class Ia ribonucleotide reductase (RNR) from *Escherichia coli*. It forms the active RNR heterotetramer with NRDA (alpha subunit) and houses the essential diferric-tyrosyl radical cofactor required for the catalytic mechanism of EC 1.17.4.1 on the alpha subunit."
+  },
+  {
+    "uniprot_id": "P69924",
+    "evidence": "This is NrdE, the alpha subunit of the class Ib RNR from *Escherichia coli*. It is functionally identical to NRDA in reducing ribonucleoside diphosphates (EC 1.17.4.1) and can complement NRDA under certain conditions, using a class Ib-specific small subunit (NrdF) to provide the radical."
+  },
+  {
+    "uniprot_id": "Q08698",
+    "evidence": "This is the mouse ribonucleoside-diphosphate reductase large subunit (Rrm1). It is a eukaryotic ortholog of NRDA, essential for deoxyribonucleotide synthesis, and possesses the same EC 1.17.4.1 catalytic activity in a heteromeric complex with the small subunit Rrm2."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "This is the human ribonucleoside-diphosphate reductase large subunit (RRM1). It is the direct functional homolog of *E. coli* NRDA, catalyzing the rate-limiting step in dNTP synthesis via EC 1.17.4.1 activity, and is the target of many cancer and antiviral drugs."
+  },
+  {
+    "uniprot_id": "P49723",
+    "evidence": "This is the small subunit of human ribonucleotide reductase (RRM2). It is functionally related to NRDA by forming the active RNR holoenzyme, providing the stable tyrosyl radical required for the catalytic activity of the RRM1 (alpha) subunit."
+  },
+  {
+    "uniprot_id": "P9WHT3",
+    "evidence": "This is NrdE, the alpha subunit of class Ib RNR from *Mycobacterium tuberculosis*. It possesses EC 1.17.4.1 activity and is the essential functional counterpart to NRDA in this organism, which lacks class Ia RNR, forming a tetramer with the NrdF beta subunit."
+  },
+  {
+    "uniprot_id": "P0A2X7",
+    "evidence": "This is the NrdF beta subunit from *Mycobacterium tuberculosis*, the obligate partner for the NrdE alpha subunit. It is functionally related to NRDA by supplying the diferric-tyrosyl radical cofactor essential for the class Ib EC 1.17.4.1 reaction."
+  },
+  {
+    "uniprot_id": "P32322",
+    "evidence": "This is the yeast ribonucleoside-diphosphate reductase large subunit (Rnr1). It is a direct eukaryotic ortholog of NRDA, catalyzing the same reaction (EC 1.17.4.1) in dNTP synthesis, and interacts with the small subunit Rnr2/Rnr4 for activity."
+  },
+  {
+    "uniprot_id": "O15897",
+    "evidence": "This is the large subunit of ribonucleotide reductase from *Herpes simplex virus type 1* (UL39). It is a viral functional homolog of NRDA with the same EC 1.17.4.1 catalytic activity, essential for viral DNA replication in quiescent cells, and a known drug target."
+  },
+  {
+    "uniprot_id": "P21524",
+    "evidence": "This is the small subunit of ribonucleotide reductase from varicella-zoster virus (ORF18). It is functionally related to NRDA as it partners with the viral large subunit (ORF19) to provide the radical mechanism necessary for the EC 1.17.4.1 reduction reaction."
+  }
+]

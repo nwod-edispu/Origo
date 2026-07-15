@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30986",
+    "evidence": "Experimentally characterized berberine bridge enzyme/reticuline oxidase; annotated EC 1.21.3.3 and catalyzes oxidative C-C bond formation from (S)-reticuline to (S)-scoulerine."
+  },
+  {
+    "uniprot_id": "P93479",
+    "evidence": "Annotated plant reticuline oxidase/berberine bridge enzyme; same benzylisoquinoline-alkaloid pathway reaction class as EC 1.21.3.3."
+  },
+  {
+    "uniprot_id": "Q9FI22",
+    "evidence": "Close Arabidopsis BBE-like paralog of Q9FI21; predicted secreted FAD-dependent berberine-bridge-enzyme-family oxidoreductase."
+  },
+  {
+    "uniprot_id": "Q9FI23",
+    "evidence": "Adjacent/related Arabidopsis BBE-like family protein; conserved FAD-binding BBE domain supports EC 1.21.3.3-like oxidase chemistry."
+  },
+  {
+    "uniprot_id": "Q9FI20",
+    "evidence": "Arabidopsis BBE-like homolog clustered with Q9FI21 paralogs; predicted FAD oxidoreductase with berberine-bridge-enzyme-family annotation."
+  },
+  {
+    "uniprot_id": "Q9FI19",
+    "evidence": "BBE-like/reticuline-oxidase-like Arabidopsis protein; sequence-family relationship to Q9FI21 suggests similar FAD-dependent oxidative cyclization potential."
+  },
+  {
+    "uniprot_id": "Q9FI18",
+    "evidence": "Arabidopsis berberine-bridge-enzyme-family homolog; conserved FAD-linked oxidase architecture and close paralogy to Q9FI21."
+  },
+  {
+    "uniprot_id": "Q9FI17",
+    "evidence": "Member of the same local Arabidopsis BBE-like gene cluster as Q9FI21; predicted extracellular FAD-dependent oxidase."
+  },
+  {
+    "uniprot_id": "Q9FZ61",
+    "evidence": "Plant BBE-like/reticuline-oxidase-like FAD oxidoreductase; homologous to Q9FI21 and retains berberine-bridge-enzyme-family motifs."
+  },
+  {
+    "uniprot_id": "Q9LZQ8",
+    "evidence": "Arabidopsis BBE-like family candidate; annotated FAD-binding oxidoreductase related to berberine bridge enzyme proteins including Q9FI21."
+  }
+]

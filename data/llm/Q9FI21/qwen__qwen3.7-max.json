@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P31604",
+    "evidence": "The canonical EC 1.21.3.3 enzyme; catalyzes the FAD-dependent oxidative cyclization of (S)-reticuline to (S)-scoulerine, forming the characteristic berberine bridge in alkaloid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M084",
+    "evidence": "Close homolog to Q9FI21; functions as an FAD-linked oxidase that oxidizes oligogalacturonides, sharing the conserved GMC oxidoreductase fold and active site architecture."
+  },
+  {
+    "uniprot_id": "Q9LZ28",
+    "evidence": "Member of the Arabidopsis BBE-like family; possesses the characteristic FAD-binding domain and catalyzes similar oxidative reactions on carbohydrate substrates."
+  },
+  {
+    "uniprot_id": "Q9SKA5",
+    "evidence": "Functionally related BBE-like oxidase; retains the critical histidine and cysteine residues for FAD cofactor binding and oxidative C-C bond formation or substrate oxidation."
+  },
+  {
+    "uniprot_id": "Q8VYA3",
+    "evidence": "Structurally homologous to reticuline oxidase; belongs to the plant BBE-like clade involved in secondary metabolism and cell wall modification via FAD-dependent oxidation."
+  },
+  {
+    "uniprot_id": "Q8L5G0",
+    "evidence": "Closely related to Papaver BBE; actively involved in benzylisoquinoline alkaloid biosynthesis, utilizing the identical oxidative cyclization mechanism as EC 1.21.3.3."
+  },
+  {
+    "uniprot_id": "B8A2G9",
+    "evidence": "Participates in isoquinoline alkaloid biosynthesis; shares the characteristic FAD-linked oxidase active site architecture and substrate-binding pocket typical of BBEs."
+  },
+  {
+    "uniprot_id": "Q9C5U8",
+    "evidence": "BBE-like family member with conserved berberine bridge enzyme structural motifs; exhibits FAD-dependent oxidoreductase activity on related plant metabolites."
+  },
+  {
+    "uniprot_id": "Q9C5U9",
+    "evidence": "High sequence identity to Q9FI21; belongs to the plant BBE-like clade acting on oligosaccharides or alkaloids via FAD-mediated oxidative mechanisms."
+  },
+  {
+    "uniprot_id": "G0S522",
+    "evidence": "Represents the fungal clade of the BBE family; retains the FAD-linked oxidase fold and acts on oligosaccharides, demonstrating the evolutionary conservation of EC 1.21.3.3-like activity."
+  }
+]

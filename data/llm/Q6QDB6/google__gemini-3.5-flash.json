@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9M1E1",
+    "evidence": "Identified as UDP-glycosyltransferase 73B1 (UGT73B1) in Arabidopsis thaliana. It shares high sequence similarity with UGT73B6, belongs to the same UGT73 family, and possesses EC 2.4.1.x activity, specifically transferring glucosyl groups to secondary metabolites."
+  },
+  {
+    "uniprot_id": "Q9M1E0",
+    "evidence": "Identified as UDP-glycosyltransferase 73B2 (UGT73B2) in Arabidopsis thaliana. It is a close paralog of UGT73B6, sharing high sequence identity and containing the conserved plant secondary product glycosyltransferase (PSPG) box essential for UDP-sugar binding."
+  },
+  {
+    "uniprot_id": "Q9M1D9",
+    "evidence": "Identified as UDP-glycosyltransferase 73B3 (UGT73B3) in Arabidopsis thaliana. It belongs to the UGT73B subfamily and is functionally implicated in plant defense responses and xenobiotic detoxification via glycosylation."
+  },
+  {
+    "uniprot_id": "Q9M1D8",
+    "evidence": "Identified as UDP-glycosyltransferase 73B4 (UGT73B4) in Arabidopsis thaliana. It exhibits high sequence homology to UGT73B6 and is predicted to catalyze the transfer of sugar moieties to phenylpropanoids or related phenolic compounds."
+  },
+  {
+    "uniprot_id": "Q9M1D7",
+    "evidence": "Identified as UDP-glycosyltransferase 73B5 (UGT73B5) in Arabidopsis thaliana. It is part of the UGT73B gene cluster, sharing conserved structural domains and active site residues required for EC 2.4.1.x glycosyltransferase activity."
+  },
+  {
+    "uniprot_id": "Q9LZE8",
+    "evidence": "Identified as UDP-glycosyltransferase 73C5 (UGT73C5) in Arabidopsis thaliana. It belongs to the closely related UGT73C subfamily, sharing high sequence and structural homology with UGT73B6, and is known to glycosylate brassinosteroids."
+  },
+  {
+    "uniprot_id": "Q9LZE7",
+    "evidence": "Identified as UDP-glycosyltransferase 73C6 (UGT73C6) in Arabidopsis thaliana. It is closely related to UGT73B6 and is involved in maintaining brassinosteroid homeostasis through its UDP-glycosyltransferase activity."
+  },
+  {
+    "uniprot_id": "Q9FHA0",
+    "evidence": "Identified as UDP-glycosyltransferase 73C1 (UGT73C1) in Arabidopsis thaliana. It belongs to the UGT73 family, sharing the conserved GT1 glycosyltransferase domain responsible for EC 2.4.1.x activity."
+  },
+  {
+    "uniprot_id": "Q9FHA1",
+    "evidence": "Identified as UDP-glycosyltransferase 73C2 (UGT73C2) in Arabidopsis thaliana. It is a member of the UGT73 family and is functionally characterized by its ability to glucosylate environmental pollutants and endogenous hormones."
+  },
+  {
+    "uniprot_id": "Q9FHA2",
+    "evidence": "Identified as UDP-glycosyltransferase 73C3 (UGT73C3) in Arabidopsis thaliana. It shares high sequence identity with UGT73B6 and contains the characteristic C-terminal UDP-binding domain essential for glycosylation reactions."
+  }
+]

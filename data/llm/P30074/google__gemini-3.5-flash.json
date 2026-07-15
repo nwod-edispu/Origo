@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30073",
+    "evidence": "Chalcone synthase 2 from Medicago sativa (Alfalfa). It is a highly conserved paralog of P30074, sharing over 95% sequence identity and possessing identical EC 2.3.1.74 enzymatic activity."
+  },
+  {
+    "uniprot_id": "P14243",
+    "evidence": "Chalcone synthase 1 from Phaseolus vulgaris (French bean). A closely related legume Type III polyketide synthase with high sequence homology to P30074 and demonstrated chalcone synthase activity."
+  },
+  {
+    "uniprot_id": "P08884",
+    "evidence": "Chalcone synthase from Glycine max (Soybean). Shares high sequence identity with P30074 and contains the conserved Cys-His-Asn catalytic triad essential for the condensation of p-coumaroyl-CoA and malonyl-CoA."
+  },
+  {
+    "uniprot_id": "P13114",
+    "evidence": "Chalcone synthase from Pisum sativum (Garden pea). A legume homolog that shares identical active site architecture and catalyzes the initial step of flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "O24645",
+    "evidence": "Chalcone synthase (TRANSPARENT TESTA 4) from Arabidopsis thaliana. A well-characterized model plant enzyme with demonstrated EC 2.3.1.74 activity, sharing high structural and functional similarity with P30074."
+  },
+  {
+    "uniprot_id": "P04780",
+    "evidence": "Chalcone synthase 1 from Petunia hybrida. A classic plant Type III polyketide synthase with biochemically validated chalcone synthase activity and high sequence similarity to P30074."
+  },
+  {
+    "uniprot_id": "Q02194",
+    "evidence": "Chalcone synthase 1 from Solanum lycopersicum (Tomato). Possesses the conserved active site cavity and catalytic residues required for the synthesis of naringenin chalcone."
+  },
+  {
+    "uniprot_id": "P15004",
+    "evidence": "Chalcone synthase (Colorless locus 2) from Zea mays (Maize). A monocot homolog of P30074 that performs the same EC 2.3.1.74 reaction using conserved catalytic machinery."
+  },
+  {
+    "uniprot_id": "P08560",
+    "evidence": "Chalcone synthase from Hordeum vulgare (Barley). Highly conserved plant Type III polyketide synthase with demonstrated chalcone-producing activity."
+  },
+  {
+    "uniprot_id": "P48387",
+    "evidence": "Stilbene synthase from Vitis vinifera (Grape). A closely related Type III polyketide synthase that shares a common evolutionary origin and high sequence similarity with P30074, performing a highly similar condensation reaction."
+  }
+]

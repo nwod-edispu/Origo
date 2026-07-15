@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S9P6",
+    "evidence": "Arabidopsis family-1 UDP-glycosyltransferase UGT78D2; characterized flavonol 3-O-glucosyltransferase activity, an EC 2.4.1.x-type reaction using UDP-sugars and the same PSPG/GT-B fold class as UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9FGU1",
+    "evidence": "Arabidopsis UGT74F2; salicylic-acid glucosyltransferase/glucose-ester-forming enzyme. Functionally related to UGT73B6 through defense-hormone glycosylation and family-1 UDP-glycosyltransferase chemistry."
+  },
+  {
+    "uniprot_id": "Q9LZ44",
+    "evidence": "Arabidopsis UGT74F1; annotated/characterized as a UDP-glucose-dependent salicylic-acid glucosyltransferase, supporting EC 2.4.1.x-like glycosyltransferase activity and defense-related functional overlap."
+  },
+  {
+    "uniprot_id": "Q9C6B9",
+    "evidence": "Arabidopsis UGT76B1; family-1 UGT that glycosylates immune/hormone-related small molecules such as salicylic acid and N-hydroxypipecolic-acid-related substrates; mechanistically related to UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9M156",
+    "evidence": "Arabidopsis UGT74B1; UDP-glucose-dependent thiohydroximate S-glucosyltransferase in glucosinolate biosynthesis, a plant-defense metabolic pathway; clear EC 2.4.1.x-type GT activity."
+  },
+  {
+    "uniprot_id": "Q9M3B6",
+    "evidence": "Arabidopsis UGT84B1; UDP-glucose-dependent glucosyltransferase acting on aromatic acids including salicylic-acid/benzoate-type substrates; same family-1 UGT catalytic architecture as UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9M3B7",
+    "evidence": "Arabidopsis UGT84A2; sinapic-acid UDP-glucosyltransferase involved in phenylpropanoid glucoside formation, indicating EC 2.4.1.x-like UDP-sugar transfer activity."
+  },
+  {
+    "uniprot_id": "Q9C8W3",
+    "evidence": "Arabidopsis family-1 UGT85A1; cytokinin glucosyltransferase activity reported/annotated, linking it to hormone homeostasis by UDP-sugar-dependent glycosylation, analogous to UGT73B6-type function."
+  },
+  {
+    "uniprot_id": "Q6VAB4",
+    "evidence": "Stevia rebaudiana UGT76G1; biochemically characterized UDP-glycosyltransferase in steviol-glycoside biosynthesis. Strong EC 2.4.1.x-like activity and conserved plant PSPG motif."
+  },
+  {
+    "uniprot_id": "Q6VAA6",
+    "evidence": "Stevia rebaudiana UGT85C2; characterized steviol/steviolmonoside UDP-glucosyltransferase, a family-1 plant UGT with the same core glycosyl-transfer reaction class as UGT73B6."
+  }
+]

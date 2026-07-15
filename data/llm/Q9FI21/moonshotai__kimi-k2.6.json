@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9LEB6",
+    "evidence": "Confirmed berberine bridge enzyme (BBE) ortholog from *Coptis japonica* (Ranunculaceae). Shares ~75 % sequence identity with EcBBE (Q9FI21), retains the signature BBE-like FAD-binding domain (Pfam PF08031), and catalyzes the identical oxidative cyclization of (S)-reticuline to (S)-scoulerine in protoberberine biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9LEB7",
+    "evidence": "Paralogous BBE-like oxidoreductase from the same berberine-producing species *Coptis japonica*. Contains the conserved N-terminal FAD-linking histidine and active-site dyad required for the two-electron oxidation chemistry characteristic of EC 1.21.3.3."
+  },
+  {
+    "uniprot_id": "Q9SPK4",
+    "evidence": "BBE-family FAD-dependent oxidoreductase from the berberine-producing genus *Berberis wilsoniae*. Phylogenetically nests within the alkaloid-biosynthetic clade of BBE-like proteins rather than the non-catalytic Arabidopsis developmental clade, implicating a role in BIA oxidative cyclization."
+  },
+  {
+    "uniprot_id": "Q9SPK5",
+    "evidence": "Validated (S)-tetrahydroprotoberberine oxidase (STOX; EC 1.3.3.8) from *Berberis wilsoniae*—the closest biochemically characterized relative of BBE. It belongs to the same BBE-like family, acts on protoberberine scaffolds downstream of BBE in the berberine pathway, and utilizes an identical FAD-dependent O₂/H₂O₂ oxidoreductase mechanism."
+  },
+  {
+    "uniprot_id": "B3EWR7",
+    "evidence": "BBE-like protein encoded in the BIA transcriptome of *Thalictrum flavum* (Ranunculaceae), a protoberberine-accumulating plant. Carries the diagnostic BBE FAD-binding domain (IPR012932) and is co-expressed with other early BIA pathway genes (e.g., TYDC, STS)."
+  },
+  {
+    "uniprot_id": "D2KW50",
+    "evidence": "Genome-annotated BBE-like oxidoreductase from the opium poppy *Papaver somniferum*. Expressed in latex and stem tissues active in benzylisoquinoline alkaloid metabolism; domain architecture matches the FAD-binding BBE fold and includes the conserved catalytic residues for oxidative C–C bridge formation."
+  },
+  {
+    "uniprot_id": "A0A2P6NRG5",
+    "evidence": "Paralogous BBE-like protein in *Papaver somniferum* distinct from D2KW50. Retains the signature BBE FAD-binding motif and substrate-binding pocket; phylogenetic placement within the BIA-biosynthetic oxidoreductase clade supports a function in reticuline-derived oxidative cyclization."
+  },
+  {
+    "uniprot_id": "A0A1A1G2C5",
+    "evidence": "Putative BBE from the greater celandine (*Chelidonium majus*, Papaveraceae) transcriptome. This species synthesizes chelidonine and sanguinarine via a protoberberine intermediate, a pathway that obligatorily requires a BBE step; the protein is annotated with the BBE-like FAD oxidoreductase domain."
+  },
+  {
+    "uniprot_id": "A0A3B6I4X5",
+    "evidence": "Predicted FAD-dependent oxidoreductase from *Corydalis yanhusuo* (Papaveraceae), a medicinal plant rich in tetrahydroprotoberberine and aporphine alkaloids. Its domain architecture (Pfam PF08031) and conservation of the FAD-linking active site mirror those of characterized BBEs."
+  },
+  {
+    "uniprot_id": "A0A1S3X4C5",
+    "evidence": "BBE-like candidate from the Mexican prickly poppy (*Argemone mexicana*, Papaveraceae) transcriptome. *Argemone* produces berberine and protopine alkaloids derived from the (S)-scoulerine branch; this sequence clusters with confirmed BBEs in phylogenetic analyses of the BBE-like family."
+  }
+]

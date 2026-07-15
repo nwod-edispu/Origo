@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P93768",
+    "evidence": "Canonical enzyme for EC 4.2.3.20; experimentally characterized to convert geranyl diphosphate (GPP) to (-)-limonene."
+  },
+  {
+    "uniprot_id": "Q9XJS8",
+    "evidence": "High sequence identity to Mentha spicata limonene synthase; functionally validated as a (-)-limonene synthase."
+  },
+  {
+    "uniprot_id": "Q6ETK5",
+    "evidence": "Gymnosperm monoterpene synthase experimentally shown to produce (-)-limonene from GPP."
+  },
+  {
+    "uniprot_id": "Q9FUP7",
+    "evidence": "Isolated from citrus peels and directly associated with the high limonene content characteristic of lemons."
+  },
+  {
+    "uniprot_id": "Q5W847",
+    "evidence": "Characterized conifer terpene synthase with demonstrated specific EC 4.2.3.20 activity."
+  },
+  {
+    "uniprot_id": "Q6QRP1",
+    "evidence": "Lamiaceae family homolog, validated to catalyze the cyclization of GPP to limonene."
+  },
+  {
+    "uniprot_id": "Q8H0P4",
+    "evidence": "Identified and functionally characterized in Perilla, producing limonene as a major volatile compound."
+  },
+  {
+    "uniprot_id": "Q9M5N2",
+    "evidence": "Cloned and characterized from lavender, showing strict specificity for limonene production."
+  },
+  {
+    "uniprot_id": "Q84K96",
+    "evidence": "Angiosperm monoterpene synthase validated to produce (-)-limonene from geranyl diphosphate."
+  },
+  {
+    "uniprot_id": "Q9SDP1",
+    "evidence": "While primarily a myrcene/ocimene synthase, it is a closely related paralog to Q8L5K3 in Arabidopsis, sharing the same TPS-b subfamily and mechanistic features."
+  }
+]

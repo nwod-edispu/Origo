@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q43155",
+    "evidence": "(-)-limonene synthase from Mentha x piperita. Shares high sequence homology with Q8L5K3 and catalyzes the identical conversion of geranyl diphosphate to (-)-limonene (EC 4.2.3.20)."
+  },
+  {
+    "uniprot_id": "O24475",
+    "evidence": "(-)-limonene synthase from Abies grandis. A biochemically characterized gymnosperm monoterpene synthase that catalyzes the cyclization of geranyl diphosphate to (-)-limonene."
+  },
+  {
+    "uniprot_id": "Q948D3",
+    "evidence": "(+)-limonene synthase 1 from Citrus limon. Functionally characterized to produce (+)-limonene from geranyl diphosphate, representing the opposite stereochemical outcome of EC 4.2.3.20."
+  },
+  {
+    "uniprot_id": "Q84KL3",
+    "evidence": "(+)-limonene synthase from Citrus sinensis. Highly similar to other citrus limonene synthases and responsible for the synthesis of the major monoterpene limonene in orange peel."
+  },
+  {
+    "uniprot_id": "Q850H5",
+    "evidence": "(-)-limonene synthase from Perilla frutescens. Catalyzes the synthesis of (-)-limonene, which serves as the precursor to perillaldehyde in this organism."
+  },
+  {
+    "uniprot_id": "Q9ZWP5",
+    "evidence": "(-)-limonene synthase from Mentha pulegium. Highly homologous to the Mentha spicata reference enzyme (Q8L5K3) and shares the same substrate specificity and product profile."
+  },
+  {
+    "uniprot_id": "O81191",
+    "evidence": "(+)-limonene synthase from Chamaecyparis obtusa. A monoterpene synthase that specifically converts geranyl diphosphate to (+)-limonene."
+  },
+  {
+    "uniprot_id": "Q9FXY7",
+    "evidence": "Monoterpene synthase (At2g24210) from Arabidopsis thaliana. Demonstrates myrcene/limonene synthase activity, producing limonene as a major product."
+  },
+  {
+    "uniprot_id": "Q8L5K4",
+    "evidence": "(-)-limonene synthase from Mentha aquatica. A closely related member of the Mentha genus sharing high sequence similarity and identical enzymatic activity (EC 4.2.3.20) with Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q84N10",
+    "evidence": "Phellandrene/limonene synthase from Solanum lycopersicum. A multiproduct monoterpene synthase that synthesizes limonene alongside phellandrene from geranyl diphosphate."
+  }
+]

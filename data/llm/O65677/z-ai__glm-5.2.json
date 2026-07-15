@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O65678",
+    "evidence": "Directly adjacent paralog to KCS17 in the Arabidopsis genome; shares >80% sequence identity and identical catalytic residues required for EC 2.3.1.199 activity."
+  },
+  {
+    "uniprot_id": "O65676",
+    "evidence": "Close paralog located in the same genomic cluster as KCS17; shares high sequence similarity and conserved FAE1-type condensing enzyme domains."
+  },
+  {
+    "uniprot_id": "P92822",
+    "evidence": "Well-characterized very-long-chain 3-ketoacyl-CoA synthase (KCS1) involved in wax and VLCFA biosynthesis, sharing the same EC number and functional pathway."
+  },
+  {
+    "uniprot_id": "Q9SIX1",
+    "evidence": "Functionally characterized KCS2 involved in cuticular wax and VLCFA biosynthesis; contains the conserved Cys-His-His catalytic triad typical of EC 2.3.1.199."
+  },
+  {
+    "uniprot_id": "Q9SHP6",
+    "evidence": "Known as FDH (KCS5); involved in epidermal cell differentiation and VLCFA synthesis, sharing the EC 2.3.1.199 annotation."
+  },
+  {
+    "uniprot_id": "Q9LIP0",
+    "evidence": "KCS6 is closely related to KCS5 and functionally redundant in wax biosynthesis; annotated with EC 2.3.1.199."
+  },
+  {
+    "uniprot_id": "Q9SHP5",
+    "evidence": "KCS9 shares significant sequence homology with KCS17 and is functionally characterized in VLCFA elongation."
+  },
+  {
+    "uniprot_id": "Q9ZNR5",
+    "evidence": "Also known as HIC (KCS10); involved in stomatal development and VLCFA synthesis, sharing the same EC classification."
+  },
+  {
+    "uniprot_id": "Q9STY8",
+    "evidence": "Functionally characterized KCS20 involved in VLCFA elongation; shares conserved active site residues with KCS17."
+  },
+  {
+    "uniprot_id": "Q9STY7",
+    "evidence": "Paralog (KCS21) with high sequence similarity to KCS20 and KCS17; annotated as a very-long-chain 3-ketoacyl-CoA synthase."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl pyrophosphate synthase (FDPS) catalyzes the reaction of EC 2.5.1.1, acting directly upstream of GGPPS1 (Q92236) in the isoprenoid biosynthesis pathway and sharing high structural and sequence homology."
+  },
+  {
+    "uniprot_id": "Q09152",
+    "evidence": "Saccharomyces cerevisiae farnesyl pyrophosphate synthase (ERG20) possesses EC 2.5.1.1 activity, synthesizing the FPP substrate utilized by GGPPS, and shares conserved aspartate-rich motifs essential for prenyltransferase activity."
+  },
+  {
+    "uniprot_id": "P14325",
+    "evidence": "Mouse farnesyl pyrophosphate synthase (FDPS) exhibits EC 2.5.1.1 activity, is functionally coupled with GGPPS in cholesterol and coenzyme Q biosynthesis, and shares high sequence identity with human GGPPS1."
+  },
+  {
+    "uniprot_id": "P08836",
+    "evidence": "Rat farnesyl pyrophosphate synthase (FDPS) possesses EC 2.5.1.1 activity, is structurally homologous to human GGPPS1, and participates in the same allylic prenyltransferase reaction mechanism."
+  },
+  {
+    "uniprot_id": "P42945",
+    "evidence": "Arabidopsis thaliana farnesyl pyrophosphate synthase 1 (FPS1) exhibits EC 2.5.1.1 activity, serving as a key regulatory point in plant isoprenoid biosynthesis functionally analogous to mammalian GGPPS pathways."
+  },
+  {
+    "uniprot_id": "Q9P2D1",
+    "evidence": "Mouse geranylgeranyl pyrophosphate synthase (Ggps1) is the direct ortholog of human GGPPS1 (Q92236), sharing over 90% sequence identity and possessing closely related prenyltransferase activity."
+  },
+  {
+    "uniprot_id": "Q9Z0E5",
+    "evidence": "Rat geranylgeranyl pyrophosphate synthase (Ggps1) is a close homolog of Q92236, catalyzing the synthesis of GGPP from FPP and IPP, sharing identical catalytic site architecture."
+  },
+  {
+    "uniprot_id": "P49349",
+    "evidence": "Saccharomyces cerevisiae geranylgeranyl pyrophosphate synthase (BTS1) is the yeast functional equivalent of Q92236, utilizing FPP produced by EC 2.5.1.1 enzymes to synthesize GGPP."
+  },
+  {
+    "uniprot_id": "Q43133",
+    "evidence": "Arabidopsis thaliana geranylgeranyl pyrophosphate synthase 1 (GGPS1) is a plant counterpart to Q92236, sharing conserved allylic diphosphate binding residues and participating in related isoprenoid chain elongation."
+  },
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Pongo abelii (Sumatran orangutan) geranylgeranyl pyrophosphate synthase is highly homologous to human GGPPS1 (Q92236), sharing near-identical sequence and conserved prenyltransferase domain structures."
+  }
+]

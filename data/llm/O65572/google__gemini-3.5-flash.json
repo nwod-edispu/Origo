@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9FYY8",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Petunia x hybrida (PhCCD1). It is a well-characterized ortholog of AtCCD1 that specifically cleaves carotenoid substrates at the 9,10 (9',10') double bonds to produce volatile C13-apocarotenoids."
+  },
+  {
+    "uniprot_id": "Q8L5G1",
+    "evidence": "Carotenoid cleavage dioxygenase 1A from Solanum lycopersicum (SlCCD1A). It exhibits high sequence similarity to AtCCD1 and has been biochemically confirmed to cleave multiple carotenoids at the 9,10 positions."
+  },
+  {
+    "uniprot_id": "Q944A9",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Crocus sativus (CsCCD1). It catalyzes the symmetrical 9,10 (9',10') cleavage of zeaxanthin and other carotenoids, contributing to apocarotenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q6E7E2",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Zea mays (ZmCCD1). It is a functional ortholog of AtCCD1 that cleaves carotenoids at the 9,10 double bonds to generate apocarotenoid volatiles in maize."
+  },
+  {
+    "uniprot_id": "Q6H6A9",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Vitis vinifera (VvCCD1). It is involved in the 9,10-cleavage of carotenoids to produce C13-norisoprenoids, which are key flavor and aroma compounds in grapes."
+  },
+  {
+    "uniprot_id": "Q7XTP4",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Oryza sativa (OsCCD1). It is the rice ortholog of AtCCD1, possessing conserved sequence motifs and demonstrated carotenoid 9,10-cleavage activity."
+  },
+  {
+    "uniprot_id": "Q5W283",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Rosa damascena (RdCCD1). It is highly expressed in flower petals and specifically cleaves carotenoids at the 9,10 positions to produce beta-ionone."
+  },
+  {
+    "uniprot_id": "Q84LF3",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Malus domestica (MdCCD1). It is an apple ortholog that cleaves carotenoids at the 9,10 double bonds, contributing to fruit aroma profiles."
+  },
+  {
+    "uniprot_id": "Q53U42",
+    "evidence": "Carotenoid cleavage dioxygenase 1 from Osmanthus fragrans (OfCCD1). It shows high sequence identity to AtCCD1 and catalyzes the 9,10-cleavage of carotenoids to yield major floral volatiles."
+  },
+  {
+    "uniprot_id": "Q8L5G0",
+    "evidence": "Carotenoid cleavage dioxygenase 1B from Solanum lycopersicum (SlCCD1B). It is a functional paralog of SlCCD1A with conserved carotenoid 9,10-cleavage dioxygenase activity."
+  }
+]

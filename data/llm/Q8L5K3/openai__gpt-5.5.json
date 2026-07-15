@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q40322",
+    "evidence": "Mentha spicata limonene synthase; experimentally characterized monoterpene cyclase converting geranyl diphosphate to limonene and close plant TPS homolog of Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q9M7D1",
+    "evidence": "Mentha piperita limonene synthase; annotated/characterized as a plastidial monoterpene synthase producing limonene from geranyl diphosphate."
+  },
+  {
+    "uniprot_id": "Q9XJ32",
+    "evidence": "Perilla frutescens limonene synthase; characterized TPS enzyme with limonene-forming activity, functionally matching EC 4.2.3.20-like chemistry."
+  },
+  {
+    "uniprot_id": "O64692",
+    "evidence": "Carum carvi limonene synthase; characterized monoterpene synthase in the carvone/limonene pathway, catalyzing cyclization of geranyl diphosphate to limonene."
+  },
+  {
+    "uniprot_id": "Q84KL3",
+    "evidence": "Citrus limon limonene synthase; UniProt-annotated limonene-forming terpene synthase and close functional analog of Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q2XSC4",
+    "evidence": "Citrus sinensis limonene synthase candidate/annotation; citrus monoterpene TPS associated with D-limonene formation from geranyl diphosphate."
+  },
+  {
+    "uniprot_id": "Q5SBP4",
+    "evidence": "Citrus unshiu limonene synthase; annotated citrus monoterpene synthase linked to limonene biosynthesis in fruit tissues."
+  },
+  {
+    "uniprot_id": "Q6Q2P1",
+    "evidence": "Agastache rugosa limonene synthase; plant TPS homolog reported/annotated for limonene production, sharing the same GPP cyclization chemistry."
+  },
+  {
+    "uniprot_id": "O81191",
+    "evidence": "Abies grandis limonene-producing monoterpene synthase; conifer TPS functionally related by catalyzing limonene formation from geranyl diphosphate."
+  },
+  {
+    "uniprot_id": "A0A0B2PMS1",
+    "evidence": "Cannabis sativa monoterpene synthase annotated as limonene-producing/limonene synthase-like; TPS-family enzyme likely using the same metal-dependent GPP cyclization mechanism."
+  }
+]

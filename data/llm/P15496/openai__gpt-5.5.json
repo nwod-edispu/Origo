@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q13907",
+    "evidence": "Human IDI1; UniProt-annotated isopentenyl-diphosphate delta-isomerase with EC 5.3.3.2, catalyzing IPP ⇌ DMAPP in sterol/isoprenoid biosynthesis; type-I IDI homolog of P15496."
+  },
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Human IDI2; paralog of IDI1 and annotated IPP delta-isomerase-like protein, functionally linked to IPP/DMAPP interconversion in the mevalonate/isoprenoid pathway."
+  },
+  {
+    "uniprot_id": "P58015",
+    "evidence": "Escherichia coli idi; annotated EC 5.3.3.2 isopentenyl-diphosphate delta-isomerase; bacterial type-I IDI catalyzing the same IPP-to-DMAPP reaction as P15496."
+  },
+  {
+    "uniprot_id": "P41543",
+    "evidence": "Rat IDI1; mammalian ortholog annotated as EC 5.3.3.2, involved in sterol and prenyl-diphosphate precursor biosynthesis; conserved type-I IDI family member."
+  },
+  {
+    "uniprot_id": "Q9S9N1",
+    "evidence": "Arabidopsis thaliana IDI/IPI isoform; plant isopentenyl-diphosphate delta-isomerase candidate associated with plastid/cytosolic isoprenoid precursor balancing and annotated IDI-family function."
+  },
+  {
+    "uniprot_id": "Q9M8R4",
+    "evidence": "Arabidopsis thaliana second IDI/IPI isoform; IDI-family protein implicated in IPP/DMAPP equilibration for terpenoid biosynthesis, functionally analogous to yeast IDI1."
+  },
+  {
+    "uniprot_id": "O31693",
+    "evidence": "Bacillus subtilis fni; flavin-dependent type-II IPP isomerase annotated with EC 5.3.3.2 activity; non-homologous but functionally equivalent to type-I IDI."
+  },
+  {
+    "uniprot_id": "P9WII7",
+    "evidence": "Mycobacterium tuberculosis fni; type-II, FMN-dependent isopentenyl-diphosphate delta-isomerase candidate annotated for EC 5.3.3.2-like IPP ⇌ DMAPP activity."
+  },
+  {
+    "uniprot_id": "P15496",
+    "evidence": "Saccharomyces cerevisiae IDI1 reference enzyme; experimentally characterized EC 5.3.3.2 IPP delta-isomerase and direct functional benchmark for selecting homologous/analogous candidates."
+  },
+  {
+    "uniprot_id": "Q5SLP9",
+    "evidence": "Thermus thermophilus candidate fni/IDI-like protein; bacterial type-II IPP-isomerase-family assignment supports FMN-dependent EC 5.3.3.2-like IPP-to-DMAPP conversion."
+  }
+]

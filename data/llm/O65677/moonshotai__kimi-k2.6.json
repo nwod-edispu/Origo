@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O65661",
+    "evidence": "Arabidopsis KCS1 is the founding member of the KCS family and catalyzes the malonyl-CoA-dependent condensation with long-chain acyl-CoAs (EC 2.3.1.199). It shares the same condensing enzyme domain architecture and active-site Cys/His residues as KCS17."
+  },
+  {
+    "uniprot_id": "O65666",
+    "evidence": "KCS6 (CER6) is a biochemically validated component of the cuticular wax fatty acid elongase complex with confirmed very-long-chain 3-ketoacyl-CoA synthase activity (EC 2.3.1.199). It is functionally related as a core condensing enzyme paralog in Arabidopsis."
+  },
+  {
+    "uniprot_id": "O65670",
+    "evidence": "KCS10 (FDH) performs the condensation step in VLCFA biosynthesis required for organ fusion and cuticle development. It retains the characteristic fatty acid elongation-associated condensing enzyme domain and EC 2.3.1.199-like chemistry."
+  },
+  {
+    "uniprot_id": "O65675",
+    "evidence": "KCS15 is a paralog in the Arabidopsis KCS family that clusters phylogenetically with KCS17. It possesses the conserved catalytic triad and predicted condensing enzyme activity toward very-long-chain acyl-CoA substrates."
+  },
+  {
+    "uniprot_id": "O65676",
+    "evidence": "KCS16 is the closest paralog to KCS17, sharing high sequence identity and overlapping expression patterns. It is predicted to catalyze the same EC 2.3.1.199 condensation reaction in VLCFA elongation for sporopollenin and specialized lipids."
+  },
+  {
+    "uniprot_id": "O65678",
+    "evidence": "KCS18 (FAE1) is the best-characterized Arabidopsis KCS with experimentally demonstrated EC 2.3.1.199 activity in seed VLCFA biosynthesis. It shares identical domain organization and active-site chemistry with KCS17."
+  },
+  {
+    "uniprot_id": "O65679",
+    "evidence": "KCS19 is grouped with KCS17 in the same phylogenetic clade. It contains the condensing enzyme signature and is predicted to possess malonyl-CoA:acyl-CoA condensing activity (EC 2.3.1.199) for VLCFA production."
+  },
+  {
+    "uniprot_id": "O65680",
+    "evidence": "KCS20 is phylogenetically related to KCS17 and KCS18. Like KCS17, it harbors the fatty acid elongation-associated domain and is predicted to function as a very-long-chain 3-ketoacyl-CoA synthase."
+  },
+  {
+    "uniprot_id": "O65681",
+    "evidence": "KCS21 is the final member of the KCS17-related clade. It retains the condensing enzyme active-site motifs and is annotated for VLCFA elongation, indicating EC 2.3.1.199-like activity."
+  },
+  {
+    "uniprot_id": "Q9SLD1",
+    "evidence": "Brassica napus FAE1 is an orthologous condensing enzyme to Arabidopsis KCS18/FAE1. It has been experimentally shown to catalyze the EC 2.3.1.199 reaction in seed oil biosynthesis, demonstrating cross-species functional conservation within the KCS family."
+  }
+]

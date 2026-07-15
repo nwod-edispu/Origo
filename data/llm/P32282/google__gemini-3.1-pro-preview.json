@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P12271",
+    "evidence": "Ortholog of E. coli NrdA in Salmonella typhimurium, sharing high sequence identity and identical EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P32151",
+    "evidence": "Paralog in E. coli (NrdE), acts as the alpha subunit of the class Ib ribonucleotide reductase with EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Human ortholog (RRM1), the large subunit of ribonucleotide reductase responsible for EC 1.17.4.1 activity in eukaryotes."
+  },
+  {
+    "uniprot_id": "P15891",
+    "evidence": "Yeast ortholog (RNR1), the major large subunit of ribonucleotide reductase in S. cerevisiae catalyzing the same reaction."
+  },
+  {
+    "uniprot_id": "P21524",
+    "evidence": "Yeast paralog (RNR3), a DNA damage-inducible large subunit of ribonucleotide reductase with EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P07742",
+    "evidence": "Mouse ortholog (RRM1), functionally equivalent to human RRM1 and E. coli NrdA for deoxyribonucleotide synthesis."
+  },
+  {
+    "uniprot_id": "P39749",
+    "evidence": "Bacillus subtilis NrdE, the alpha subunit of the class Ib ribonucleotide reductase, functionally related to NrdA."
+  },
+  {
+    "uniprot_id": "Q9I172",
+    "evidence": "Pseudomonas aeruginosa NrdA ortholog, essential for DNA synthesis via EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P9WKI5",
+    "evidence": "Mycobacterium tuberculosis NrdE, the large subunit of the class Ib RNR, providing EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "Q2G0M1",
+    "evidence": "Staphylococcus aureus NrdE, functioning as the ribonucleoside-diphosphate reductase large subunit."
+  }
+]

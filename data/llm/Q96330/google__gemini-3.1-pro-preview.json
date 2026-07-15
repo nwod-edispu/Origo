@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q96329",
+    "evidence": "Arabidopsis thaliana FLS1, a characterized ortholog of Q96330 with confirmed EC 1.14.20.6 activity, responsible for converting dihydroflavonols to flavonols."
+  },
+  {
+    "uniprot_id": "P93603",
+    "evidence": "Solanum tuberosum (potato) flavonol synthase; shares high sequence identity with Q96330 and exhibits identical EC 1.14.20.6 catalytic function."
+  },
+  {
+    "uniprot_id": "Q9SMT9",
+    "evidence": "Vitis vinifera (grape) flavonol synthase; functionally characterized to produce flavonols and shares conserved 2-oxoglutarate-dependent dioxygenase domains with Q96330."
+  },
+  {
+    "uniprot_id": "Q9M547",
+    "evidence": "Solanum lycopersicum (tomato) flavonol synthase; highly homologous to Petunia FLS (Q96330) and possesses the conserved iron-binding triad required for EC 1.14.20.6 activity."
+  },
+  {
+    "uniprot_id": "O22732",
+    "evidence": "Arabidopsis thaliana FLS2, a paralog of FLS1 sharing significant sequence similarity and conserved functional domains with Q96330."
+  },
+  {
+    "uniprot_id": "Q9S818",
+    "evidence": "Arabidopsis thaliana FLS3; structurally related to Q96330, containing the characteristic 2-oxoglutarate/Fe(II)-dependent dioxygenase domain."
+  },
+  {
+    "uniprot_id": "Q9S819",
+    "evidence": "Arabidopsis thaliana FLS4; member of the FLS gene family sharing phylogenetic ancestry and putative EC 1.14.20.6 activity with Petunia FLS."
+  },
+  {
+    "uniprot_id": "Q9S820",
+    "evidence": "Arabidopsis thaliana FLS5; exhibits sequence homology to known flavonol synthases including Q96330, with conserved active site residues."
+  },
+  {
+    "uniprot_id": "O22734",
+    "evidence": "Arabidopsis thaliana FLS6; another FLS family member with conserved motifs linking it functionally and evolutionarily to Q96330."
+  },
+  {
+    "uniprot_id": "Q04C59",
+    "evidence": "Oryza sativa (rice) flavonol synthase homolog; contains conserved active site residues for EC 1.14.20.6 activity and is functionally related to Q96330."
+  }
+]

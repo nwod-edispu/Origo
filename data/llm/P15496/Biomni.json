@@ -1,0 +1,82 @@
+[
+  {
+    "uniprot_id": "Q13907",
+    "organism": "Homo sapiens",
+    "protein_name": "Isopentenyl-diphosphate Delta-isomerase 1 (IDI1)",
+    "gene": "IDI1",
+    "family": "Type I (InterPro IPR011876; Pfam PF00293)",
+    "evidence": "Human ortholog of yeast IDI1 (P15496); EC 5.3.3.2 with Mg2+ cofactor; UniProt protein-level existence; InterPro IPR011876 (IPP isomerase type 1); KEGG K01823 / hsa:3422 in terpenoid backbone biosynthesis (map00900) and mevalonate pathway (M00095); PDB structures 2DHO/2I6K/2ICJ/2ICK confirm fold and active site; catalyzes IPP<->DMAPP 1,3-allylic isomerization, the same reaction as P15496."
+  },
+  {
+    "uniprot_id": "Q9BXS1",
+    "organism": "Homo sapiens",
+    "protein_name": "Isopentenyl-diphosphate delta-isomerase 2 (IDI2)",
+    "gene": "IDI2",
+    "family": "Type I (InterPro IPR011876; Pfam PF00293)",
+    "evidence": "Human paralog of IDI1 arising from a tandem gene duplication (Breitling et al. 2003; Clizbe et al. 2007, PMID:17202134); EC 5.3.3.2, Mg2+-dependent; InterPro IPR011876 (type 1 family, NOT the FMN-dependent type II); KEGG K01823 / hsa:91734 in map00900; protein-level existence with PDB 2PNY; functionally redundant with IDI1 (rescues idi1-deficient yeast); skeletal-muscle-restricted expression. Closest functional relative of P15496 in human."
+  },
+  {
+    "uniprot_id": "P58044",
+    "organism": "Mus musculus",
+    "protein_name": "Isopentenyl-diphosphate Delta-isomerase 1 (Idi1)",
+    "gene": "Idi1",
+    "family": "Type I (InterPro IPR011876; Pfam PF00293)",
+    "evidence": "Mouse ortholog of IDI1/P15496; EC 5.3.3.2, Mg2+-dependent; InterPro IPR011876; KEGG K01823 / mmu:319554 in map00900 and mevalonate pathway (M00095); protein-level existence; same Nudix-fold type 1 family as P15496; conserved mevalonate-pathway role in cholesterol/isoprenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q8BFZ6",
+    "organism": "Mus musculus",
+    "protein_name": "Isopentenyl-diphosphate delta-isomerase 2 (Idi2)",
+    "gene": "Idi2",
+    "family": "Type I (InterPro IPR011876; Pfam PF00293)",
+    "evidence": "Mouse paralog of Idi1 from the same tandem duplication as human IDI2; EC 5.3.3.2, Mg2+-dependent; InterPro IPR011876 (type 1 family); KEGG K01823 / mmu:320581 in map00900; transcript-level existence; co-orthologous relationship to P15496 via the IDI1/IDI2 paralog pair."
+  },
+  {
+    "uniprot_id": "Q10132",
+    "organism": "Schizosaccharomyces pombe (strain 972)",
+    "protein_name": "Isopentenyl-diphosphate delta-isomerase (idi1)",
+    "gene": "idi1",
+    "family": "Type I (InterPro IPR011876; Pfam PF00293)",
+    "evidence": "Fission yeast ortholog of S. cerevisiae IDI1 (P15496); EC 5.3.3.2, Mg2+-dependent; InterPro IPR011876; KEGG K01823 / spo:2540174 in map00900; same fungal mevalonate/ergosterol pathway as P15496; direct functional equivalent across the two yeast models."
+  },
+  {
+    "uniprot_id": "Q46822",
+    "organism": "Escherichia coli (strain K12)",
+    "protein_name": "Isopentenyl-diphosphate Delta-isomerase (idi)",
+    "gene": "idi",
+    "family": "Type I (InterPro IPR011876; IPR056375; Pfam PF00293)",
+    "evidence": "E. coli K12 Type I IPP isomerase; EC 5.3.3.2, Mg2+/Mn2+-dependent; InterPro IPR011876 (type 1) plus bacterial-specific IPR056375; KEGG K01823 / eco:b2889 in map00900 and non-mevalonate (MEP) pathway (M00096); protein-level existence with 18 PDB structures (1HX3, 1NFS, 2G74, etc.); the most structurally characterized Type I IDI, mechanistically parallel to P15496 despite operating in the MEP pathway."
+  },
+  {
+    "uniprot_id": "Q38929",
+    "organism": "Arabidopsis thaliana",
+    "protein_name": "Isopentenyl-diphosphate Delta-isomerase I, chloroplastic (IPP1/IPI1)",
+    "gene": "IPP1",
+    "family": "Type I (InterPro IPR011876; Pfam PF00293)",
+    "evidence": "Arabidopsis chloroplastic Type I IDI; EC 5.3.3.2, Mg2+-dependent; InterPro IPR011876; KEGG K01823 / ath:AT5G16440 in map00900; protein-level existence; one of multiple compartment-targeted Type I isomerases with overlapping IPP<->DMAPP functions in plant isoprenoid biosynthesis (Phillips et al. 2008); orthologous to P15496 in the type 1 family."
+  },
+  {
+    "uniprot_id": "P50740",
+    "organism": "Bacillus subtilis (strain 168)",
+    "protein_name": "Isopentenyl-diphosphate delta-isomerase (IDI-2, type 2)",
+    "gene": "fni",
+    "family": "Type II / FMN-dependent (InterPro IPR011179; Pfam PF01070)",
+    "evidence": "B. subtilis Type II IPP isomerase; EC 5.3.3.2 but NON-homologous to P15496 (NISE); FMN/NADPH/Mg2+-dependent flavoprotein; InterPro IPR011179 (FMN-dependent, unrelated fold); KEGG K01823 / bsu:BSU22870 in map00900; protein-level existence with PDB 1P0K/1P0N; catalyzes the identical IPP<->DMAPP reaction via a reduced-flavin protonation/deprotonation mechanism. Functionally related by isofunctionality; S. aureus and other Gram-positive pathogens rely exclusively on IDI-2, making it a drug-target contrast to the human Type I."
+  },
+  {
+    "uniprot_id": "Q9KWG2",
+    "organism": "Streptomyces sp. (strain CL190)",
+    "protein_name": "Isopentenyl-diphosphate delta-isomerase (IDI-2, type 2)",
+    "gene": "fni",
+    "family": "Type II / FMN-dependent (InterPro IPR011179; Pfam PF01070)",
+    "evidence": "The ORIGINAL Type II IPP isomerase discovered in Streptomyces CL190 (Kaneda et al. 2001), defining the FMN/NADPH-dependent IDI-2 class; EC 5.3.3.2; InterPro IPR011179; protein-level existence; isofunctional with P15496 (same IPP<->DMAPP reaction) but structurally unrelated. No direct KEGG gene link for this strain, but it is the type-defining, experimentally characterized member of the Type II NISE family."
+  },
+  {
+    "uniprot_id": "P61615",
+    "organism": "Saccharolobus shibatae (strain B12)",
+    "protein_name": "Isopentenyl-diphosphate delta-isomerase (IDI-2, type 2)",
+    "gene": "fni",
+    "family": "Type II / FMN-dependent (InterPro IPR011179; Pfam PF01070)",
+    "evidence": "Archaeal Type II IPP isomerase; EC 5.3.3.2, FMN/NADPH/Mg2+-dependent; InterPro IPR011179; KEGG K01823 / sshi:J5U23_00185 in map00900 and archaeal isoprenoid module (M00365); protein-level existence with 11 PDB structures (2ZRU-3VKJ, substrate-free and substrate/inhibitor complexes) that established the FMN N5-protonation mechanism; the most structurally characterized IDI-2, isofunctional with P15496 across the archaeal/eukaryal divide."
+  }
+]

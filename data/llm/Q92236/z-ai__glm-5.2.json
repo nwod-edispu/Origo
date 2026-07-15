@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P10613",
+    "evidence": "Mouse Farnesyl diphosphate synthase (FDPS). EC 2.5.1.1. Directly acts upstream of GGPPS in the mevalonate pathway, producing FPP, which is the immediate substrate for GGPPS to synthesize GGPP."
+  },
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human FDPS. EC 2.5.1.1. Ortholog of mouse FDPS, functionally conserved in the isoprenoid biosynthesis pathway alongside GGPPS."
+  },
+  {
+    "uniprot_id": "P04691",
+    "evidence": "Rat FDPS. EC 2.5.1.1. Highly similar to mouse FDPS, operating sequentially with GGPPS in protein prenylation and isoprenoid synthesis."
+  },
+  {
+    "uniprot_id": "Q9D2C4",
+    "evidence": "Mouse Geranyl diphosphate synthase (GGPS1). EC 2.5.1.1. Catalyzes the formation of GPP from DMAPP and IPP, sharing the same enzymatic mechanism and functional pathway as GGPPS."
+  },
+  {
+    "uniprot_id": "Q86YH6",
+    "evidence": "Human GGPS1. EC 2.5.1.1. Human ortholog of GPPS, functionally related to GGPPS in isoprenoid synthesis and protein prenylation."
+  },
+  {
+    "uniprot_id": "P08836",
+    "evidence": "Chicken FDPS. EC 2.5.1.1. Avian FPPS, functionally analogous to GGPPS in the mevalonate pathway, producing the FPP precursor required by GGPPS."
+  },
+  {
+    "uniprot_id": "P15140",
+    "evidence": "Bovine FDPS. EC 2.5.1.1. Shares structural and functional homology with GGPPS, acting upstream in the isoprenoid pathway to supply FPP."
+  },
+  {
+    "uniprot_id": "Q9V3I0",
+    "evidence": "Drosophila FDPS. EC 2.5.1.1. Essential for isoprenoid biosynthesis, functionally related to GGPPS across species in the mevalonate pathway."
+  },
+  {
+    "uniprot_id": "P08642",
+    "evidence": "Yeast FDPS. EC 2.5.1.1. A well-characterized enzyme that provides the FPP substrate for GGPPS-like enzymes in yeast isoprenoid metabolism."
+  },
+  {
+    "uniprot_id": "Q9SAK2",
+    "evidence": "Arabidopsis FDPS. EC 2.5.1.1. Involved in plant isoprenoid biosynthesis, sharing EC 2.5.1.1 activity and a functional relationship with GGPPS."
+  }
+]

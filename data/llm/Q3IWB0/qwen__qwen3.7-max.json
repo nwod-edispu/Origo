@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Phenylalanine ammonia-lyase from Petroselinum crispum; belongs to the MIO-dependent aromatic ammonia-lyase family and exhibits significant dual PAL/TAL (EC 4.3.1.23-like) activity."
+  },
+  {
+    "uniprot_id": "P31414",
+    "evidence": "Phenylalanine ammonia-lyase 1 from Arabidopsis thaliana; shares high structural homology and the MIO cofactor mechanism with bacterial TALs, possessing overlapping tyrosine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P31415",
+    "evidence": "Phenylalanine ammonia-lyase 2 from Arabidopsis thaliana; functionally related aromatic ammonia-lyase that catalyzes the deamination of tyrosine to p-coumaric acid, displaying EC 4.3.1.23-like activity."
+  },
+  {
+    "uniprot_id": "P31416",
+    "evidence": "Phenylalanine ammonia-lyase 3 from Arabidopsis thaliana; a MIO-containing enzyme structurally related to Q3IWB0, known to possess broad substrate specificity including tyrosine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P31417",
+    "evidence": "Phenylalanine ammonia-lyase 4 from Arabidopsis thaliana; part of the aromatic amino acid ammonia-lyase family with documented capability to deaminate L-tyrosine, functionally mirroring EC 4.3.1.23."
+  },
+  {
+    "uniprot_id": "P14718",
+    "evidence": "Phenylalanine ammonia-lyase from Phaseolus vulgaris; a well-characterized plant ammonia-lyase that shares the conserved active site and MIO prosthetic group with TAL, exhibiting dual substrate specificity."
+  },
+  {
+    "uniprot_id": "P11545",
+    "evidence": "Phenylalanine ammonia-lyase from Solanum lycopersicum; functionally related to bacterial TALs through conserved catalytic residues and demonstrates measurable tyrosine ammonia-lyase (EC 4.3.1.23-like) activity."
+  },
+  {
+    "uniprot_id": "Q43642",
+    "evidence": "Phenylalanine ammonia-lyase from Zea mays; a homologous MIO-dependent enzyme that catalyzes the non-oxidative deamination of aromatic amino acids, including L-tyrosine, akin to EC 4.3.1.23."
+  },
+  {
+    "uniprot_id": "P26602",
+    "evidence": "Phenylalanine ammonia-lyase from Camellia sinensis; shares the characteristic ammonia-lyase signature sequence and MIO cofactor, displaying functional overlap with tyrosine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "Q9S7X4",
+    "evidence": "Phenylalanine ammonia-lyase from Nicotiana tabacum; structurally and mechanistically related to Q3IWB0, capable of catalyzing the conversion of L-tyrosine to p-coumarate, thus possessing EC 4.3.1.23-like activity."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P00452",
+    "evidence": "The alpha subunit (NrdA) of Escherichia coli class Ia ribonucleoside-diphosphate reductase; physically associates with P11156 (NrdB) to form the active EC 1.17.4.1 complex."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Human ribonucleoside-diphosphate reductase subunit M2 (RRM2), the small/beta subunit functionally homologous to P11156, containing the di-iron tyrosyl radical cofactor required for catalysis."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Human ribonucleoside-diphosphate reductase subunit M1 (RRM1), the large/alpha subunit that interacts with RRM2 to catalyze the reduction of ribonucleotides to deoxyribonucleotides."
+  },
+  {
+    "uniprot_id": "P14607",
+    "evidence": "Saccharomyces cerevisiae RNR2, the small subunit of the yeast ribonucleoside-diphosphate reductase, sharing high sequence and functional conservation with P11156."
+  },
+  {
+    "uniprot_id": "P21524",
+    "evidence": "Saccharomyces cerevisiae RNR1, the major large subunit of yeast ribonucleoside-diphosphate reductase, essential for eukaryotic EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P28904",
+    "evidence": "Escherichia coli NrdF, the beta subunit of the class Ib ribonucleoside-diphosphate reductase, which is a functional homolog of P11156 but utilizes a dimanganese-tyrosyl radical cofactor."
+  },
+  {
+    "uniprot_id": "P28903",
+    "evidence": "Escherichia coli NrdE, the alpha subunit of the class Ib ribonucleoside-diphosphate reductase, which partners with NrdF to provide alternative EC 1.17.4.1-like activity under specific growth conditions."
+  },
+  {
+    "uniprot_id": "Q711Q0",
+    "evidence": "Human ribonucleoside-diphosphate reductase subunit M2B (RRM2B/p53R2), a specialized R2 subunit homolog that supplies dNTPs for mitochondrial DNA synthesis and DNA repair."
+  },
+  {
+    "uniprot_id": "P15439",
+    "evidence": "Mus musculus ribonucleoside-diphosphate reductase subunit M2 (Rrm2), the murine small subunit homolog of P11156, essential for cell cycle-regulated dNTP synthesis."
+  },
+  {
+    "uniprot_id": "P37574",
+    "evidence": "Bacillus subtilis NrdF, the small subunit of the class Ib ribonucleoside-diphosphate reductase, representing the functional equivalent of P11156 in Gram-positive bacteria."
+  }
+]

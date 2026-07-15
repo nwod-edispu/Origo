@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl pyrophosphate synthase (FPPS/FDPS), a prenyltransferase catalyzing condensation of DMAPP with IPP and GPP; closely related trans-prenyltransferase to GGPPS sharing the conserved DDXXD aspartate-rich motifs and chain-length determination region."
+  },
+  {
+    "uniprot_id": "P49350",
+    "evidence": "Rat farnesyl pyrophosphate synthase, homolog of EC 2.5.1.10/2.5.1.1 prenyltransferase family with the same isoprenyl diphosphate condensation chemistry as GGPPS."
+  },
+  {
+    "uniprot_id": "Q12051",
+    "evidence": "Yeast (S. cerevisiae) farnesyl pyrophosphate synthase ERG20, a canonical trans-prenyltransferase functionally and structurally related to GGPPS, catalyzing sequential head-to-tail prenyl condensation."
+  },
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human geranylgeranyl pyrophosphate synthase (GGPS1), direct functional ortholog of Q92236 producing GGPP from FPP and IPP via the same EC 2.5.1.29/2.5.1.1-like mechanism."
+  },
+  {
+    "uniprot_id": "P08524",
+    "evidence": "Avian/insect farnesyl pyrophosphate synthase, a prenyltransferase from the same superfamily that performs DMAPP/IPP condensation, sharing the aspartate-rich catalytic motifs with GGPPS."
+  },
+  {
+    "uniprot_id": "Q92236",
+    "evidence": "Reference GGPPS itself; geranylgeranyl diphosphate synthase performing chain elongation of FPP with IPP, defining the EC 2.5.1.1-like trans-prenyltransferase activity sought."
+  },
+  {
+    "uniprot_id": "P49351",
+    "evidence": "Geranylgeranyl pyrophosphate synthase from plant origin; trans-prenyltransferase catalyzing GGPP formation, structurally homologous to GGPPS with conserved FARM/SARM motifs."
+  },
+  {
+    "uniprot_id": "O35496",
+    "evidence": "Mouse geranylgeranyl pyrophosphate synthase, ortholog of GGPPS catalyzing prenyl chain elongation, member of EC 2.5.1.1/2.5.1.29 prenyltransferase family."
+  },
+  {
+    "uniprot_id": "P49352",
+    "evidence": "Human farnesyl pyrophosphate synthase isoform within the prenyltransferase superfamily sharing the catalytic aspartate-rich domains and isoprenoid condensation chemistry with GGPPS."
+  },
+  {
+    "uniprot_id": "P22939",
+    "evidence": "E. coli farnesyl pyrophosphate synthase (IspA), prototypical short-chain trans-prenyltransferase performing the same condensation chemistry (EC 2.5.1.1/2.5.1.10) and structurally related to GGPPS."
+  }
+]

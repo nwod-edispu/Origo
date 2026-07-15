@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9SD85",
+    "evidence": "Arabidopsis thaliana flavanone 3-dioxygenase (F3H), a 2-oxoglutarate/Fe(II)-dependent dioxygenase closely related to FLS, sharing the same superfamily and acting in flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q07353",
+    "evidence": "Petunia hybrida flavanone 3-hydroxylase, 2-ODD enzyme functionally adjacent to FLS in flavonol pathway."
+  },
+  {
+    "uniprot_id": "P51091",
+    "evidence": "Petunia flavonol synthase-related dioxygenase, high homology to FLS with same oxidoreductase mechanism."
+  },
+  {
+    "uniprot_id": "Q9LSF8",
+    "evidence": "Arabidopsis leucoanthocyanidin dioxygenase (ANS/LDOX), a 2-OG Fe(II) dioxygenase in flavonoid pathway with FLS-like fold and activity."
+  },
+  {
+    "uniprot_id": "P41090",
+    "evidence": "Malus domestica flavanone 3-hydroxylase, related 2-ODD enzyme in flavonoid biosynthesis sharing catalytic motifs with FLS."
+  },
+  {
+    "uniprot_id": "Q9ZWR9",
+    "evidence": "Citrus flavonol synthase homolog, 2-oxoglutarate-dependent dioxygenase catalyzing dihydroflavonol to flavonol conversion."
+  },
+  {
+    "uniprot_id": "O04790",
+    "evidence": "Vitis vinifera flavonol synthase, direct functional ortholog of Q96330 catalyzing flavonol formation."
+  },
+  {
+    "uniprot_id": "Q9FK25",
+    "evidence": "Arabidopsis FLS-like 2-ODD oxidoreductase paralog within flavonoid biosynthesis gene family."
+  },
+  {
+    "uniprot_id": "P51092",
+    "evidence": "Petunia hybrida dihydroflavonol-related dioxygenase with FLS-type 2-OG/Fe(II) catalytic architecture."
+  },
+  {
+    "uniprot_id": "Q43078",
+    "evidence": "Solanum tuberosum flavanone 3-hydroxylase, 2-oxoglutarate-dependent dioxygenase functionally related to FLS in flavonoid metabolism."
+  }
+]

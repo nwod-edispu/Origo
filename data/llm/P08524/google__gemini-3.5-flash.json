@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14314",
+    "evidence": "Human farnesyl pyrophosphate synthase (FDPS) sharing high sequence similarity and the same EC 2.5.1.10 activity as S. cerevisiae ERG20."
+  },
+  {
+    "uniprot_id": "Q09152",
+    "evidence": "Arabidopsis thaliana farnesyl pyrophosphate synthase 1 (FPS1), functionally characterized as EC 2.5.1.10 and homologous to ERG20."
+  },
+  {
+    "uniprot_id": "P49353",
+    "evidence": "Arabidopsis thaliana farnesyl pyrophosphate synthase 2 (FPS2), an isoform of FPS1 with demonstrated EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "P0A6I0",
+    "evidence": "Escherichia coli farnesyl diphosphate synthase (IspA), a well-characterized bacterial ortholog of ERG20 possessing EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "P14315",
+    "evidence": "Rattus norvegicus farnesyl pyrophosphate synthase, a mammalian ortholog of ERG20 with confirmed EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "Q920E5",
+    "evidence": "Mus musculus farnesyl pyrophosphate synthase, showing high sequence conservation and identical enzymatic function (EC 2.5.1.10) to ERG20."
+  },
+  {
+    "uniprot_id": "Q09159",
+    "evidence": "Schizosaccharomyces pombe farnesyl pyrophosphate synthase (erg20), the fission yeast ortholog of ERG20 with EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "Q59K67",
+    "evidence": "Candida albicans farnesyl pyrophosphate synthase (ERG20), a fungal ortholog essential for ergosterol biosynthesis with EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "Q9V7C4",
+    "evidence": "Drosophila melanogaster farnesyl pyrophosphate synthase, an insect ortholog of ERG20 catalyzing the synthesis of FPP (EC 2.5.1.10)."
+  },
+  {
+    "uniprot_id": "Q94IE1",
+    "evidence": "Ginkgo biloba farnesyl diphosphate synthase, a plant ortholog involved in isoprenoid biosynthesis with demonstrated EC 2.5.1.10 activity."
+  }
+]

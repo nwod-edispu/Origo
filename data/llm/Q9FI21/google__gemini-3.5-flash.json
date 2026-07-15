@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P43084",
+    "evidence": "Characterized berberine bridge enzyme from Papaver somniferum that catalyzes the oxidative cyclization of (S)-reticuline to (S)-scoulerine (EC 1.21.3.3), sharing high sequence identity and functional conservation with Q9FI21."
+  },
+  {
+    "uniprot_id": "Q948Y1",
+    "evidence": "Berberine bridge enzyme from Coptis japonica, experimentally verified to catalyze the conversion of (S)-reticuline to (S)-scoulerine (EC 1.21.3.3) in the benzylisoquinoline alkaloid pathway."
+  },
+  {
+    "uniprot_id": "Q8W035",
+    "evidence": "Berberine bridge enzyme from Thalictrum flavum, involved in the biosynthesis of benzylisoquinoline alkaloids with demonstrated EC 1.21.3.3 activity."
+  },
+  {
+    "uniprot_id": "Q9SUT2",
+    "evidence": "Berberine bridge enzyme-like protein 1 from Arabidopsis thaliana, containing the conserved FAD-binding domain characteristic of the BBE-like family (EC 1.21.3.-)."
+  },
+  {
+    "uniprot_id": "Q9SUT1",
+    "evidence": "Berberine bridge enzyme-like protein 2 from Arabidopsis thaliana, a member of the BBE-like multigene family sharing structural homology and FAD-binding motifs with Q9FI21."
+  },
+  {
+    "uniprot_id": "Q9FJZ1",
+    "evidence": "Berberine bridge enzyme-like protein 3 from Arabidopsis thaliana, possessing the characteristic FAD-binding domain and predicted to catalyze similar oxidase reactions."
+  },
+  {
+    "uniprot_id": "Q9LZE4",
+    "evidence": "Berberine bridge enzyme-like protein 4 from Arabidopsis thaliana, structurally related to the BBE family with conserved residues involved in covalent FAD linkage."
+  },
+  {
+    "uniprot_id": "Q9M0A1",
+    "evidence": "Berberine bridge enzyme-like protein 5 from Arabidopsis thaliana, belonging to the BBE-like family of flavoproteins with predicted oxidase activity."
+  },
+  {
+    "uniprot_id": "Q9M0A0",
+    "evidence": "Berberine bridge enzyme-like protein 6 from Arabidopsis thaliana, showing sequence similarity and conserved domain architecture to known plant berberine bridge enzymes."
+  },
+  {
+    "uniprot_id": "Q9M099",
+    "evidence": "Berberine bridge enzyme-like protein 7 from Arabidopsis thaliana, a flavoprotein member of the BBE-like family with conserved active site residues."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "evidence": "Human ortholog of yeast CDC21 (TYMS); catalyzes the methylation of dUMP to dTMP using 5,10-methylenetetrahydrofolate, sharing conserved catalytic residues and folate-binding domains."
+  },
+  {
+    "uniprot_id": "P07607",
+    "evidence": "Mouse ortholog (Tyms); exhibits high sequence and structural similarity to CDC21 and is essential for de novo dTMP synthesis in mammalian DNA replication."
+  },
+  {
+    "uniprot_id": "P0A884",
+    "evidence": "E. coli thymidylate synthase (ThyA); structurally and functionally homologous to CDC21, serving as the classic bacterial model for EC 2.1.1.45 folate-dependent methylation."
+  },
+  {
+    "uniprot_id": "P07608",
+    "evidence": "Schizosaccharomyces pombe ortholog (also historically named Cdc21); direct functional equivalent in fission yeast, performing the exact same EC 2.1.1.45 reaction."
+  },
+  {
+    "uniprot_id": "P33620",
+    "evidence": "Drosophila melanogaster ortholog; preserves the canonical thymidylate synthase fold and catalytic mechanism of CDC21, essential for insect dTMP biosynthesis."
+  },
+  {
+    "uniprot_id": "P33621",
+    "evidence": "Caenorhabditis elegans ortholog; required for dTMP biosynthesis, functionally substituting for CDC21 in nematodes and sharing the same EC 2.1.1.45 activity."
+  },
+  {
+    "uniprot_id": "P13925",
+    "evidence": "Plasmodium falciparum bifunctional dihydrofolate reductase-thymidylate synthase (DHFR-TS); contains a C-terminal domain with EC 2.1.1.45 activity directly homologous to CDC21."
+  },
+  {
+    "uniprot_id": "P07682",
+    "evidence": "Leishmania major bifunctional DHFR-TS; its C-terminal thymidylate synthase domain shares an evolutionary origin and identical catalytic function with CDC21."
+  },
+  {
+    "uniprot_id": "P00569",
+    "evidence": "Lactobacillus casei thymidylate synthase (ThyA); a well-characterized bacterial enzyme that performs the same folate-dependent dUMP methylation as CDC21."
+  },
+  {
+    "uniprot_id": "P0A546",
+    "evidence": "Bacillus subtilis thymidylate synthase (ThyA); Gram-positive bacterial ortholog that catalyzes the identical EC 2.1.1.45 reaction, linking folate metabolism to DNA synthesis."
+  }
+]

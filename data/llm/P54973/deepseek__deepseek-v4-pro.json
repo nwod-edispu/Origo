@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q2V9M3",
+    "evidence": "This protein is annotated as a beta-carotene 3-hydroxylase (CrtZ) from *Brevundimonas* sp. SD212. It shares high sequence identity with the query P54973 and catalyzes the identical hydroxylation of beta-carotene to zeaxanthin, confirming EC 1.14.15.24 activity."
+  },
+  {
+    "uniprot_id": "Q44262",
+    "evidence": "Annotated as beta-carotene hydroxylase in *Haematococcus lacustris* (*Haematococcus pluvialis*). It performs the 3,3'-hydroxylation of beta-carotene, a key step in astaxanthin biosynthesis, directly mirroring the function of CrtZ."
+  },
+  {
+    "uniprot_id": "Q93RB1",
+    "evidence": "A bacterial beta-carotene hydroxylase (CrtZ) from *Paracoccus* sp. strain MBIC 01143. Its biochemical characterization demonstrates the conversion of the beta-ionone ring substrate, characteristic of P54973's activity."
+  },
+  {
+    "uniprot_id": "P54974",
+    "evidence": "This is a CrtZ beta-carotene hydroxylase from *Agrobacterium aurantiacum*, a close paralog of P54973 (from *Pantoea ananatis*). It is functionally proven to catalyze the same oxygen- and ferredoxin-dependent hydroxylation reaction."
+  },
+  {
+    "uniprot_id": "I6YD23",
+    "evidence": "Identified as a carotenoid beta-hydroxylase in *Mycolicibacterium smegmatis*. Genomic context and functional studies link it to carotenoid biosynthesis, specifically the hydroxylation of beta-carotene derivatives, supporting EC 1.14.15.24-like activity."
+  },
+  {
+    "uniprot_id": "A0A0H3KQS9",
+    "evidence": "Putative beta-carotene hydroxylase from *Blastochloris viridis*. It clusters phylogenetically with known CrtZ proteins and is located in a carotenoid biosynthetic gene cluster, implying orthologous function."
+  },
+  {
+    "uniprot_id": "Q46FY8",
+    "evidence": "A CrtZ-like carotenoid hydroxylase from *Roseiflexus castenholzii*. It possesses the conserved fatty acid hydroxylase domain characteristic of this enzyme family and is encoded near other crt genes for carotene modification."
+  },
+  {
+    "uniprot_id": "P21683",
+    "evidence": "The CrtR gene product from *Synechocystis* sp. PCC 6803. Although from a different protein family, it is annotated as a beta-carotene hydroxylase and functionally complements CrtZ in carotene hydroxylation pathways, making it functionally analogous."
+  },
+  {
+    "uniprot_id": "B9L863",
+    "evidence": "Annotated as a beta-carotene 3-hydroxylase from *Algoriphagus* sp. KK10202C. Sequence analysis shows strong homology to the prototypical P54973, including conserved histidine-rich motifs essential for catalytic iron binding."
+  },
+  {
+    "uniprot_id": "A4WRJ3",
+    "evidence": "A beta-carotene hydroxylase (CrtZ) from marine bacterium *Rhodobacterales* sp. HTCC2255. It is distinguished as a canonical member of the CrtZ clade by phylogenetic analysis and active site residue conservation, implying identical function."
+  }
+]

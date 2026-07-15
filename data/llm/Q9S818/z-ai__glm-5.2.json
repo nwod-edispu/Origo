@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P41090",
+    "evidence": "Direct ortholog from Petunia x hybrida; experimentally characterized with EC 1.14.11.9 activity, catalyzing the 3-hydroxylation of flavanones in the flavonoid biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "Q07253",
+    "evidence": "Flavanone 3-hydroxylase from Zea mays (maize); well-characterized enzyme that performs the exact EC 1.14.11.9 reaction, essential for anthocyanin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q569H6",
+    "evidence": "F3H from Vitis vinifera (grape); functionally validated to hydroxylate flavanones, playing a key role in the production of flavonols and proanthocyanidins."
+  },
+  {
+    "uniprot_id": "Q6Z5M8",
+    "evidence": "Rice (Oryza sativa) F3H; a direct functional ortholog sharing high sequence similarity and catalyzing the same 2-oxoglutarate-dependent dioxygenase reaction."
+  },
+  {
+    "uniprot_id": "P41091",
+    "evidence": "F3H from Antirrhinum majus (snapdragon); classic model system enzyme with confirmed EC 1.14.11.9 activity, structurally and functionally related to Arabidopsis F3H."
+  },
+  {
+    "uniprot_id": "O64773",
+    "evidence": "Malus domestica (apple) F3H; experimentally demonstrated to possess flavanone 3-hydroxylase activity, critical for flavonoid accumulation in fruit."
+  },
+  {
+    "uniprot_id": "Q9M543",
+    "evidence": "Glycine max (soybean) F3H; validated 2-oxoglutarate-dependent dioxygenase that directly catalyzes the hydroxylation of flavanones to dihydroflavonols."
+  },
+  {
+    "uniprot_id": "Q9S817",
+    "evidence": "Arabidopsis thaliana Flavonol synthase 1 (FLS1); a closely related 2-ODD in the same pathway. While its primary activity is EC 1.14.11.23, it shares overlapping substrates and structural homology with F3H, often exhibiting promiscuous F3H-like side activity."
+  },
+  {
+    "uniprot_id": "Q9S819",
+    "evidence": "Arabidopsis thaliana Anthocyanidin synthase (ANS/LDOX); another functionally related 2-ODD operating immediately downstream in the flavonoid pathway. It shares the same structural fold and mechanistic features as F3H."
+  },
+  {
+    "uniprot_id": "Q9SW00",
+    "evidence": "Petroselinum crispum (parsley) Flavone synthase I (FNS I); a 2-ODD that catalyzes the conversion of flavanones to flavones. It is structurally and functionally closely related to F3H, acting on the same flavanone substrates."
+  }
+]

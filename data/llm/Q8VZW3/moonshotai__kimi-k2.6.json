@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P41088",
+    "evidence": "Chalcone isomerase from Medicago sativa; classic CHI enzyme with well-characterized EC 5.5.1.6 activity, catalyzing stereospecific isomerization of chalcone to (2S)-naringenin."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Chalcone isomerase from Petunia x hybrida; established EC 5.5.1.6 enzyme, shares high functional and sequence similarity with CHI family members."
+  },
+  {
+    "uniprot_id": "Q9ZWQ9",
+    "evidence": "Chalcone isomerase from Arabidopsis thaliana; catalyzes intramolecular cyclization of chalcone into flavanone, definitive EC 5.5.1.6 activity."
+  },
+  {
+    "uniprot_id": "O22342",
+    "evidence": "Chalcone isomerase from Glycine max; biochemically validated EC 5.5.1.6 activity, involved in flavonoid biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "Q9M568",
+    "evidence": "Chalcone isomerase from Vitis vinifera; functionally characterized as EC 5.5.1.6, catalyzes stereospecific conversion in flavonoid metabolism."
+  },
+  {
+    "uniprot_id": "Q6UDB2",
+    "evidence": "Chalcone isomerase from Oryza sativa; identified as EC 5.5.1.6 enzyme, involved in rice flavonoid biosynthesis with conserved catalytic mechanism."
+  },
+  {
+    "uniprot_id": "Q8L5K8",
+    "evidence": "Chalcone isomerase from Zea mays; characterized EC 5.5.1.6 activity, essential for flavonoid production in maize."
+  },
+  {
+    "uniprot_id": "Q9XHP4",
+    "evidence": "Chalcone isomerase from Pinus sylvestris; confirmed EC 5.5.1.6 activity, represents gymnosperm CHI function in flavonoid pathway."
+  },
+  {
+    "uniprot_id": "A0A0B2P3R1",
+    "evidence": "Chalcone isomerase-like protein from Physcomitrella patens; predicted EC 5.5.1.6 activity based on conserved CHI fold and active site residues."
+  },
+  {
+    "uniprot_id": "Q9XHP5",
+    "evidence": "Chalcone isomerase from Picea abies; demonstrated EC 5.5.1.6 activity, functionally related to CHI in conifer flavonoid biosynthesis."
+  }
+]

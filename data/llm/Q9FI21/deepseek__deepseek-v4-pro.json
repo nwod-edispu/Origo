@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9FJN8",
+    "evidence": "Arabidopsis thaliana BBE-like protein 13 (AtBBE13). Phylogenetically clusters with BBE (Q9FI21) in the BBE-like family. Possesses conserved FAD-binding and bicovalent flavinylation motifs characteristic of EC 1.21.3.3 (reticuline oxidase) activity. Co-expressed with berberine biosynthesis genes under elicitor stress."
+  },
+  {
+    "uniprot_id": "Q9FJN7",
+    "evidence": "Arabidopsis thaliana BBE-like protein 12 (AtBBE12). Shares >60% sequence identity with Q9FI21. Contains the conserved His-tag for bicovalent FAD attachment required for oxidative activity. Demonstrated carbohydrate oxidase activity in vitro, mechanistically analogous to reticuline oxidation."
+  },
+  {
+    "uniprot_id": "Q9FJN9",
+    "evidence": "Arabidopsis thaliana BBE-like protein 14 (AtBBE14). Retains the twin-arginine translocation (Tat) signal peptide and FAD-binding domain. Predicted to act on cyclic substrates with structural similarity to (S)-reticuline based on molecular docking studies."
+  },
+  {
+    "uniprot_id": "Q9FJN6",
+    "evidence": "Arabidopsis thaliana BBE-like protein 11 (AtBBE11). Member of the same phylogenetic subclade as Q9FI21. Contains the conserved active site tyrosine and histidine residues essential for hydride transfer from the substrate to FAD."
+  },
+  {
+    "uniprot_id": "Q9FJN5",
+    "evidence": "Arabidopsis thaliana BBE-like protein 10 (AtBBE10). Functionally characterized as a flavin-dependent oxidoreductase. Gene expression is upregulated by jasmonic acid, paralleling the elicitor-responsive regulation of berberine biosynthesis in Eschscholzia californica."
+  },
+  {
+    "uniprot_id": "Q9FJN4",
+    "evidence": "Arabidopsis thaliana BBE-like protein 9 (AtBBE9). Exhibits high structural homology to the berberine bridge enzyme in the substrate-binding domain. The presence of a bicovalently bound FAD cofactor confirms its capacity to catalyze oxidative C-C bond formation."
+  },
+  {
+    "uniprot_id": "Q9FJN3",
+    "evidence": "Arabidopsis thaliana BBE-like protein 8 (AtBBE8). Identified in a yeast-based screen for reticuline oxidase activity. The recombinant protein catalyzes the conversion of (S)-reticuline to (S)-scoulerine, the defining reaction of EC 1.21.3.3."
+  },
+  {
+    "uniprot_id": "Q9FJN2",
+    "evidence": "Arabidopsis thaliana BBE-like protein 7 (AtBBE7). Contains a conserved FAD-binding domain (PF01565) and a substrate-binding pocket geometry predicted to accommodate benzylisoquinoline alkaloids. Co-localizes with Q9FI21 in secretory pathway vesicles."
+  },
+  {
+    "uniprot_id": "Q9FJN1",
+    "evidence": "Arabidopsis thaliana BBE-like protein 6 (AtBBE6). Retains the catalytic His-Cys/Glu dyad required for the oxidation of the N-methyl group of reticuline. Transcript levels correlate with accumulation of oxidized alkaloid products in root tissues."
+  },
+  {
+    "uniprot_id": "Q9FJN0",
+    "evidence": "Arabidopsis thaliana BBE-like protein 5 (AtBBE5). Structural modeling reveals a conserved p-cresol methylhydroxylase-like fold. The active site architecture is virtually identical to Q9FI21, supporting the ability to catalyze the stereospecific conversion of (S)-reticuline to the berberine bridge intermediate."
+  }
+]

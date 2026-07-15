@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P10248",
+    "evidence": "Fungal PAL ortholog from Rhodosporidium toruloides; shares the identical EC 4.3.1.24 activity (non-oxidative deamination of L-Phe to trans-cinnamate). Contains the characteristic MIO (4-methylideneimidazole-5-one) cofactor domain and high sequence identity to P24481, indicating conserved substrate specificity and catalytic mechanism."
+  },
+  {
+    "uniprot_id": "P45724",
+    "evidence": "Canonical plant PAL1 from Petroselinum crispum (parsley); assigned EC 4.3.1.24. It is a tetrameric MIO-dependent lyase that initiates the phenylpropanoid pathway. Extensive biochemical and structural data confirm identical reaction chemistry and active-site architecture to the query."
+  },
+  {
+    "uniprot_id": "P45725",
+    "evidence": "Plant PAL2 isoform from Petroselinum crispum; EC 4.3.1.24. Co-expressed with PAL1 and functionally redundant. Retains the conserved Ala-Ser-Gly triad required for autocatalytic MIO formation and the same E1cB elimination mechanism."
+  },
+  {
+    "uniprot_id": "Q9LCF6",
+    "evidence": "Arabidopsis thaliana PAL2; EC 4.3.1.24. Genetically validated enzyme in phenylpropanoid metabolism. Possesses the signature lyase domain (IPR007397) and MIO cofactor, with >70% sequence identity to other dicot PALs, ensuring identical substrate preference."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Phaseolus vulgaris (common bean) PAL1; EC 4.3.1.24. One of the earliest plant PALs characterized biochemically. Forms a homotetramer and catalyzes the same anti-elimination of ammonia from L-Phe via a MIO cofactor, matching the query functionally."
+  },
+  {
+    "uniprot_id": "Q9ZPB2",
+    "evidence": "Oryza sativa (rice) PAL1; EC 4.3.1.24. Monocot representative of the PAL family. Conserved catalytic residues and MIO domain confirm L-Phe ammonia-lyase activity, making it a direct functional ortholog despite evolutionary distance from fungi."
+  },
+  {
+    "uniprot_id": "Q9KJI9",
+    "evidence": "Tyrosine ammonia-lyase (TAL) from Rhodobacter sphaeroides; EC 4.3.1.23. A close mechanistic relative within the MIO lyase superfamily. While preferring L-Tyr, TALs often exhibit weak PAL activity and share an almost identical 3D fold and active-site scaffold with PALs."
+  },
+  {
+    "uniprot_id": "P21310",
+    "evidence": "Histidine ammonia-lyase (HAL) from Pseudomonas putida; EC 4.3.1.3. A founding member of the MIO-dependent lyase superfamily. Despite acting on L-His, it employs the identical catalytic strategy (MIO-mediated E1cB elimination of NH3) and homologous β-barrel fold, establishing clear functional relatedness."
+  },
+  {
+    "uniprot_id": "P42357",
+    "evidence": "Human histidine ammonia-lyase (HAL); EC 4.3.1.3. Contains the same autocatalytic MIO cofactor and two-domain architecture (N-terminal shielding domain + C-terminal β-barrel) seen in PALs. Structural studies demonstrate a conserved mechanistic blueprint for amino acid deamination."
+  },
+  {
+    "uniprot_id": "P52711",
+    "evidence": "Streptomyces griseus HAL; EC 4.3.1.3. Bacterial MIO lyase that shares a deep evolutionary origin with PAL/TAL enzymes. The conserved catalytic core and ammonia-lyase chemistry classify it within the same functional superfamily, making it a relevant mechanistic comparator."
+  }
+]

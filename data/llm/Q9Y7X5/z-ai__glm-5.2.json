@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q14376",
+    "evidence": "Human GALE; experimentally validated EC 5.1.3.2 enzyme; shares conserved NAD-binding Rossmann fold and catalytic triad with Q9Y7X5; deficiency causes galactosemia type III, confirming its UDP-glucose 4-epimerase function."
+  },
+  {
+    "uniprot_id": "P09147",
+    "evidence": "Escherichia coli GalE; prototype for structural and mechanistic studies of UGE; SDR superfamily member with active-site architecture conserved across orthologs including Q9Y7X5."
+  },
+  {
+    "uniprot_id": "P04397",
+    "evidence": "Saccharomyces cerevisiae GAL10; fungal ortholog containing a UGE domain; high sequence similarity to Q9Y7X5; well-characterized in the Leloir pathway for galactose catabolism."
+  },
+  {
+    "uniprot_id": "Q9ZV00",
+    "evidence": "Arabidopsis thaliana UGE1; biochemically confirmed plant UGE; interconverts UDP-glucose and UDP-galactose for cell wall biosynthesis; retains the conserved NAD+ binding motif."
+  },
+  {
+    "uniprot_id": "Q8CIX5",
+    "evidence": "Mus musculus GALE; mammalian ortholog with functional studies in galactose metabolism; shares the conserved catalytic residues and SDR domain architecture with Q9Y7X5."
+  },
+  {
+    "uniprot_id": "Q9V3I5",
+    "evidence": "Drosophila melanogaster GALE; genetic evidence supports its role in galactose catabolism; contains the conserved short-chain dehydrogenase/reductase fold typical of EC 5.1.3.2 enzymes."
+  },
+  {
+    "uniprot_id": "P06120",
+    "evidence": "Salmonella enterica GalE; structurally characterized bacterial UGE; involved in LPS O-antigen biosynthesis; active-site residues are conserved with E. coli GalE and Q9Y7X5."
+  },
+  {
+    "uniprot_id": "P39590",
+    "evidence": "Bacillus subtilis GalE; Gram-positive bacterial UGE; part of the galactose operon; biochemically characterized with conserved NAD-binding domain."
+  },
+  {
+    "uniprot_id": "Q9SA10",
+    "evidence": "Arabidopsis thaliana UGE3; paralog of UGE1 with demonstrated UGE activity; involved in pollen development and cell wall formation; shares conserved catalytic domains with Q9Y7X5."
+  },
+  {
+    "uniprot_id": "Q6Z4G8",
+    "evidence": "Oryza sativa UGE1; monocot UGE with functional studies confirming UDP-glucose/UDP-galactose interconversion; expressed in developing seeds; retains the conserved SDR Rossmann fold."
+  }
+]

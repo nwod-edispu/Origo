@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q6Z7B0",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase from Oryza sativa with bifunctional PAL/TAL activity, sharing the MIO cofactor mechanism and aromatic amino acid ammonia-lyase fold."
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Phenylalanine ammonia-lyase from Rhodosporidium toruloides, a well-characterized MIO-dependent aromatic amino acid ammonia-lyase with demonstrable TAL side activity."
+  },
+  {
+    "uniprot_id": "Q68G84",
+    "evidence": "Tyrosine ammonia-lyase from Rhodobacter sphaeroides, directly catalyzes EC 4.3.1.23 conversion of tyrosine to p-coumarate via MIO mechanism."
+  },
+  {
+    "uniprot_id": "B3EWN5",
+    "evidence": "Tyrosine ammonia-lyase from Saccharothrix espanaensis, characterized TAL enzyme involved in coumaric acid biosynthesis sharing active-site selectivity switch residue."
+  },
+  {
+    "uniprot_id": "P45728",
+    "evidence": "Histidine ammonia-lyase from Pseudomonas putida, MIO-dependent aromatic ammonia-lyase superfamily member structurally homologous to TAL."
+  },
+  {
+    "uniprot_id": "Q9ATN7",
+    "evidence": "Phenylalanine ammonia-lyase from Petroselinum crispum, prototypical PAL/MIO-family enzyme with measurable tyrosine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Phenylalanine ammonia-lyase 1 from Arabidopsis thaliana, MIO cofactor enzyme of aromatic amino acid lyase family related to TAL function."
+  },
+  {
+    "uniprot_id": "Q42609",
+    "evidence": "Phenylalanine ammonia-lyase from Nicotiana tabacum, ammonia-lyase superfamily, mechanistically and structurally aligned with tyrosine ammonia-lyase."
+  },
+  {
+    "uniprot_id": "O23924",
+    "evidence": "Phenylalanine ammonia-lyase from Arabidopsis (PAL2), bifunctional aromatic ammonia-lyase with potential TAL activity dependent on selectivity residue."
+  },
+  {
+    "uniprot_id": "Q8RU67",
+    "evidence": "Tyrosine/phenylalanine ammonia-lyase from sorghum involved in phenylpropanoid pathway, MIO-dependent enzyme catalyzing EC 4.3.1.23-like deamination of tyrosine."
+  }
+]

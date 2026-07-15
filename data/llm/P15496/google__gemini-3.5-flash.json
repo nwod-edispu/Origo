@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P61615",
+    "evidence": "Escherichia coli Type I IPP isomerase (Idi). It shares high sequence similarity and conserved active-site residues, including the essential cysteine and glutamate catalytic dyad, with the Saccharomyces cerevisiae P15496."
+  },
+  {
+    "uniprot_id": "Q13907",
+    "evidence": "Homo sapiens IDI1. This cytosolic Type I IPP isomerase is a direct human ortholog of P15496, functionally complementing yeast idi1 mutants and sharing the conserved divalent metal-binding and catalytic domains."
+  },
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Homo sapiens IDI2. A peroxisomal Type I IPP isomerase isoform that is highly homologous to IDI1 and P15496, catalyzing the identical isomerization of IPP to DMAPP."
+  },
+  {
+    "uniprot_id": "Q38929",
+    "evidence": "Arabidopsis thaliana IPPI1. A plant Type I IPP isomerase involved in early steps of isoprenoid biosynthesis, sharing high sequence identity and conserved active-site architecture with P15496."
+  },
+  {
+    "uniprot_id": "Q9M0D7",
+    "evidence": "Arabidopsis thaliana IPPI2. An isoform of plant Type I IPP isomerase that is highly homologous to IPPI1 and P15496, possessing demonstrated EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "P58044",
+    "evidence": "Mus musculus Idi1. Mouse Type I IPP isomerase, highly conserved homolog of P15496 involved in the cholesterol and isoprenoid biosynthetic pathways."
+  },
+  {
+    "uniprot_id": "O13800",
+    "evidence": "Schizosaccharomyces pombe Idi1. Fission yeast homolog of P15496, sharing high sequence identity and conserved metal-binding and catalytic residues."
+  },
+  {
+    "uniprot_id": "Q9V9E1",
+    "evidence": "Drosophila melanogaster Idi. Insect Type I IPP isomerase, ortholog of P15496 with conserved active-site residues required for EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q8K3M2",
+    "evidence": "Rattus norvegicus Idi1. Rat Type I IPP isomerase, functionally characterized to catalyze the reversible isomerization of IPP to DMAPP."
+  },
+  {
+    "uniprot_id": "O31754",
+    "evidence": "Bacillus subtilis Idi. A Type II IPP isomerase. Although structurally distinct and flavin-dependent compared to the Type I P15496, it is a functional analog that catalyzes the identical EC 5.3.3.2 reaction."
+  }
+]

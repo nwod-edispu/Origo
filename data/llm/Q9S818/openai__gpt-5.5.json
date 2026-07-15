@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P11651",
+    "evidence": "Petunia F3H/FHT homolog; UniProt annotation supports flavanone 3-dioxygenase activity (EC 1.14.11.9) in anthocyanin/flavonoid biosynthesis; close functional ortholog of Arabidopsis Q9S818."
+  },
+  {
+    "uniprot_id": "P14720",
+    "evidence": "Antirrhinum flavanone 3-hydroxylase candidate; annotated as F3H/2-oxoglutarate Fe(II)-dependent oxygenase linked to dihydroflavonol and anthocyanin formation."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Matthiola F3H/FHT protein; annotated/characterized as flavanone 3-dioxygenase EC 1.14.11.9 converting flavanones such as naringenin to dihydroflavonols."
+  },
+  {
+    "uniprot_id": "P28013",
+    "evidence": "Dianthus F3H/FHT homolog; selected because it is annotated as flavanone 3-dioxygenase EC 1.14.11.9 and belongs to the same plant 2OG-Fe oxygenase family as Q9S818."
+  },
+  {
+    "uniprot_id": "P28014",
+    "evidence": "Plant F3H-like 2-oxoglutarate-dependent dioxygenase; associated with flavanone 3-hydroxylation in flavonoid/anthocyanin biosynthesis and homologous to Arabidopsis F3H."
+  },
+  {
+    "uniprot_id": "Q9XFX3",
+    "evidence": "Gerbera F3H-like enzyme; annotated as flavanone 3-hydroxylase/2OG-Fe dioxygenase and functionally placed in the anthocyanin branch downstream of chalcone/flavanone formation."
+  },
+  {
+    "uniprot_id": "Q9M5J8",
+    "evidence": "Camellia F3H candidate; annotated as flavanone 3-hydroxylase, sharing the conserved 2OG-Fe oxygenase catalytic architecture expected for EC 1.14.11.9-like activity."
+  },
+  {
+    "uniprot_id": "Q9M7M0",
+    "evidence": "Apple F3H homolog; selected due to annotation as flavanone 3-hydroxylase involved in flavonoid/anthocyanin biosynthesis and sequence/function similarity to Q9S818."
+  },
+  {
+    "uniprot_id": "A5C9Z1",
+    "evidence": "Grape F3H-like protein; UniProt/functional annotation links it to flavanone 3-hydroxylase activity in the flavonoid pathway, consistent with EC 1.14.11.9-like catalysis."
+  },
+  {
+    "uniprot_id": "Q6ZJJ1",
+    "evidence": "Rice F3H-like 2OG-Fe oxygenase; selected as a monocot homolog annotated for flavanone 3-hydroxylase activity and functionally related to Arabidopsis F3H Q9S818."
+  }
+]

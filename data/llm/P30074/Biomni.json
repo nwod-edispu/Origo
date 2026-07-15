@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "uniprot_id": "P30075",
+    "protein_name": "Chalcone synthase 4",
+    "organism": "Medicago sativa (Alfalfa)",
+    "ec_number": "2.3.1.74",
+    "seq_identity_to_query_pct": 98.7,
+    "combined_score": 0.974,
+    "evidence": "Alfalfa (Medicago sativa) chalcone synthase, EC 2.3.1.74; 98.7% global sequence identity to the query P30074 (same species paralog/isoform) and identical Cys-His-Asn catalytic triad and chalcone-forming Claisen cyclization; the closest known CHS to the query."
+  },
+  {
+    "rank": 2,
+    "uniprot_id": "P30076",
+    "protein_name": "Chalcone synthase 8",
+    "organism": "Medicago sativa (Alfalfa)",
+    "ec_number": "2.3.1.74",
+    "seq_identity_to_query_pct": 97.7,
+    "combined_score": 0.969,
+    "evidence": "Alfalfa chalcone synthase, EC 2.3.1.74; 97.7% identity to P30074, same CHS2 multigene family member with conserved naringenin-chalcone synthase activity (GO:0016210) and flavonoid biosynthesis pathway annotation."
+  },
+  {
+    "rank": 3,
+    "uniprot_id": "Q01287",
+    "protein_name": "Chalcone synthase 2",
+    "organism": "Pisum sativum (Garden pea) (Lathyrus oleraceus)",
+    "ec_number": "2.3.1.74",
+    "seq_identity_to_query_pct": 96.7,
+    "combined_score": 0.963,
+    "evidence": "Garden pea (Pisum sativum) chalcone synthase, EC 2.3.1.74; 96.7% identity to P30074, legume ortholog with naringenin-chalcone synthase activity and flavonoid biosynthesis annotation; protein-level evidence (PE=1)."
+  },
+  {
+    "rank": 4,
+    "uniprot_id": "Q01286",
+    "protein_name": "Chalcone synthase 1",
+    "organism": "Pisum sativum (Garden pea) (Lathyrus oleraceus)",
+    "ec_number": "2.3.1.74",
+    "seq_identity_to_query_pct": 96.4,
+    "combined_score": 0.962,
+    "evidence": "Garden pea chalcone synthase, EC 2.3.1.74; 96.4% identity to P30074, close paralog of Q01287 retaining the CHS catalytic triad and chalcone-forming reaction (RHEA:11128)."
+  },
+  {
+    "rank": 5,
+    "uniprot_id": "Q9FEY5",
+    "protein_name": "Chalcone synthase H1",
+    "organism": "Humulus lupulus (European hop)",
+    "ec_number": "2.3.1.156; 2.3.1.74",
+    "seq_identity_to_query_pct": 84.1,
+    "combined_score": 0.883,
+    "evidence": "Hop (Humulus lupulus) chalcone synthase H1, dual EC 2.3.1.74 + 2.3.1.156 (valerophenone/phloroisovalerophenone synthase); 84.1% identity to P30074 and experimentally shown to catalyze both naringenin-chalcone and phlorisovalerophenone formation from the same malonyl-CoA condensation chemistry \u2014 a direct functional bridge between CHS and VPS activity."
+  },
+  {
+    "rank": 6,
+    "uniprot_id": "B0LDU5",
+    "protein_name": "Polyketide synthase 4",
+    "organism": "Rubus idaeus (Raspberry)",
+    "ec_number": "2.3.1.212; 2.3.1.74",
+    "seq_identity_to_query_pct": 75.8,
+    "combined_score": 0.841,
+    "evidence": "Raspberry (Rubus idaeus) polyketide synthase 4, dual EC 2.3.1.74 + 2.3.1.212 (benzalacetone synthase); 75.8% identity to P30074 and biochemically characterized as both a naringenin-chalcone synthase and a benzalacetone synthase, sharing the type III PKS fold and Cys-His-Asn triad with altered cyclization."
+  },
+  {
+    "rank": 7,
+    "uniprot_id": "P51069",
+    "protein_name": "Stilbene synthase 3",
+    "organism": "Arachis hypogaea (Peanut)",
+    "ec_number": "2.3.1.95",
+    "seq_identity_to_query_pct": 77.9,
+    "combined_score": 0.695,
+    "evidence": "Peanut (Arachis hypogaea) resveratrol synthase / stilbene synthase, EC 2.3.1.95; 77.9% identity to P30074 and the highest-scoring pure STS \u2014 condenses the same 4-coumaroyl-CoA + 3 malonyl-CoA tetraketide as CHS but cyclizes via aldol (not Claisen) to yield resveratrol, the canonical CHS-like neighbor activity."
+  },
+  {
+    "rank": 8,
+    "uniprot_id": "Q02323",
+    "protein_name": "Pinosylvin synthase",
+    "organism": "Pinus sylvestris (Scotch pine)",
+    "ec_number": "2.3.1.146",
+    "seq_identity_to_query_pct": 69.2,
+    "combined_score": 0.671,
+    "evidence": "Scots pine (Pinus sylvestris) pinosylvin synthase / stilbene synthase, EC 2.3.1.146; 69.2% identity to P30074 and a gymnosperm STS using the same malonyl-CoA condensation mechanism with a different starter (dihydro-cinnamoyl-CoA) to form the stilbene pinosylvin."
+  },
+  {
+    "rank": 9,
+    "uniprot_id": "Q94FV7",
+    "protein_name": "Polyketide synthase BAS",
+    "organism": "Rheum palmatum (Chinese rhubarb)",
+    "ec_number": "2.3.1.212",
+    "seq_identity_to_query_pct": 66.5,
+    "combined_score": 0.657,
+    "evidence": "Chinese rhubarb (Rheum palmatum) benzalacetone synthase, EC 2.3.1.212; 66.5% identity to P30074, a type III PKS that performs one fewer condensation (4-coumaroyl-CoA + 1 malonyl-CoA) but retains the CHS catalytic triad and CoA-binding fold, representing the BAS branch of CHS-like activity."
+  },
+  {
+    "rank": 10,
+    "uniprot_id": "Q9SLX9",
+    "protein_name": "Phloroisovalerophenone synthase",
+    "organism": "Psilotum nudum (Whisk fern) (Lycopodium nudum)",
+    "ec_number": "2.3.1.156",
+    "seq_identity_to_query_pct": 57.6,
+    "combined_score": 0.593,
+    "evidence": "Psilotum nudum (whisk fern) phloroisovalerophenone synthase / valerophenone synthase, EC 2.3.1.156; 57.6% identity to P30074, an early-diverging vascular plant type III PKS that uses isovaleryl-CoA as starter with 3 malonyl-CoA condensations to form a phloroglucinol-ring product via the same CHS-family cyclization chemistry."
+  }
+]

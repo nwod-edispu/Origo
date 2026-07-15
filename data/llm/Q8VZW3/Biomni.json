@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "A0A2U7XUE3",
+    "evidence": "Chalcone isomerase-like protein 2 from Humulus lupulus; EC 5.5.1.6 by similarity (CHI-like); 56.6% identity to Q8VZW3; PF02431/IPR016087,IPR044191 (CHI fold)."
+  },
+  {
+    "uniprot_id": "P41088",
+    "evidence": "Chalcone--flavanone isomerase 1 from Arabidopsis thaliana; EC 5.5.1.6 annotated; 26.4% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Chalcone--flavanone isomerase 1 from Medicago sativa; EC 5.5.1.6 annotated; 26.0% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "P11650",
+    "evidence": "Chalcone--flavanone isomerase A from Petunia hybrida; EC 5.5.1.6 annotated; 26.1% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "Q08704",
+    "evidence": "Chalcone--flavanone isomerase from Zea mays; EC 5.5.1.6 annotated; 27.2% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "Q84T92",
+    "evidence": "Chalcone--flavanone isomerase from Oryza sativa subsp. japonica; EC 5.5.1.6 annotated; 25.9% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "P51117",
+    "evidence": "Chalcone--flavanone isomerase 1 from Vitis vinifera; EC 5.5.1.6 annotated; 29.2% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "Q9ZWR1",
+    "evidence": "Chalcone--flavanone isomerase from Citrus sinensis; EC 5.5.1.6 annotated; 27.9% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "Q6QHK0",
+    "evidence": "Chalcone--flavanone isomerase from Allium cepa; EC 5.5.1.6 annotated; 26.8% identity to Q8VZW3; PF02431/IPR044164,IPR016087 (CHI fold)."
+  },
+  {
+    "uniprot_id": "A0A2U7XUH7",
+    "evidence": "Chalcone isomerase-like protein 1 from Humulus lupulus; EC 5.5.1.6 by similarity (CHI-like); 22.6% identity to Q8VZW3; IPR016087/IPR044228 (CHI fold, no PF02431 domain hit)."
+  }
+]

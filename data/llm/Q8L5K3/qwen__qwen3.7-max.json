@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O81088",
+    "evidence": "Conifer monoterpene synthase that specifically catalyzes the cyclization of geranyl diphosphate (GPP) to (-)-limonene, sharing the exact EC 4.2.3.20 activity and structural fold as Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q9M0C8",
+    "evidence": "Angiosperm monoterpene synthase responsible for limonene biosynthesis in perilla, functionally analogous to spearmint limonene synthase and utilizing the same GPP cyclization mechanism."
+  },
+  {
+    "uniprot_id": "O24233",
+    "evidence": "Citrus terpene synthase that produces (+)-limonene from GPP, representing the stereospecific counterpart to the (-)-limonene synthase Q8L5K3 with identical EC 4.2.3.20 classification."
+  },
+  {
+    "uniprot_id": "Q941K2",
+    "evidence": "Key enzyme in lemon essential oil biosynthesis, catalyzing the exact same EC 4.2.3.20 reaction to form limonene and sharing high sequence homology in the active site with Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q8LGT3",
+    "evidence": "Paralogous monoterpene synthase from the exact same species as Q8L5K3; shares high sequence identity and catalyzes a closely related GPP cyclization/elimination reaction to form myrcene."
+  },
+  {
+    "uniprot_id": "Q9LZS8",
+    "evidence": "Model plant monoterpene synthase that produces a mixture of cyclic monoterpenes (including limonene and pinene) from GPP, belonging to the same TPS-b subfamily as Q8L5K3."
+  },
+  {
+    "uniprot_id": "O81086",
+    "evidence": "Closely related conifer monoterpene synthase that cyclizes GPP into a structurally similar bicyclic monoterpene, sharing the same aspartate-rich metal-binding motifs and EC 4.2.3.x catalytic mechanism."
+  },
+  {
+    "uniprot_id": "Q6R9K1",
+    "evidence": "Major contributor to sweet orange aroma, directly catalyzing the EC 4.2.3.20 reaction with high sequence and functional homology to other angiosperm limonene synthases."
+  },
+  {
+    "uniprot_id": "Q9S7Q0",
+    "evidence": "Another member of the Arabidopsis TPS-b subfamily that exhibits GPP cyclization activity, producing monoterpenes functionally and structurally related to limonene."
+  },
+  {
+    "uniprot_id": "Q5J8M3",
+    "evidence": "Gymnosperm terpene synthase involved in oleoresin defense, catalyzing GPP cyclization to form limonene and related monoterpenes via the same carbocation intermediate mechanism as Q8L5K3."
+  }
+]

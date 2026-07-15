@@ -1,0 +1,92 @@
+[
+  {
+    "uniprot_id": "A0A4D6Q440",
+    "protein_name": "Flavonol synthase 1",
+    "organism": "Crocosmia x crocosmiiflora",
+    "ec_number": "1.14.20.6",
+    "activity_class": "FLS",
+    "sequence_identity_to_Q96330_pct": 64.9,
+    "evidence": "EC 1.14.20.6 (FLS); 64.9% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(191-292); conserved Fe-binding triad H217/D219/H273; iron/ascorbate-dependent oxidoreductase family; flavonoid metabolism; Swiss-Prot reviewed"
+  },
+  {
+    "uniprot_id": "Q9FFQ5",
+    "protein_name": "Flavonol synthase 3",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "1.14.20.6",
+    "activity_class": "FLS",
+    "sequence_identity_to_Q96330_pct": 64.1,
+    "evidence": "EC 1.14.20.6 (FLS); 64.1% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(167-267); conserved Fe-binding triad H192/D194/H248; iron/ascorbate-dependent oxidoreductase family; secondary metabolite biosynthesis; flavonoid biosynthesis; Swiss-Prot reviewed"
+  },
+  {
+    "uniprot_id": "Q9FFQ4",
+    "protein_name": "Probable flavonol synthase 5",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "1.14.20.6",
+    "activity_class": "FLS",
+    "sequence_identity_to_Q96330_pct": 53.1,
+    "evidence": "EC 1.14.20.6 (FLS); 53.1% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(180-280); conserved Fe-binding triad H205/D207/H261; iron/ascorbate-dependent oxidoreductase family; secondary metabolite biosynthesis; flavonoid biosynthesis; Swiss-Prot reviewed"
+  },
+  {
+    "uniprot_id": "Q9ZWQ9",
+    "protein_name": "Flavonol synthase/flavanone 3-hydroxylase",
+    "organism": "Citrus unshiu",
+    "ec_number": "1.14.11.9, 1.14.20.6",
+    "activity_class": "FLS/F3H bifunctional",
+    "sequence_identity_to_Q96330_pct": 66.7,
+    "evidence": "EC 1.14.11.9, 1.14.20.6 (FLS/F3H bifunctional); 66.7% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(196-296); conserved Fe-binding triad H221/D223/H277; iron/ascorbate-dependent oxidoreductase family; secondary metabolite biosynthesis; flavonoid biosynthesis; Swiss-Prot reviewed; experimentally characterized bifunctional FLS/F3H; canonical bifunctional FLS (PMID:12620339)"
+  },
+  {
+    "uniprot_id": "Q07512",
+    "protein_name": "Flavonol synthase/flavanone 3-hydroxylase",
+    "organism": "Petunia hybrida",
+    "ec_number": "1.14.11.9, 1.14.20.6",
+    "activity_class": "FLS/F3H bifunctional",
+    "sequence_identity_to_Q96330_pct": 60.5,
+    "evidence": "EC 1.14.11.9, 1.14.20.6 (FLS/F3H bifunctional); 60.5% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(209-309); conserved Fe-binding triad H234/D236/H290; iron/ascorbate-dependent oxidoreductase family; secondary metabolite biosynthesis; flavonoid biosynthesis; Swiss-Prot reviewed; experimentally characterized bifunctional FLS/F3H"
+  },
+  {
+    "uniprot_id": "Q41452",
+    "protein_name": "Flavonol synthase/flavanone 3-hydroxylase",
+    "organism": "Solanum tuberosum",
+    "ec_number": "1.14.11.9, 1.14.20.6",
+    "activity_class": "FLS/F3H bifunctional",
+    "sequence_identity_to_Q96330_pct": 59.5,
+    "evidence": "EC 1.14.11.9, 1.14.20.6 (FLS/F3H bifunctional); 59.5% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(213-310); conserved Fe-binding triad H238/D240/H291; iron/ascorbate-dependent oxidoreductase family; secondary metabolite biosynthesis; flavonoid biosynthesis; Swiss-Prot reviewed; experimentally characterized bifunctional FLS/F3H"
+  },
+  {
+    "uniprot_id": "Q9XHG2",
+    "protein_name": "Flavonol synthase/flavanone 3-hydroxylase",
+    "organism": "Malus domestica",
+    "ec_number": "1.14.11.9, 1.14.20.6",
+    "activity_class": "FLS/F3H bifunctional",
+    "sequence_identity_to_Q96330_pct": 58.5,
+    "evidence": "EC 1.14.11.9, 1.14.20.6 (FLS/F3H bifunctional); 58.5% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(198-298); conserved Fe-binding triad H223/D225/H279; iron/ascorbate-dependent oxidoreductase family; secondary metabolite biosynthesis; flavonoid biosynthesis; Swiss-Prot reviewed; experimentally characterized bifunctional FLS/F3H"
+  },
+  {
+    "uniprot_id": "Q7XZQ6",
+    "protein_name": "Flavonol synthase/flavanone 3-hydroxylase",
+    "organism": "Petroselinum crispum",
+    "ec_number": "1.14.11.9, 1.14.20.6",
+    "activity_class": "FLS/F3H bifunctional",
+    "sequence_identity_to_Q96330_pct": 62.4,
+    "evidence": "EC 1.14.11.9, 1.14.20.6 (FLS/F3H bifunctional); 62.4% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(198-298); conserved Fe-binding triad H223/D225/H279; iron/ascorbate-dependent oxidoreductase family; secondary metabolite biosynthesis; flavonoid biosynthesis; Swiss-Prot reviewed; experimentally characterized bifunctional FLS/F3H"
+  },
+  {
+    "uniprot_id": "Q96323",
+    "protein_name": "Leucoanthocyanidin dioxygenase",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "1.14.20.4",
+    "activity_class": "ANS (FLS cross-activity)",
+    "sequence_identity_to_Q96330_pct": 40.1,
+    "evidence": "EC 1.14.20.4 (ANS (FLS cross-activity)); 40.1% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(208-307); conserved Fe-binding triad H232/D234/H288; iron/ascorbate-dependent oxidoreductase family; pigment biosynthesis; anthocyanin biosynthesis; Swiss-Prot reviewed; ANS family shows documented FLS side-activity (PMID:14570878)"
+  },
+  {
+    "uniprot_id": "P51093",
+    "protein_name": "Leucoanthocyanidin dioxygenase",
+    "organism": "Vitis vinifera",
+    "ec_number": "1.14.20.4",
+    "activity_class": "ANS (FLS cross-activity)",
+    "sequence_identity_to_Q96330_pct": 38.7,
+    "evidence": "EC 1.14.20.4 (ANS (FLS cross-activity)); 38.7% sequence identity to Q96330; Fe2OG dioxygenase domain Fe2OG(211-313); conserved Fe-binding triad H238/D240/H294; iron/ascorbate-dependent oxidoreductase family; pigment biosynthesis; anthocyanin biosynthesis; Swiss-Prot reviewed; ANS family shows documented FLS side-activity (PMID:14570878)"
+  }
+]

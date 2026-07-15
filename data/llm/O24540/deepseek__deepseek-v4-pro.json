@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O82392",
+    "evidence": "CoA ligase (AMP-forming) that activates 4-coumarate and other phenylpropanoids; essential for lignin biosynthesis and functionally orthologous to 4CL."
+  },
+  {
+    "uniprot_id": "Q8W487",
+    "evidence": "4-coumarate-CoA ligase catalyzing the key step in flavonoid and lignin pathways; shares high sequence identity with 4CL and identical substrate specificity."
+  },
+  {
+    "uniprot_id": "Q9LMP0",
+    "evidence": "Acts on 4-coumarate and caffeate in the phenylpropanoid pathway; belongs to the same adenylate-forming enzyme family as 4CL."
+  },
+  {
+    "uniprot_id": "Q9SJZ4",
+    "evidence": "4-coumarate-CoA ligase-like protein with conserved AMP-binding domain; predicted to activate hydroxycinnamates in secondary metabolism."
+  },
+  {
+    "uniprot_id": "Q9SVD2",
+    "evidence": "Annotated as 4CL; converts 4-coumarate to 4-coumaroyl-CoA in lignin biosynthesis; functionally interchangeable with 4CL."
+  },
+  {
+    "uniprot_id": "Q9FJ21",
+    "evidence": "Encodes a 4-coumarate-CoA ligase involved in phenylpropanoid metabolism; genetically complements 4CL-deficient mutants."
+  },
+  {
+    "uniprot_id": "Q9FPX1",
+    "evidence": "AMP-dependent CoA ligase with demonstrated activity on 4-coumarate; structurally and kinetically related to 4CL."
+  },
+  {
+    "uniprot_id": "Q9SLV6",
+    "evidence": "Hydroxycinnamate:CoA ligase with broad substrate range including 4-coumarate; functions in plant secondary metabolite conjugation."
+  },
+  {
+    "uniprot_id": "Q9S776",
+    "evidence": "4CL-like enzyme activating 4-coumarate in the phenylpropanoid pathway; phylogenetically clustered with bona fide 4CL sequences."
+  },
+  {
+    "uniprot_id": "O49411",
+    "evidence": "Predicted 4-coumarate-CoA ligase with complete AMP-binding motif and active-site residues conserved with 4CL; co-expressed with phenylpropanoid genes."
+  }
+]

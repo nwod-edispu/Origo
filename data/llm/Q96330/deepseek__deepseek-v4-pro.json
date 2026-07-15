@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9ZWQ9",
+    "evidence": "Arabidopsis thaliana FLS1 (Flavonol Synthase 1). Closely related paralog of FLS (Q96330) in A. thaliana. Exhibits the same EC 1.14.20.6 activity, converting dihydroflavonols (e.g., dihydrokaempferol, dihydroquercetin) to flavonols (kaempferol, quercetin). Identified by sequence similarity (~80% identity) and confirmed by in vitro enzyme assays and mutant analysis."
+  },
+  {
+    "uniprot_id": "Q2V9H4",
+    "evidence": "Citrus unshiu FLS. Biochemically characterized flavonol synthase with EC 1.14.20.6 activity. Recombinant protein expressed in E. coli catalyzed the conversion of dihydroquercetin to quercetin and dihydrokaempferol to kaempferol. Functionally related to Q96330 based on substrate specificity and reaction mechanism."
+  },
+  {
+    "uniprot_id": "P51092",
+    "evidence": "Petunia hybrida FLS. Early biochemically characterized flavonol synthase. Demonstrated EC 1.14.20.6 activity by converting dihydroflavonols to flavonols. Functionally related to Q96330 by catalyzing the critical step in flavonol biosynthesis. Expression correlates with flavonol accumulation."
+  },
+  {
+    "uniprot_id": "A0A0D9YWL9",
+    "evidence": "Vitis vinifera (Grape) FLS. Genome-encoded flavonol synthase with high sequence homology to Q96330. Functionally validated by heterologous expression, showing conversion of dihydroquercetin to quercetin. Associated with flavonol content in grape berries, indicating a conserved functional role."
+  },
+  {
+    "uniprot_id": "Q9M5P2",
+    "evidence": "Fragaria x ananassa (Strawberry) FLS. Directly involved in flavonol biosynthesis. Exhibits EC 1.14.20.6 activity based on recombinant enzyme assays. Functionally related to Q96330 by catalyzing the 2-oxoglutarate-dependent dioxygenase reaction that desaturates dihydroflavonols."
+  },
+  {
+    "uniprot_id": "A0A1J0MQJ5",
+    "evidence": "Malus domestica (Apple) FLS. Possesses predicted EC 1.14.20.6 activity based on phylogenetic clustering with known FLS enzymes (including Q96330). Correlated with flavonol accumulation in apple skin. Retains conserved Fe2+ and 2-oxoglutarate binding residues (HxDxnH motif)."
+  },
+  {
+    "uniprot_id": "B0Y669",
+    "evidence": "Camellia sinensis (Tea) FLS. Functionally characterized enzyme in tea flavonol biosynthesis. Recombinant protein catalyzes the conversion of dihydroflavonols to flavonols (EC 1.14.20.6). Shares functional domain architecture and substrate preference with Q96330, contributing to flavonol profiles."
+  },
+  {
+    "uniprot_id": "A0A2R6RED5",
+    "evidence": "Ginkgo biloba FLS. Putative flavonol synthase with high sequence identity to characterized FLS proteins. Expression pattern correlates with flavonol accumulation in leaves. Retains conserved 2-OG-Fe(II) dioxygenase domain consistent with EC 1.14.20.6 activity."
+  },
+  {
+    "uniprot_id": "Q84KK2",
+    "evidence": "Nicotiana tabacum (Tobacco) FLS. Bi-functional or closely related FLS. Gene silencing or overexpression alters flavonol levels, phenocopying FLS (Q96330) function. Exhibits EC 1.14.20.6 activity based on metabolic profiling and sequence homology. Shares crucial active site residues."
+  },
+  {
+    "uniprot_id": "C7AE27",
+    "evidence": "Lilium hybrid cultivar FLS. Enzyme catalyzes the oxidation of dihydroquercetin to quercetin in vitro, demonstrating EC 1.14.20.6 activity. Functionally related to A. thaliana FLS (Q96330) as part of the conserved flavonoid biosynthetic pathway, contributing to floral pigment and UV protection."
+  }
+]

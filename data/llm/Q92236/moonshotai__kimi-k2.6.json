@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl diphosphate synthase (EC 2.5.1.10) catalyzes the consecutive condensations DMAPP → GPP → FPP, thereby directly performing the EC 2.5.1.1 reaction as its first step; it shares the trans-prenyltransferase α-helical fold, homodimeric assembly, and conserved aspartate-rich active-site motifs with GGPPS."
+  },
+  {
+    "uniprot_id": "P08836",
+    "evidence": "Rat farnesyl diphosphate synthase (EC 2.5.1.10) is the direct metabolic neighbor of Q92236 in the mevalonate pathway, supplying the FPP substrate for GGPPS; it exhibits identical chain-elongation chemistry and high sequence identity to mammalian GGPPS within the prenyltransferase domain."
+  },
+  {
+    "uniprot_id": "P22804",
+    "evidence": "Yeast farnesyl diphosphate synthase Erg20p (EC 2.5.1.10) is a canonical model trans-prenyltransferase; structural studies confirm the same active-site architecture and Mg²⁺-dependent electrophilic alkylation mechanism as GGPPS, including processive EC 2.5.1.1-like activity."
+  },
+  {
+    "uniprot_id": "O14477",
+    "evidence": "Arabidopsis farnesyl diphosphate synthase 1 (EC 2.5.1.10) operates in the same cytosolic isoprenoid network as plant GGPPS isoforms; it possesses the characteristic DDXXD/E motifs and initiates prenyl chain synthesis from DMAPP and IPP, mirroring the first step of EC 2.5.1.1."
+  },
+  {
+    "uniprot_id": "P54847",
+    "evidence": "Drosophila farnesyl diphosphate synthase (EC 2.5.1.10) is required for protein prenylation and isoprenoid metabolism; it is functionally linked to GGPPS through shared end-product pathways (geranylgeranylation) and retains the conserved trans-prenyltransferase fold."
+  },
+  {
+    "uniprot_id": "P54845",
+    "evidence": "Bovine farnesyl diphosphate synthase (EC 2.5.1.10) is a mammalian ortholog that performs the same processive DMAPP + IPP condensation; its structural and kinetic properties are congruent with GGPPS, differing mainly in chain-length specificity determinants."
+  },
+  {
+    "uniprot_id": "P9WGR1",
+    "evidence": "Mycobacterium tuberculosis farnesyl diphosphate synthase (EC 2.5.1.10) is a prokaryotic trans-prenyltransferase essential for cell-wall lipid synthesis; it retains the conserved DDXXD motifs and Mg²⁺-dependent mechanism that define the GGPPS-related enzyme family."
+  },
+  {
+    "uniprot_id": "Q56312",
+    "evidence": "Thermus thermophilus farnesyl diphosphate synthase (EC 2.5.1.10) is a thermostable bacterial archetype with a solved crystal structure; it exemplifies the ancient, conserved prenyltransferase fold and catalytic strategy shared with eukaryotic GGPPS."
+  },
+  {
+    "uniprot_id": "Q9SAK2",
+    "evidence": "Arabidopsis GGPPS11 / GPPS large subunit 1 (EC 2.5.1.1) is a paralog of GGPPS that functions in a heterodimer to produce GPP; its high sequence similarity to GGPPS and evolutionary origin from a GGPPS-like ancestor provide a direct functional and structural link."
+  },
+  {
+    "uniprot_id": "O81102",
+    "evidence": "Grand fir geranyl diphosphate synthase (EC 2.5.1.1) is a homodimeric GPPS with a solved structure nearly superimposable on GGPPS; it differs primarily in chain-length determination residues, making it a direct functional counterpart with authentic EC 2.5.1.1 activity."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P08524",
+    "evidence": "ERG20 from S. cerevisiae itself; bifunctional GPP/FPP synthase catalyzing EC 2.5.1.10, the reference query enzyme."
+  },
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human GGPS1 (geranylgeranyl pyrophosphate synthase) in the trans-prenyltransferase family, catalyzes consecutive condensations including FPP-related EC 2.5.1.10 chemistry."
+  },
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl pyrophosphate synthase (FDPS); direct functional ortholog of ERG20 catalyzing EC 2.5.1.10."
+  },
+  {
+    "uniprot_id": "Q12051",
+    "evidence": "Yeast/avian-like FPP synthase homolog with conserved DDxxD aspartate-rich motifs characteristic of EC 2.5.1.10 trans-prenyltransferases."
+  },
+  {
+    "uniprot_id": "P49362",
+    "evidence": "Plant (Arabidopsis) FPP synthase 1 (FPS1); catalyzes GPP and FPP formation, EC 2.5.1.10 activity homologous to ERG20."
+  },
+  {
+    "uniprot_id": "Q09152",
+    "evidence": "Schizosaccharomyces pombe FPP synthase; fission yeast ortholog of ERG20 with conserved prenyltransferase active site."
+  },
+  {
+    "uniprot_id": "P05369",
+    "evidence": "Avian (chicken) farnesyl diphosphate synthase; classic structurally characterized EC 2.5.1.10 enzyme used as a model for ERG20-like activity."
+  },
+  {
+    "uniprot_id": "P22939",
+    "evidence": "E. coli IspA (FPP synthase); prokaryotic enzyme catalyzing EC 2.5.1.10, functionally analogous to ERG20."
+  },
+  {
+    "uniprot_id": "Q9SXD9",
+    "evidence": "Plant short-chain trans-prenyltransferase producing GPP/FPP; shares aspartate-rich motifs and EC 2.5.1.10-type condensation chemistry."
+  },
+  {
+    "uniprot_id": "P49350",
+    "evidence": "Rat farnesyl pyrophosphate synthase; mammalian ortholog catalyzing EC 2.5.1.10, functionally equivalent to ERG20."
+  }
+]

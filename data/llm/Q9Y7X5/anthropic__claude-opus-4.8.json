@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P09147",
+    "evidence": "E. coli GalE, UDP-glucose 4-epimerase (EC 5.1.3.2); prototypical enzyme catalyzing UDP-glucose/UDP-galactose interconversion via NAD+-dependent oxidation/reduction, SDR family fold homologous to Q9Y7X5."
+  },
+  {
+    "uniprot_id": "Q14376",
+    "evidence": "Human GALE, UDP-glucose 4-epimerase (EC 5.1.3.2); functionally orthologous to Q9Y7X5, interconverts UDP-glucose/UDP-galactose and UDP-GlcNAc/UDP-GalNAc, NAD-dependent SDR enzyme."
+  },
+  {
+    "uniprot_id": "P04397",
+    "evidence": "Saccharomyces cerevisiae GAL10, bifunctional UDP-glucose 4-epimerase/aldose 1-epimerase (EC 5.1.3.2); the epimerase domain is highly similar to Q9Y7X5 and acts in the Leloir pathway."
+  },
+  {
+    "uniprot_id": "Q42605",
+    "evidence": "Arabidopsis thaliana UGE (EC 5.1.3.2); plant UDP-glucose 4-epimerase catalyzing the same epimerization reaction, conserved NAD-binding Rossmann fold."
+  },
+  {
+    "uniprot_id": "P55180",
+    "evidence": "GalE from Streptococcus thermophilus, UDP-glucose 4-epimerase (EC 5.1.3.2); homologous SDR-family epimerase essential for galactose metabolism and EPS biosynthesis."
+  },
+  {
+    "uniprot_id": "P26392",
+    "evidence": "GalE from Neisseria gonorrhoeae, UDP-glucose 4-epimerase (EC 5.1.3.2); structurally characterized homolog with conserved Ser-Tyr-Lys catalytic triad and tightly bound NAD+."
+  },
+  {
+    "uniprot_id": "Q9ZNQ5",
+    "evidence": "GalE from Streptococcus pyogenes, UDP-glucose 4-epimerase (EC 5.1.3.2); functions in carbohydrate epimerization, homologous to Q9Y7X5."
+  },
+  {
+    "uniprot_id": "P32263",
+    "evidence": "Schizosaccharomyces pombe Gal10/UGE, UDP-glucose 4-epimerase (EC 5.1.3.2); fungal homolog catalyzing the canonical UDP-sugar epimerization reaction."
+  },
+  {
+    "uniprot_id": "O83833",
+    "evidence": "GalE from Treponema pallidum, putative UDP-glucose 4-epimerase (EC 5.1.3.2); annotated SDR-family epimerase with conserved NAD-binding motif similar to Q9Y7X5."
+  },
+  {
+    "uniprot_id": "P0A6T3",
+    "evidence": "GalE from Salmonella/E. coli (UDP-glucose 4-epimerase, EC 5.1.3.2); extended-SDR enzyme catalyzing reversible C4 epimerization of UDP-galactose to UDP-glucose, conserved fold with Q9Y7X5."
+  }
+]

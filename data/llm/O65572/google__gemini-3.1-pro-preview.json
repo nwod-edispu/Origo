@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9LVA9",
+    "evidence": "Arabidopsis thaliana MAX4 (CCD8), a known carlactone synthase (EC 1.13.11.69) that shares the carotenoid cleavage dioxygenase domain with CCD1."
+  },
+  {
+    "uniprot_id": "Q0WNZ5",
+    "evidence": "Oryza sativa D10 (CCD8), an ortholog of MAX4 responsible for carlactone synthesis in rice, functionally related to the CCD family."
+  },
+  {
+    "uniprot_id": "Q6S5M3",
+    "evidence": "Pisum sativum RMS1 (CCD8), functions as a carlactone synthase in pea strigolactone biosynthesis, homologous to CCD1."
+  },
+  {
+    "uniprot_id": "Q6S5M4",
+    "evidence": "Petunia hybrida DAD1 (CCD8), a characterized carlactone synthase involved in branching regulation, sharing structural similarity with CCD1."
+  },
+  {
+    "uniprot_id": "C0SLA0",
+    "evidence": "Solanum lycopersicum CCD8, the tomato ortholog of carlactone synthase, exhibiting EC 1.13.11.69 activity and sequence homology to CCD1."
+  },
+  {
+    "uniprot_id": "A0A1D6I7B5",
+    "evidence": "Zea mays CCD8, predicted to possess carlactone synthase activity based on high sequence identity to known EC 1.13.11.69 enzymes."
+  },
+  {
+    "uniprot_id": "Q8L885",
+    "evidence": "Arabidopsis thaliana MAX3 (CCD7), acts directly upstream of CCD8 in the same pathway and shares the RPE65 domain with CCD1."
+  },
+  {
+    "uniprot_id": "Q943V4",
+    "evidence": "Oryza sativa CCD1, a direct ortholog of Arabidopsis CCD1 (O65572) that shares the same carotenoid cleavage mechanism and family classification."
+  },
+  {
+    "uniprot_id": "Q8S9M4",
+    "evidence": "Arabidopsis thaliana CCD4, a closely related carotenoid cleavage dioxygenase that shares the core catalytic domain with CCD1 and CCD8."
+  },
+  {
+    "uniprot_id": "A0A0R0I4M5",
+    "evidence": "Glycine max CCD8, a soybean ortholog with conserved active site residues for EC 1.13.11.69 activity, related to the CCD1 family."
+  }
+]

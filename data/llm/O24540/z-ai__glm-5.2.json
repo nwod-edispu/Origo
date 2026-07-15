@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S7U4",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase 1 (4CL1). It is a well-characterized enzyme with EC 6.2.1.12 activity, directly involved in the phenylpropanoid pathway, sharing functional orthology with O24540."
+  },
+  {
+    "uniprot_id": "Q9S7U3",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase 2 (4CL2). It is a paralog of 4CL1, sharing high sequence similarity and identical EC 6.2.1.12 catalytic function in lignin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9FZS5",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase 3 (4CL3). Another characterized 4CL isoform in Arabidopsis exhibiting EC 6.2.1.12 activity, primarily associated with flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Petroselinum crispum (parsley) 4-coumarate--CoA ligase 1. One of the earliest biochemically characterized plant 4CLs, confirming EC 6.2.1.12 activity and functional relation to O24540."
+  },
+  {
+    "uniprot_id": "Q42856",
+    "evidence": "Nicotiana sylvestris 4-coumarate--CoA ligase. A Solanaceae family ortholog of O24540, sharing high sequence identity and EC 6.2.1.12 activity in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "Q9XFR5",
+    "evidence": "Solanum lycopersicum (tomato) 4-coumarate--CoA ligase 1. A closely related ortholog from tomato, a model Solanaceae species, demonstrating EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "Q10CQ0",
+    "evidence": "Oryza sativa subsp. japonica 4-coumarate--CoA ligase 1. A characterized monocot 4CL with EC 6.2.1.12 activity, showing functional conservation in lignin biosynthesis across angiosperms."
+  },
+  {
+    "uniprot_id": "Q9M0W9",
+    "evidence": "Populus trichocarpa 4-coumarate--CoA ligase 1. A characterized 4CL in poplar directly involved in wood and lignin formation, confirming EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "Q9ZUI9",
+    "evidence": "Pinus radiata 4-coumarate--CoA ligase 1. A gymnosperm 4CL, demonstrating evolutionary conservation of EC 6.2.1.12 activity in phenylpropanoid pathways."
+  },
+  {
+    "uniprot_id": "Q9SLG2",
+    "evidence": "Solanum tuberosum (potato) 4-coumarate--CoA ligase 2 (4CL2). A direct paralog of O24540 (4CL1) in potato, sharing high sequence similarity and EC 6.2.1.12 activity."
+  }
+]

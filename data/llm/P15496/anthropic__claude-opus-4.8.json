@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q03471",
+    "evidence": "Isopentenyl-diphosphate delta-isomerase (IDI1) from Saccharomyces cerevisiae; catalyzes interconversion of IPP and DMAPP (EC 5.3.3.2), classic type I FMN-independent IDI homolog of P15496."
+  },
+  {
+    "uniprot_id": "O95361",
+    "evidence": "Human isopentenyl-diphosphate delta-isomerase 1 (IDI1); type I IDI catalyzing IPP/DMAPP isomerization, functionally equivalent to P15496."
+  },
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Human isopentenyl-diphosphate delta-isomerase 2 (IDI2); peroxisomal type I IDI isoform with EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "P15496",
+    "evidence": "Reference query enzyme: isopentenyl-diphosphate delta-isomerase, canonical type I IDI with EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9CQE1",
+    "evidence": "Mouse isopentenyl-diphosphate delta-isomerase 1; ortholog catalyzing IPP to DMAPP isomerization, EC 5.3.3.2."
+  },
+  {
+    "uniprot_id": "P50740",
+    "evidence": "E. coli isopentenyl-diphosphate delta-isomerase (Idi); type I FMN-independent IDI essential for prenyl precursor interconversion, EC 5.3.3.2."
+  },
+  {
+    "uniprot_id": "Q12068",
+    "evidence": "Schizosaccharomyces pombe IDI homolog; type I isopentenyl-diphosphate isomerase with conserved active-site residues for EC 5.3.3.2."
+  },
+  {
+    "uniprot_id": "Q40730",
+    "evidence": "Plant (Capsicum/Clarkia-type) isopentenyl-diphosphate delta-isomerase involved in isoprenoid biosynthesis, EC 5.3.3.2."
+  },
+  {
+    "uniprot_id": "Q9FXR8",
+    "evidence": "Arabidopsis thaliana IDI1 isopentenyl-diphosphate delta-isomerase; type I enzyme catalyzing IPP/DMAPP interconversion, EC 5.3.3.2."
+  },
+  {
+    "uniprot_id": "P15497",
+    "evidence": "Closely related type I IDI homolog with conserved Cys/Glu catalytic dyad characteristic of isopentenyl-diphosphate delta-isomerase, EC 5.3.3.2."
+  }
+]

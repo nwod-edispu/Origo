@@ -1,0 +1,82 @@
+[
+  {
+    "uniprot_id": "P24322",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase",
+    "organism": "Neurospora crassa",
+    "ec_number": "2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K00804; 57.3% global sequence identity to Q92236; gene al-3.",
+    "score": 11.8
+  },
+  {
+    "uniprot_id": "Q4WBI4",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase spyE",
+    "organism": "Aspergillus fumigatus",
+    "ec_number": "2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K00804; 49.3% global sequence identity to Q92236; gene spyE.",
+    "score": 11.41
+  },
+  {
+    "uniprot_id": "O95749",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase",
+    "organism": "Homo sapiens",
+    "ec_number": "2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K00804; 36.8% global sequence identity to Q92236; gene GGPS1.",
+    "score": 10.8
+  },
+  {
+    "uniprot_id": "Q12051",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase BTS1",
+    "organism": "Saccharomyces cerevisiae",
+    "ec_number": "2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K00804; 36.1% global sequence identity to Q92236; gene BTS1.",
+    "score": 10.77
+  },
+  {
+    "uniprot_id": "A0A0A7GEY4",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase",
+    "organism": "Geoglobus acetivorans",
+    "ec_number": "2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K13787; 25.6% global sequence identity to Q92236.",
+    "score": 10.25
+  },
+  {
+    "uniprot_id": "Q9LIA0",
+    "protein_name": "Geranylgeranyl pyrophosphate synthase 11, chloroplastic",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.-/2.5.1.1/2.5.1.10/2.5.1.29 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K13789; 24.6% global sequence identity to Q92236.",
+    "score": 10.2
+  },
+  {
+    "uniprot_id": "P14324",
+    "protein_name": "Farnesyl pyrophosphate synthase",
+    "organism": "Homo sapiens",
+    "ec_number": "2.5.1.1/2.5.1.10",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.1/2.5.1.10 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K00787; 23.9% global sequence identity to Q92236; gene FDPS.",
+    "score": 9.17
+  },
+  {
+    "uniprot_id": "Q09152",
+    "protein_name": "Farnesyl pyrophosphate synthase 1, mitochondrial",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.5.1.1/2.5.1.10",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.1/2.5.1.10 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K00787; 20.1% global sequence identity to Q92236; gene FPS1.",
+    "score": 8.98
+  },
+  {
+    "uniprot_id": "O05572",
+    "protein_name": "Dimethylallyltranstransferase",
+    "organism": "Mycobacterium tuberculosis (H37Rv)",
+    "ec_number": "2.5.1.1",
+    "evidence": "Shared PF00348+IPR000092+IPR008949 domains with Q92236; EC 2.5.1.1 (EC 2.5.1.1-like prenyltransferase, true dimethylallyltranstransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K13787; 22.5% global sequence identity to Q92236; gene grcC2.",
+    "score": 8.1
+  },
+  {
+    "uniprot_id": "P22939",
+    "protein_name": "Farnesyl diphosphate synthase",
+    "organism": "Escherichia coli (strain K12)",
+    "ec_number": "2.5.1.10",
+    "evidence": "Shared PF00348+IPR000092+IPR008949+IPR033749 conserved site domains with Q92236; EC 2.5.1.10 (EC 2.5.1.1-like prenyltransferase); KEGG map00900 (terpenoid backbone biosynthesis); KEGG KO K00795; 22.2% global sequence identity to Q92236; gene ispA.",
+    "score": 8.09
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q13907",
+    "evidence": "Human ortholog of yeast IDI1, catalyzes the 1,3-allylic rearrangement of the homoallylic substrate isopentenyl diphosphate to its allylic isomer."
+  },
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Human IDI2, a paralog of IDI1, shares significant sequence homology and exhibits isopentenyl-diphosphate delta-isomerase activity."
+  },
+  {
+    "uniprot_id": "P50740",
+    "evidence": "Escherichia coli idi gene product, an essential enzyme in the MEP pathway for isoprenoid biosynthesis with EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9S7C4",
+    "evidence": "Arabidopsis thaliana IDI1, functionally complements yeast IDI mutants and possesses confirmed EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "O48964",
+    "evidence": "Arabidopsis thaliana IDI2, an isozyme of IDI1 localized to the plastid, involved in the biosynthesis of isoprenoids."
+  },
+  {
+    "uniprot_id": "P58058",
+    "evidence": "Schizosaccharomyces pombe ortholog of P15496, annotated with isopentenyl-diphosphate delta-isomerase activity."
+  },
+  {
+    "uniprot_id": "O35586",
+    "evidence": "Mouse IDI1, highly homologous to human and yeast IDI, catalyzes the interconversion of IPP and DMAPP."
+  },
+  {
+    "uniprot_id": "Q8K0E3",
+    "evidence": "Mouse IDI2, a muscle-specific isozyme of IDI1 that catalyzes the same EC 5.3.3.2 isomerization reaction."
+  },
+  {
+    "uniprot_id": "P61615",
+    "evidence": "Type 2 isopentenyl-diphosphate delta-isomerase from Sulfolobus solfataricus, an evolutionarily distinct enzyme with the same EC 5.3.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9K498",
+    "evidence": "Bacillus subtilis type 2 IDI (fni), requires FMN and catalyzes the same EC 5.3.3.2 reaction despite different structural fold."
+  }
+]

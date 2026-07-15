@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14298",
+    "evidence": "Chalcone isomerase from Medicago sativa (alfalfa), well-characterized EC 5.5.1.6 enzyme catalyzing the cyclization of chalcone to naringenin flavanone; high sequence and functional homology to CHI."
+  },
+  {
+    "uniprot_id": "P41088",
+    "evidence": "Chalcone-flavanone isomerase from Petunia hybrida, classic CHI family member with EC 5.5.1.6 activity in flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q43056",
+    "evidence": "Chalcone isomerase from Arabidopsis thaliana (TT5 gene product), catalyzes intramolecular cyclization of chalcone, functionally equivalent to query CHI."
+  },
+  {
+    "uniprot_id": "P51117",
+    "evidence": "Chalcone isomerase from Pueraria lobata, isoflavonoid pathway enzyme with EC 5.5.1.6 activity, type II CHI accepting 6'-deoxychalcone."
+  },
+  {
+    "uniprot_id": "P51119",
+    "evidence": "Chalcone isomerase from Phaseolus vulgaris, legume CHI catalyzing stereospecific cyclization of chalcones to flavanones."
+  },
+  {
+    "uniprot_id": "Q9SWR6",
+    "evidence": "Chalcone isomerase from Glycine max (soybean), type II CHI active on isoliquiritigenin in isoflavone biosynthesis."
+  },
+  {
+    "uniprot_id": "P51116",
+    "evidence": "Chalcone isomerase from Dianthus caryophyllus, plant flavonoid biosynthetic enzyme with EC 5.5.1.6 activity."
+  },
+  {
+    "uniprot_id": "P51118",
+    "evidence": "Chalcone isomerase from Lycopersicon esculentum (tomato), CHI fold protein catalyzing flavanone formation."
+  },
+  {
+    "uniprot_id": "Q7XZS3",
+    "evidence": "Chalcone isomerase from Oryza sativa (rice), monocot CHI ortholog conserving active site residues for chalcone cyclization."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Chalcone-flavanone isomerase from Zea mays, conserved CHI fold enzyme catalyzing isomerization to naringenin, EC 5.5.1.6."
+  }
+]

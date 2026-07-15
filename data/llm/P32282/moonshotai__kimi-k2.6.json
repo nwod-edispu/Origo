@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Mammalian class I RNR catalytic subunit and direct functional ortholog of bacterial NrdA. Catalyzes thioredoxin-dependent reduction of NDPs to dNDPs (EC 1.17.4.1-like) via an active-site thiyl radical mechanism, contains an N-terminal ATP-cone domain for allosteric activity regulation, and assembles into an active α2β2 heterotetramer."
+  },
+  {
+    "uniprot_id": "P39452",
+    "evidence": "E. coli class Ib RNR alpha subunit (NrdE) and in-paralog of P32282. Encoded in the nrdHIEF operon, it catalyzes the identical NDP reductase reaction but pairs with the Mn-dependent NrdF beta subunit, providing a physiologically distinct but biochemically equivalent EC 1.17.4.1-like activity especially under oxidative stress."
+  },
+  {
+    "uniprot_id": "P36672",
+    "evidence": "B. subtilis class Ib catalytic subunit (NrdE). Functionally complements deoxyribonucleotide synthesis in firmicutes by preserving the same barrel-fold active site, substrate specificity pocket, and obligate requirement for a radical-generating beta subunit (NrdF) to achieve NDP-to-dNDP turnover."
+  },
+  {
+    "uniprot_id": "P9WND5",
+    "evidence": "M. tuberculosis class Ib alpha subunit. Essential for pathogen DNA replication; executes the same radical-based NDP-to-dNDP chemistry using the NrdH-redoxin electron delivery system and retains the conserved active-site cysteine architecture characteristic of NrdA-type catalysis."
+  },
+  {
+    "uniprot_id": "P32460",
+    "evidence": "S. cerevisiae class I RNR large subunit (Rnr1). Provides the same catalytic function for dNTP biosynthesis in a eukaryotic model, featuring the hallmark active-site disulfide and allosteric specificity/effector sites that mirror the regulatory logic of E. coli NrdA."
+  },
+  {
+    "uniprot_id": "P11370",
+    "evidence": "Bacteriophage T4 class I RNR alpha subunit. Viral ortholog required for phage dNTP production; possesses the same active-site cysteine triad and couples with phage-encoded NrdB to perform thioredoxin-dependent ribonucleotide reduction, reflecting shared evolutionary origins with the host enzyme."
+  },
+  {
+    "uniprot_id": "P71714",
+    "evidence": "H. influenzae class Ia NrdA ortholog. Maintains the ATP-cone regulatory domain and C-terminal catalytic barrel; performs identical thioredoxin-dependent NDP reduction and is subject to the same ATP/dATP nucleotide effector control mechanisms as E. coli NrdA."
+  },
+  {
+    "uniprot_id": "Q8Z9M3",
+    "evidence": "Y. pestis class Ia RNR alpha subunit. Encodes the catalytic large chain of the aerobic ribonucleotide reductase with conserved substrate and effector binding sites, ensuring the same thioredoxin-dependent EC 1.17.4.1-like biochemical output."
+  },
+  {
+    "uniprot_id": "P31390",
+    "evidence": "Rat class I RNR large subunit (Rrm1). Mammalian counterpart to NrdA; catalyzes the rate-limiting step in dNTP synthesis via thioredoxin recycling and contributes to the same α2β2 holoenzyme architecture required for ribonucleotide reduction."
+  },
+  {
+    "uniprot_id": "Q9RZG2",
+    "evidence": "D. radiodurans class Ia NrdA. RNR alpha subunit from a highly radioresistant bacterium; retains the canonical thioredoxin-dependent NDP reductase active site and allosteric ATP-cone, underscoring the conserved functional core of EC 1.17.4.1-like enzymes across bacterial phyla."
+  }
+]

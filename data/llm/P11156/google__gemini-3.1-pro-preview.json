@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Human homolog of E. coli NrdB (RRM2), functions as the R2 subunit of ribonucleotide reductase (EC 1.17.4.1) generating the essential tyrosyl radical."
+  },
+  {
+    "uniprot_id": "Q7LG56",
+    "evidence": "Human p53-inducible R2 subunit homolog (RRM2B), providing EC 1.17.4.1 activity for DNA repair and mitochondrial DNA synthesis."
+  },
+  {
+    "uniprot_id": "P07368",
+    "evidence": "Saccharomyces cerevisiae RNR2, the small subunit of ribonucleotide reductase, sharing high sequence and functional homology with NrdB."
+  },
+  {
+    "uniprot_id": "P11157",
+    "evidence": "Mouse Rrm2, the ribonucleoside-diphosphate reductase subunit M2, which forms a functional heterodimer with R1 to catalyze EC 1.17.4.1 reactions."
+  },
+  {
+    "uniprot_id": "P14288",
+    "evidence": "Salmonella typhimurium NrdB, a direct ortholog of E. coli P11156, sharing near-identical structure and EC 1.17.4.1 catalytic function."
+  },
+  {
+    "uniprot_id": "Q9I092",
+    "evidence": "Pseudomonas aeruginosa NrdB, the class Ia ribonucleotide reductase beta subunit essential for deoxyribonucleotide synthesis."
+  },
+  {
+    "uniprot_id": "P9WNK5",
+    "evidence": "Mycobacterium tuberculosis NrdF2, a class Ib ribonucleotide reductase R2 subunit functionally analogous to NrdB for EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P32253",
+    "evidence": "Schizosaccharomyces pombe Suc22, the small subunit of ribonucleotide reductase required for dNTP synthesis and functionally related to NrdB."
+  },
+  {
+    "uniprot_id": "O22602",
+    "evidence": "Arabidopsis thaliana RNR2A, a plant homolog of the ribonucleotide reductase small subunit exhibiting EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P32340",
+    "evidence": "Saccharomyces cerevisiae RNR4, which forms a heterodimer with RNR2 to create the active small subunit complex of ribonucleotide reductase."
+  }
+]

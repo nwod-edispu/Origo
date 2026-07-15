@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Human Type I IPP isomerase (EC 5.3.3.2); direct mammalian ortholog to S. cerevisiae IDI1 (P15496); catalyzes the stereospecific isomerization of IPP to DMAPP in the cytosolic mevalonate pathway, sharing highly conserved active-site cysteine and glutamate residues."
+  },
+  {
+    "uniprot_id": "P23667",
+    "evidence": "Well-characterized bacterial Type I IPP isomerase; functionally identical EC 5.3.3.2 enzyme; shares the conserved structural fold and catalytic mechanism with yeast IDI1, serving as a primary model for structural studies of this enzyme class."
+  },
+  {
+    "uniprot_id": "Q9S7Q3",
+    "evidence": "Plant Type I IPP isomerase; essential for cytosolic isoprenoid biosynthesis; functionally complements yeast idi1 mutants and possesses the signature TNCCSHPL motif characteristic of Type I enzymes related to P15496."
+  },
+  {
+    "uniprot_id": "Q9DB50",
+    "evidence": "Mouse Type I IPP isomerase; high sequence identity to human and yeast orthologs; critical for cholesterol, dolichol, and ubiquinone synthesis, exhibiting identical EC 5.3.3.2 catalytic activity and subcellular localization to P15496."
+  },
+  {
+    "uniprot_id": "P87112",
+    "evidence": "Fission yeast Type I IPP isomerase; direct functional homolog in a closely related ascomycete; essential for cell viability and ergosterol production, sharing near-identical catalytic domain architecture with S. cerevisiae IDI1."
+  },
+  {
+    "uniprot_id": "Q9V3Y5",
+    "evidence": "Insect Type I IPP isomerase; conserved EC 5.3.3.2 catalytic mechanism for DMAPP production; essential for the biosynthesis of juvenile hormone and ecdysone, functioning as the direct metabolic equivalent of yeast IDI1."
+  },
+  {
+    "uniprot_id": "O34627",
+    "evidence": "Gram-positive bacterial Type I IPP isomerase; possesses the conserved active-site residues required for the protonation-deprotonation mechanism of EC 5.3.3.2, demonstrating strong functional and structural homology to P15496."
+  },
+  {
+    "uniprot_id": "P73634",
+    "evidence": "Cyanobacterial EC 5.3.3.2 enzyme; bridges the MEP pathway to downstream terpenoid synthesis; structurally homologous to Type I isomerases and functionally analogous to the metabolic role of P15496 in linking upstream and downstream isoprenoid pathways."
+  },
+  {
+    "uniprot_id": "Q2FZ58",
+    "evidence": "Pathogenic bacterial Type I IPP isomerase; essential for isoprenoid quinone synthesis; shares key active-site cysteine and glutamate residues with yeast IDI1, making it a functionally related EC 5.3.3.2 target for antimicrobial development."
+  },
+  {
+    "uniprot_id": "O16854",
+    "evidence": "Nematode Type I IPP isomerase; required for the biosynthesis of essential isoprenoids and sterols; functionally conserved with S. cerevisiae IDI1 (P15496) and catalyzes the identical EC 5.3.3.2 isomerization reaction."
+  }
+]

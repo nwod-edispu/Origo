@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P00481",
+    "evidence": "Direct bacterial ortholog of NRDA (Escherichia coli nrdA); same EC 1.17.4.1; catalyzes the reduction of ribonucleoside diphosphates to deoxyribonucleoside diphosphates."
+  },
+  {
+    "uniprot_id": "P0A1J5",
+    "evidence": "Functional partner of nrdA (Escherichia coli nrdB); provides the essential tyrosyl radical required for catalysis; same EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P00482",
+    "evidence": "Viral homolog (Bacteriophage T4 nrdA); same EC 1.17.4.1; structurally and mechanistically related to NRDA."
+  },
+  {
+    "uniprot_id": "P00483",
+    "evidence": "Small subunit partner of T4 nrdA (Bacteriophage T4 nrdB); same EC 1.17.4.1; forms the active heterodimeric complex."
+  },
+  {
+    "uniprot_id": "P23721",
+    "evidence": "Eukaryotic ortholog (Human RRM1); same EC 1.17.4.1; essential for DNA replication and repair in mammalian cells."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Human small subunit (RRM2); same EC 1.17.4.1; required for enzymatic activity by generating the radical needed for catalysis."
+  },
+  {
+    "uniprot_id": "Q9H3N0",
+    "evidence": "Alternative human small subunit (RRM2B/p53R2); same EC 1.17.4.1; involved in DNA repair and mitochondrial DNA maintenance."
+  },
+  {
+    "uniprot_id": "P07742",
+    "evidence": "Mammalian ortholog (Mouse RRM1); same EC 1.17.4.1; conserved function in ribonucleotide reduction."
+  },
+  {
+    "uniprot_id": "P11157",
+    "evidence": "Mammalian small subunit (Mouse RRM2); same EC 1.17.4.1; functional partner of mouse RRM1."
+  },
+  {
+    "uniprot_id": "P00484",
+    "evidence": "Fungal ortholog (Saccharomyces cerevisiae RNR1); same EC 1.17.4.1; regulated by cell cycle and DNA damage checkpoints."
+  }
+]

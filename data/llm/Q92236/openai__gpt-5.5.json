@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl diphosphate synthase; annotated short-chain trans-prenyltransferase with EC 2.5.1.1 activity for DMAPP + IPP to geranyl diphosphate, mechanistically close to GGPPS."
+  },
+  {
+    "uniprot_id": "P08524",
+    "evidence": "Saccharomyces cerevisiae ERG20/FPPS; catalyzes sequential prenyl transfer including the EC 2.5.1.1-like GPP-forming step and shares conserved aspartate-rich prenyltransferase motifs."
+  },
+  {
+    "uniprot_id": "P22939",
+    "evidence": "Escherichia coli IspA/FPPS; experimentally annotated trans-isoprenyl diphosphate synthase that forms GPP/FPP from IPP and allylic diphosphates, homologous in function to GGPPS-family enzymes."
+  },
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human GGPS1; bona fide geranylgeranyl diphosphate synthase, a direct functional homolog of Q92236, using the same IPP-dependent trans-prenyltransferase chemistry."
+  },
+  {
+    "uniprot_id": "Q9JHQ2",
+    "evidence": "Mouse Ggps1; mammalian GGPPS ortholog of human GGPS1 and functionally related to Q92236 through GGPP biosynthesis and conserved prenyltransferase motifs."
+  },
+  {
+    "uniprot_id": "Q38854",
+    "evidence": "Arabidopsis geranylgeranyl diphosphate synthase family protein; plant short-chain trans-prenyltransferase involved in isoprenoid precursor synthesis, closely related to GGPPS activity."
+  },
+  {
+    "uniprot_id": "Q9SA96",
+    "evidence": "Arabidopsis GGPPS11; plastidial geranylgeranyl diphosphate synthase involved in carotenoid/chlorophyll precursor biosynthesis, mechanistically EC 2.5.1.1-like."
+  },
+  {
+    "uniprot_id": "P34802",
+    "evidence": "Plant geranylgeranyl diphosphate synthase; annotated prenyltransferase producing GGPP via allylic diphosphate chain elongation, functionally aligned with Q92236 GGPPS."
+  },
+  {
+    "uniprot_id": "O81086",
+    "evidence": "Grand fir geranyl diphosphate synthase component; associated with EC 2.5.1.1 GPP formation from DMAPP and IPP and belongs to the same short-chain prenyltransferase functional class."
+  },
+  {
+    "uniprot_id": "P21684",
+    "evidence": "Bacterial CrtE-type geranylgeranyl diphosphate synthase; carotenoid-pathway prenyltransferase producing GGPP and sharing the core trans-prenyltransferase reaction chemistry with EC 2.5.1.1 enzymes."
+  }
+]

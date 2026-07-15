@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P07607",
+    "evidence": "Mammalian ortholog sharing >95% sequence identity with human TYMS (P06785); harbors the conserved ThyA domain (Pfam PF00303) and the catalytic Cys nucleophile required for EC 2.1.1.45 activity. Gene knockout in mouse is embryonic lethal, confirming essential dTMP synthase function."
+  },
+  {
+    "uniprot_id": "P07495",
+    "evidence": "Invertebrate TYMS ortholog that complements E. coli thyA deletion mutants. Its crystal structure displays the canonical dUMP/5,10-methylenetetrahydrofolate binding pocket and covalent ternary-complex mechanism characteristic of EC 2.1.1.45 enzymes."
+  },
+  {
+    "uniprot_id": "Q9N4X5",
+    "evidence": "Nematode thymidylate synthase containing the signature TS catalytic triad and folate-binding site. RNAi-mediated knockdown produces thymineless lethality, directly demonstrating EC 2.1.1.45 activity in vivo."
+  },
+  {
+    "uniprot_id": "P0A884",
+    "evidence": "Canonical bacterial ThyA and structural prototype for EC 2.1.1.45; active-site Cys146 forms the classic covalent thiol-dUMP intermediate. Essential for de novo dTMP synthesis in E. coli and functionally interchangeable with eukaryotic TS."
+  },
+  {
+    "uniprot_id": "P12024",
+    "evidence": "Gram-positive ortholog with strict conservation of substrate-binding and folate-cofactor residues. Loss-of-function mutations confer thymine auxotrophy, establishing its role in the identical reductive methylation reaction as CDC21/TYMS."
+  },
+  {
+    "uniprot_id": "P07383",
+    "evidence": "Bifunctional enzyme whose C-terminal domain is a bona fide thymidylate synthase (EC 2.1.1.45). The TS domain is structurally homologous to monofunctional TYMS and is essential for parasite de novo pyrimidine biosynthesis."
+  },
+  {
+    "uniprot_id": "P13922",
+    "evidence": "The TS domain of this bifunctional protein catalyzes the classical dUMP → dTMP reaction via EC 2.1.1.45 chemistry. Physical fusion to DHFR couples dTMP synthesis with dihydrofolate recycling, mirroring the functional pathway of TYMS."
+  },
+  {
+    "uniprot_id": "Q9FZ29",
+    "evidence": "Plant TYMS ortholog targeted to mitochondria and chloroplasts to support organellar DNA replication. Sequence alignments reveal conserved folate- and nucleotide-binding motifs, and recombinant protein exhibits standard thymidylate synthase activity."
+  },
+  {
+    "uniprot_id": "O25762",
+    "evidence": "Bacterial ThyA with a fully conserved EC 2.1.1.45 active-site architecture. Essential for de novo thymidylate biosynthesis in H. pylori; phylogenetically and functionally grouped with the ThyA family that includes CDC21/TYMS."
+  },
+  {
+    "uniprot_id": "P00852",
+    "evidence": "Viral-encoded thymidylate synthase that catalyzes the identical dUMP methylation reaction (EC 2.1.1.45). Its three-dimensional fold closely resembles bacterial ThyA, and it is required for phage DNA synthesis during infection."
+  }
+]

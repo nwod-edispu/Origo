@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q40322",
+    "evidence": "(R)-limonene synthase from Mentha spicata; class I terpene synthase (Tps-b) producing monoterpene from GPP, closely related catalytic mechanism to Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q8L5K4",
+    "evidence": "Monoterpene synthase from the same family/organism context as Q8L5K3, sharing high sequence identity and DDxxD/RRx8W motifs for monoterpene cyclization."
+  },
+  {
+    "uniprot_id": "P0DXA4",
+    "evidence": "Limonene synthase-type monoterpene cyclase with conserved aspartate-rich metal-binding motifs characteristic of EC 4.2.3 monoterpene synthases."
+  },
+  {
+    "uniprot_id": "Q9XJ32",
+    "evidence": "Perilla frutescens limonene synthase; produces (-)-limonene from GPP, functionally identical EC 4.2.3.20 activity and high homology."
+  },
+  {
+    "uniprot_id": "O48935",
+    "evidence": "Abies grandis monoterpene synthase; plant terpene synthase family with limonene-forming activity and conserved class I fold."
+  },
+  {
+    "uniprot_id": "Q9M7D0",
+    "evidence": "Citrus limon (-)-limonene synthase; catalyzes the same EC 4.2.3.20 reaction, direct functional ortholog."
+  },
+  {
+    "uniprot_id": "Q94G51",
+    "evidence": "Citrus limon (+)-limonene synthase; monoterpene cyclase producing limonene, strong functional relation to query."
+  },
+  {
+    "uniprot_id": "Q9FUW7",
+    "evidence": "Schizonepeta tenuifolia limonene synthase; Tps-b monoterpene synthase forming limonene from GPP."
+  },
+  {
+    "uniprot_id": "O81192",
+    "evidence": "Mentha longifolia (4S)-limonene synthase; canonical EC 4.2.3.20 enzyme with conserved RR and DDxxD motifs."
+  },
+  {
+    "uniprot_id": "Q5SBP0",
+    "evidence": "Plant monoterpene synthase exhibiting limonene-forming activity, sharing the gymnosperm/angiosperm terpene synthase fold and divalent-metal catalysis."
+  }
+]

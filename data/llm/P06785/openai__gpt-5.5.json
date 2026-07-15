@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "evidence": "Human TYMS; reviewed thymidylate synthase annotated with EC 2.1.1.45, catalyzing dUMP-to-dTMP methylation in the same de novo dTMP pathway as yeast CDC21."
+  },
+  {
+    "uniprot_id": "P07607",
+    "evidence": "Mouse Tyms; mammalian TYMS ortholog with UniProt EC 2.1.1.45 annotation and conserved ThyA/TYMS catalytic function related to CDC21."
+  },
+  {
+    "uniprot_id": "P0A884",
+    "evidence": "Escherichia coli thyA; bacterial thymidylate synthase, reviewed EC 2.1.1.45 enzyme and canonical ThyA homolog of CDC21."
+  },
+  {
+    "uniprot_id": "P00467",
+    "evidence": "Lactobacillus casei thymidylate synthase; biochemically characterized EC 2.1.1.45 enzyme with conserved dUMP/methylene-THF-dependent TS mechanism."
+  },
+  {
+    "uniprot_id": "P00469",
+    "evidence": "Bacillus subtilis thyA; reviewed thymidylate synthase annotated EC 2.1.1.45, same folate-dependent dTMP biosynthesis role as CDC21."
+  },
+  {
+    "uniprot_id": "P12461",
+    "evidence": "Candida albicans CDC21/thymidylate synthase; fungal CDC21 homolog annotated as EC 2.1.1.45, directly functionally analogous to S. cerevisiae CDC21."
+  },
+  {
+    "uniprot_id": "P9WGE1",
+    "evidence": "Mycobacterium tuberculosis ThyA; reviewed thymidylate synthase with EC 2.1.1.45 annotation, sharing the canonical ThyA family activity with CDC21."
+  },
+  {
+    "uniprot_id": "P13922",
+    "evidence": "Plasmodium falciparum bifunctional DHFR-TS; contains a thymidylate synthase domain annotated EC 2.1.1.45 and participates in folate-dependent dTMP synthesis."
+  },
+  {
+    "uniprot_id": "P07382",
+    "evidence": "Leishmania major bifunctional dihydrofolate reductase-thymidylate synthase; includes a TS domain with EC 2.1.1.45 activity, functionally linked to CDC21 via dTMP biosynthesis."
+  },
+  {
+    "uniprot_id": "P07936",
+    "evidence": "Toxoplasma gondii bifunctional DHFR-TS; annotated thymidylate synthase activity EC 2.1.1.45 within the same folate/dUMP-to-dTMP pathway as CDC21."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9LUB0",
+    "evidence": "Paralog in the UGT73B subfamily encoded in the same tandem gene cluster as UGT73B6; shares the N-terminal aglycone-binding domain and C-terminal UDP-sugar-binding Rossmann fold; annotated with glycosyltransferase activity (EC 2.4.1.-)."
+  },
+  {
+    "uniprot_id": "Q9LUA8",
+    "evidence": "UGT73B subfamily paralog with ~80% sequence identity to UGT73B6; retains the conserved PSPG box (residues for UDP-glucose coordination) and the GT1 clan architecture; predicted EC 2.4.1.x activity."
+  },
+  {
+    "uniprot_id": "Q9LUA7",
+    "evidence": "UGT73B subfamily member phylogenetically clustered with UGT73B6; identical exon-intron structure and domain organization (IPR002213); functions as a UDP-glycosyltransferase (EC 2.4.1.x)."
+  },
+  {
+    "uniprot_id": "Q9LUA6",
+    "evidence": "Paralog within the UGT73B clade; high sequence similarity across the full-length GT1 fold; possesses the catalytic His-Asp dyad required for glycosyl transfer; classified under EC 2.4.1.-."
+  },
+  {
+    "uniprot_id": "O82226",
+    "evidence": "UGT73B5 (UGT73B subfamily); physically linked to the UGT73B6 locus in Arabidopsis; same two-domain UGT architecture and UDP-glucose donor specificity; EC 2.4.1.x-like activity."
+  },
+  {
+    "uniprot_id": "Q9LUA5",
+    "evidence": "UGT73C1, a close family member within the UGT73 clan; shares the C-terminal UDP-glycosyltransferase domain (PF00201) and N-terminal acceptor-binding pocket; predicted hexosyltransferase activity (EC 2.4.1.x)."
+  },
+  {
+    "uniprot_id": "Q9LUA4",
+    "evidence": "UGT73C2; phylogenetically adjacent to the UGT73B subfamily; conserved PSPG motif and UDP-sugar binding residues; functionally annotated as UDP-glycosyltransferase (EC 2.4.1.-)."
+  },
+  {
+    "uniprot_id": "Q9LUA3",
+    "evidence": "UGT73C3; member of the UGT73 family with the signature glycosyltransferase GT1 fold; retains key catalytic residues for EC 2.4.1.x activity; similar substrate pocket topology to UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9LUA2",
+    "evidence": "UGT73C4; UGT73 family paralog with Rossmann-fold UDP-sugar binding domain; genomic and phylogenetic context places it in the same functional cluster as UGT73B6; EC 2.4.1.x."
+  },
+  {
+    "uniprot_id": "Q9LUA1",
+    "evidence": "UGT73C5; experimentally characterized UDP-glycosyltransferase (EC 2.4.1.x) acting on brassinosteroids; belongs to the same UGT73 family and GT1 clan as UGT73B6, sharing mechanistic and structural features."
+  }
+]

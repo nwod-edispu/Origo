@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O04222",
+    "evidence": "Arabidopsis thaliana Anthocyanidin synthase (ANS). ANS is a 2-oxoglutarate-dependent dioxygenase (2-ODD) that shares high structural homology with FLS and is experimentally shown to possess promiscuous FLS-like activity, capable of catalyzing the conversion of dihydroflavonols to flavonols."
+  },
+  {
+    "uniprot_id": "Q9S8M7",
+    "evidence": "Arabidopsis thaliana Flavanone 3-hydroxylase (F3H). F3H is a closely related 2-ODD in the same flavonoid biosynthetic pathway, sharing the same evolutionary origin and overlapping substrate binding pockets, making it a prime candidate for FLS-like side activity."
+  },
+  {
+    "uniprot_id": "Q07512",
+    "evidence": "Petunia x hybrida Flavonol synthase. A directly characterized FLS from Petunia, sharing high sequence identity with Arabidopsis FLS (Q96330) and performing the exact EC 1.14.20.6 reaction."
+  },
+  {
+    "uniprot_id": "Q569Z6",
+    "evidence": "Vitis vinifera Flavonol synthase. Grape FLS, functionally validated to catalyze the conversion of dihydroflavonols to flavonols, directly involved in the same metabolic pathway as Q96330."
+  },
+  {
+    "uniprot_id": "K4DDB6",
+    "evidence": "Solanum lycopersicum Flavonol synthase. Tomato FLS, a well-characterized 2-ODD responsible for flavonol production, showing strong functional conservation with Arabidopsis FLS."
+  },
+  {
+    "uniprot_id": "B4FKU2",
+    "evidence": "Zea mays Flavonol synthase 1. Maize FLS1, a 2-ODD that acts in the flavonoid pathway, demonstrating evolutionary and functional conservation with Q96330 across monocots and dicots."
+  },
+  {
+    "uniprot_id": "Q6Z5G8",
+    "evidence": "Oryza sativa Flavonol synthase. Rice FLS, a 2-oxoglutarate-dependent dioxygenase responsible for flavonol production, sharing the same EC 1.14.20.6 activity and conserved active site residues."
+  },
+  {
+    "uniprot_id": "D9Z6Q3",
+    "evidence": "Malus domestica Flavonol synthase. Apple FLS, functionally characterized to produce flavonols, playing a key role in the same metabolic pathway and sharing the conserved 2-ODD domain with Q96330."
+  },
+  {
+    "uniprot_id": "Q9LZU6",
+    "evidence": "Arabidopsis thaliana Flavonol synthase 3 (FLS3). A paralog of FLS1 (Q96330) in Arabidopsis, retaining the conserved 2-ODD domain and exhibiting FLS activity, though with different expression patterns and substrate preferences."
+  },
+  {
+    "uniprot_id": "Q9XIE7",
+    "evidence": "Dianthus caryophyllus Flavonol synthase. Carnation FLS, a functionally characterized 2-ODD that directly catalyzes the EC 1.14.20.6 reaction, sharing high sequence similarity and functional equivalence with Q96330."
+  }
+]

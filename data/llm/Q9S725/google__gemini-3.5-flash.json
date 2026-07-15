@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S728",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase 2 (At4CL2). Highly homologous to Q9S725, possessing confirmed EC 6.2.1.12 activity with a preference for 4-coumarate and caffeate substrates."
+  },
+  {
+    "uniprot_id": "Q9S727",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase 3 (At4CL3). A key isoform sharing high sequence similarity with Q9S725, catalyzing the CoA-ligase reaction in the flavonoid biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "Q9LU33",
+    "evidence": "Arabidopsis thaliana OPDA-CoA ligase 1 (OPCL1). An AMP-binding enzyme closely related to 4CLs that accepts 4-coumarate and other phenylpropanoids as substrates, showing functional overlap with EC 6.2.1.12."
+  },
+  {
+    "uniprot_id": "Q9MY54",
+    "evidence": "Populus trichocarpa 4-coumarate--CoA ligase 1. A well-characterized woody plant ortholog of Q9S725 that plays a major role in monolignol biosynthesis via EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "O24145",
+    "evidence": "Populus trichocarpa 4-coumarate--CoA ligase 2. Highly homologous to Q9S725, involved in the activation of cinnamic acid derivatives for condensed tannin and flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q67WN8",
+    "evidence": "Oryza sativa subsp. japonica 4-coumarate--CoA ligase 1. A monocot ortholog of Q9S725 essential for lignin synthesis, demonstrating robust EC 6.2.1.12 enzymatic activity."
+  },
+  {
+    "uniprot_id": "Q0D7E7",
+    "evidence": "Oryza sativa subsp. japonica 4-coumarate--CoA ligase 2. Closely related to Q9S725, this isoform is involved in the phenylpropanoid pathway and exhibits high sequence conservation in the AMP-binding domain."
+  },
+  {
+    "uniprot_id": "O24146",
+    "evidence": "Glycine max 4-coumarate--CoA ligase. A soybean enzyme with high sequence identity to Q9S725, responsible for channeling phenylpropanoid intermediates into lignin and isoflavonoid pathways."
+  },
+  {
+    "uniprot_id": "O24147",
+    "evidence": "Nicotiana tabacum 4-coumarate--CoA ligase 1. A tobacco enzyme functionally equivalent to Q9S725, catalyzing the ATP-dependent activation of 4-coumarate to 4-coumaroyl-CoA."
+  },
+  {
+    "uniprot_id": "O24149",
+    "evidence": "Solanum lycopersicum 4-coumarate--CoA ligase. A tomato ortholog showing high sequence similarity to Q9S725, involved in the biosynthesis of chlorogenic acid and other soluble phenolics."
+  }
+]

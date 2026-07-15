@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q52543",
+    "evidence": "Tyrosine ammonia-lyase from Rhodobacter capsulatus. It is highly homologous to Q3IWB0 and is a well-characterized bacterial TAL with strict substrate specificity for L-tyrosine over L-phenylalanine."
+  },
+  {
+    "uniprot_id": "Q1L0A5",
+    "evidence": "Sam8 from Saccharothrix espanaensis. A well-documented tyrosine ammonia-lyase (EC 4.3.1.23) involved in the biosynthesis of the staurosporine aglycone, sharing the MIO-dependent catalytic mechanism."
+  },
+  {
+    "uniprot_id": "P10248",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase from Rhodosporidium toruloides. A classic yeast ammonia-lyase that exhibits significant dual PAL (EC 4.3.1.24) and TAL (EC 4.3.1.23) activities."
+  },
+  {
+    "uniprot_id": "A5F819",
+    "evidence": "Tyrosine ammonia-lyase from Flavobacterium johnsoniae (FjTAL). It has been biochemically characterized and widely used in metabolic engineering for the high-yield production of p-coumaric acid."
+  },
+  {
+    "uniprot_id": "Q8KNE4",
+    "evidence": "SgTAL from Streptomyces globisporus. Functions as a specific tyrosine ammonia-lyase to provide p-coumaric acid as a precursor for the biosynthesis of the C-1027 enediyne antitumor antibiotic."
+  },
+  {
+    "uniprot_id": "P10247",
+    "evidence": "Phenylalanine ammonia-lyase from Zea mays (Maize). Like many monocot PALs, it possesses a natural, significant secondary tyrosine ammonia-lyase (TAL) activity due to active site similarities."
+  },
+  {
+    "uniprot_id": "Q6E109",
+    "evidence": "BoPAL1 from Bambusa oldhamii (Bamboo). A plant ammonia-lyase that has been structurally and biochemically characterized to have an unusually high ratio of TAL to PAL activity."
+  },
+  {
+    "uniprot_id": "Q9Y7N4",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase from Trichosporon cutaneum. A yeast enzyme with confirmed dual PAL/TAL activity, functionally related to the MIO-containing ammonia-lyase family."
+  },
+  {
+    "uniprot_id": "Q1AXG9",
+    "evidence": "Tyrosine ammonia-lyase from Rubrobacter xylanophilus (RxTAL). A highly thermostable bacterial TAL that has been structurally characterized and shows strong specificity for L-tyrosine."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "PAL1 from Arabidopsis thaliana. While primarily a phenylalanine ammonia-lyase, it shares the conserved MIO prosthetic group and active site architecture with Q3IWB0, exhibiting measurable TAL activity."
+  }
+]

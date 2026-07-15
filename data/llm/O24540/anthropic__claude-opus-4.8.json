@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q42524",
+    "evidence": "4-coumarate-CoA ligase 1 from Arabidopsis thaliana (At4CL1), well-characterized member of EC 6.2.1.12 acting on 4-coumarate and other hydroxycinnamic acids in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "Q9S725",
+    "evidence": "4-coumarate-CoA ligase 2 (At4CL2) from Arabidopsis, ATP-dependent activation of hydroxycinnamic acids to CoA thioesters, direct functional homolog of O24540."
+  },
+  {
+    "uniprot_id": "Q9S777",
+    "evidence": "4-coumarate-CoA ligase 3 (At4CL3) from Arabidopsis, broad substrate specificity for p-coumarate/caffeate/ferulate, EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "Q8L5J1",
+    "evidence": "4-coumarate-CoA ligase-like protein from Arabidopsis (At4CL5), member of the AMP-binding adenylate-forming superfamily related to 4CL."
+  },
+  {
+    "uniprot_id": "P31687",
+    "evidence": "4-coumarate-CoA ligase 1 from parsley (Petroselinum crispum), classic biochemically characterized 4CL with EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "P14913",
+    "evidence": "4-coumarate-CoA ligase 2 from parsley, hydroxycinnamate:CoA ligase in lignin/flavonoid precursor biosynthesis."
+  },
+  {
+    "uniprot_id": "O24145",
+    "evidence": "4-coumarate-CoA ligase from tobacco (Nicotiana tabacum), activates p-coumaric acid for monolignol pathway, close ortholog of O24540."
+  },
+  {
+    "uniprot_id": "Q42548",
+    "evidence": "4-coumarate-CoA ligase from soybean (Glycine max), AMP-binding ligase forming hydroxycinnamoyl-CoA thioesters, EC 6.2.1.12."
+  },
+  {
+    "uniprot_id": "Q9SLW7",
+    "evidence": "Putative 4-coumarate-CoA ligase from Arabidopsis sharing the conserved AMP-binding/adenylation and CoA-ligation motifs of the 4CL family."
+  },
+  {
+    "uniprot_id": "P41636",
+    "evidence": "4-coumarate-CoA ligase from rice (Oryza sativa), monocot 4CL ortholog catalyzing ATP-dependent CoA activation of p-coumarate in lignin biosynthesis."
+  }
+]

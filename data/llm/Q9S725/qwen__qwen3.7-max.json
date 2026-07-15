@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S724",
+    "evidence": "Direct paralog of Q9S725 in Arabidopsis; shares high sequence identity (>80%) and conserved AMP-binding domain; experimentally confirmed EC 6.2.1.12 activity with 4-coumarate and caffeate substrates; involved in lignin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9S723",
+    "evidence": "Arabidopsis 4CL family member with conserved AMP-binding and CoA-ligase domains; biochemically characterized with EC 6.2.1.12 activity; broader substrate specificity including ferulate and sinapate; functions in flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P24725",
+    "evidence": "One of the first biochemically characterized plant 4CLs with confirmed EC 6.2.1.12 activity; high sequence homology to Q9S725 in catalytic domains; well-studied role in UV-induced flavonoid/phenylpropanoid biosynthesis; crystal structure available."
+  },
+  {
+    "uniprot_id": "Q43654",
+    "evidence": "Functionally characterized 4CL with confirmed EC 6.2.1.12 activity; preferentially expressed in developing xylem; key enzyme in lignin biosynthesis pathway in woody plants; shares conserved catalytic residues and domain architecture with Q9S725."
+  },
+  {
+    "uniprot_id": "Q43655",
+    "evidence": "Second 4CL isoform from aspen with confirmed EC 6.2.1.12 activity; distinct tissue expression pattern (bark/leaves) suggesting role in flavonoid biosynthesis; conserved AMP-binding motif and active site residues homologous to Q9S725."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Gymnosperm 4CL with experimentally verified EC 6.2.1.12 activity; critical for lignin biosynthesis in conifer wood formation; shares conserved CoA-ligase domain and catalytic mechanism with angiosperm 4CLs including Q9S725."
+  },
+  {
+    "uniprot_id": "O48922",
+    "evidence": "Legume 4CL biochemically characterized with EC 6.2.1.12 activity; involved in lignin and medicarpin (phytoalexin) biosynthesis; high sequence conservation in AMP-binding and CoA-binding domains with Q9S725; downregulation reduces lignin content."
+  },
+  {
+    "uniprot_id": "Q8L4N4",
+    "evidence": "Monocot 4CL with EC 6.2.1.12-like activity; conserved domain architecture including AMP-binding site and CoA-ligase motif; plays role in lignin biosynthesis in rice culms; phylogenetically related to dicot 4CLs including Q9S725."
+  },
+  {
+    "uniprot_id": "P51100",
+    "evidence": "Solanaceous 4CL with confirmed EC 6.2.1.12 activity; involved in phenylpropanoid pathway for chlorogenic acid and lignin biosynthesis; shares conserved catalytic residues and substrate-binding pocket architecture with Q9S725."
+  },
+  {
+    "uniprot_id": "Q9M0G4",
+    "evidence": "4CL-like family member in Arabidopsis with conserved AMP-binding domain; predicted EC 6.2.1.12-like activity based on structural homology to Q9S725; part of the expanded 4CL gene family; may have divergent substrate specificity toward benzoic acid derivatives."
+  }
+]

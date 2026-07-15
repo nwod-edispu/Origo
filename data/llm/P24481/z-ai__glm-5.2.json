@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P27981",
+    "evidence": "PAL from Rhodosporidium toruloides is well-documented to exhibit significant activity on both L-phenylalanine and L-tyrosine, classifying it functionally as a phenylalanine/tyrosine ammonia-lyase (PTAL, EC 4.3.1.24)."
+  },
+  {
+    "uniprot_id": "Q9SSA1",
+    "evidence": "Arabidopsis thaliana PAL1 is a key enzyme in the phenylpropanoid pathway. Like many plant PALs, it shows promiscuous tyrosine ammonia-lyase activity, indicating PTAL-like dual functionality."
+  },
+  {
+    "uniprot_id": "Q9S7N4",
+    "evidence": "Arabidopsis thaliana PAL2 is an isoform of AtPAL1. It shares the same active site architecture and exhibits similar overlapping substrate specificity, including minor activity on L-tyrosine (PTAL-like)."
+  },
+  {
+    "uniprot_id": "P25878",
+    "evidence": "Nicotiana tabacum PAL1 is closely related to parsley PAL (P24481). It is known to accept L-tyrosine as a substrate, albeit at lower rates, fitting the profile of EC 4.3.1.24-like activity."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Phaseolus vulgaris PAL is functionally related to P24481 in the phenylpropanoid pathway and demonstrates broad substrate specificity, including the ability to deaminate tyrosine."
+  },
+  {
+    "uniprot_id": "Q6Z5Z2",
+    "evidence": "Oryza sativa PAL1 (monocot PAL) often exhibits higher intrinsic tyrosine ammonia-lyase (TAL) activity compared to dicot PALs, suggesting strong PTAL-like characteristics."
+  },
+  {
+    "uniprot_id": "Q43289",
+    "evidence": "Zea mays PAL1 is involved in both lignin and flavonoid biosynthesis. Maize PALs have been reported to show dual PAL/TAL activity, aligning with EC 4.3.1.24."
+  },
+  {
+    "uniprot_id": "Q9SP33",
+    "evidence": "Pinus taeda PAL is a gymnosperm PAL functionally related to parsley PAL. Gymnosperm PALs often exhibit broader substrate specificity, including PTAL-like activity on tyrosine."
+  },
+  {
+    "uniprot_id": "P25328",
+    "evidence": "Petroselinum crispum PAL2 is an isoform from the same organism as P24481. It shares high sequence identity and likely exhibits overlapping substrate promiscuity (PTAL-like)."
+  },
+  {
+    "uniprot_id": "P26600",
+    "evidence": "Solanum lycopersicum PAL2 is functionally related in the phenylpropanoid pathway and has been reported to possess minor TAL activity, characteristic of EC 4.3.1.24-like enzymes."
+  }
+]

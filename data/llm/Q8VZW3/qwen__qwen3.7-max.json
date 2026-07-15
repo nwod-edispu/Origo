@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P15529",
+    "evidence": "Canonical plant CHI with experimentally confirmed EC 5.5.1.6 activity; catalyzes stereospecific cyclization of 6'-hydroxychalcone to naringenin; crystal structure solved; shares high sequence identity and conserved catalytic residues (T48, N97, T190) with Q8VZW3."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Legume CHI with verified EC 5.5.1.6 activity; involved in flavonoid/isoflavonoid biosynthesis; conserved CHI-fold architecture and active-site residues; functionally complements chi mutants in heterologous systems."
+  },
+  {
+    "uniprot_id": "Q43641",
+    "evidence": "Alfalfa CHI with confirmed EC 5.5.1.6 activity; key enzyme in isoflavonoid-derived phytoalexin pathway; shares conserved catalytic tetrad and CHI-fold topology with Q8VZW3; well-characterized kinetics."
+  },
+  {
+    "uniprot_id": "Q9S7G4",
+    "evidence": "Model plant CHI (At5g05600) with experimentally validated EC 5.5.1.6 activity; essential for flavonol biosynthesis; transparent testa phenotype in knockout mutants; high structural and sequence homology to Q8VZW3."
+  },
+  {
+    "uniprot_id": "P53621",
+    "evidence": "Rice CHI with confirmed EC 5.5.1.6 activity; participates in flavonoid and UV-protective pigment biosynthesis; conserved active-site architecture with Q8VZW3; monocot ortholog with strong sequence conservation in catalytic domain."
+  },
+  {
+    "uniprot_id": "P28011",
+    "evidence": "Soybean CHI with verified EC 5.5.1.6 activity; critical for isoflavone (genistein/daidzein) biosynthesis; conserved CHI-fold and catalytic residues; extensively studied in legume secondary metabolism."
+  },
+  {
+    "uniprot_id": "Q8L4X4",
+    "evidence": "Apple CHI with EC 5.5.1.6 activity; involved in flavanol and anthocyanin biosynthesis in fruit skin; shares conserved catalytic residues and CHI-fold structure with Q8VZW3; expressed coordinately with other flavonoid pathway genes."
+  },
+  {
+    "uniprot_id": "Q6VCM3",
+    "evidence": "Grapevine CHI with confirmed EC 5.5.1.6 activity; essential for anthocyanin and flavonol accumulation in berries; conserved active-site geometry and CHI-fold topology; co-expressed with CHS and F3H in flavonoid pathway."
+  },
+  {
+    "uniprot_id": "B8A2G4",
+    "evidence": "Maize CHI with EC 5.5.1.6 activity; involved in flavonoid and phlobaphene pigment biosynthesis; conserved catalytic machinery and CHI-fold with Q8VZW3; functionally characterized in maize anthocyanin pathway mutants."
+  },
+  {
+    "uniprot_id": "Q9FKV1",
+    "evidence": "CHI-fold containing protein (At5g66230) with structural homology to CHI; possesses CHI-like fold but divergent active site; may exhibit residual EC 5.5.1.6-like activity or function as fatty acid-binding protein; represents evolutionarily related CHI-fold family member."
+  }
+]

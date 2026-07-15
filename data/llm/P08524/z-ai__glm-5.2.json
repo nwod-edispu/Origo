@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl diphosphate synthase (FDPS). It is the direct ortholog of yeast ERG20, sharing the same EC 2.5.1.10 activity and catalyzing the sequential condensation of IPP and DMAPP to form FPP."
+  },
+  {
+    "uniprot_id": "P84180",
+    "evidence": "E. coli FPP synthase (IspA). A bacterial ortholog of ERG20 that shares the conserved polyprenyl synthase domain and performs the exact same EC 2.5.1.10 reaction in bacterial isoprenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P54394",
+    "evidence": "Yeast geranylgeranyl diphosphate synthase (BTS1). Functionally related to ERG20 as it acts directly downstream, utilizing the FPP produced by ERG20 to synthesize GGPP (EC 2.5.1.29)."
+  },
+  {
+    "uniprot_id": "Q13976",
+    "evidence": "Human geranylgeranyl diphosphate synthase 1 (GGPS1). Shares the polyprenyl synthase domain and catalyzes the next sequential prenyltransferase step after FPP synthase, extending the isoprenoid chain."
+  },
+  {
+    "uniprot_id": "Q43857",
+    "evidence": "Arabidopsis thaliana FPP synthase. A plant ortholog of ERG20 that performs EC 2.5.1.10 activity and contains the highly conserved aspartate-rich motifs (DDXXD) required for substrate binding."
+  },
+  {
+    "uniprot_id": "O74935",
+    "evidence": "Schizosaccharomyces pombe FPP synthase (ERG20). A fungal ortholog of S. cerevisiae ERG20, sharing the same EC number and functional role in the mevalonate pathway for ergosterol biosynthesis."
+  },
+  {
+    "uniprot_id": "Q4WLD5",
+    "evidence": "Aspergillus fumigatus FPP synthase (ERG20). Fungal ortholog of ERG20, essential for ergosterol biosynthesis and sharing identical EC 2.5.1.10 activity and domain architecture."
+  },
+  {
+    "uniprot_id": "Q9H3P2",
+    "evidence": "Human geranylgeranyl pyrophosphate synthase 3 (GGPS3). Belongs to the same polyprenyl synthase family as ERG20 and is functionally related by catalyzing chain elongation of FPP to GGPP."
+  },
+  {
+    "uniprot_id": "P21684",
+    "evidence": "Pantoea ananatis geranylgeranyl diphosphate synthase (CrtE). A bacterial prenyltransferase functionally related to FPP synthase pathways, synthesizing GGPP from FPP for carotenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q59KX8",
+    "evidence": "Candida albicans FPP synthase (ERG20). A pathogenic yeast ortholog of S. cerevisiae ERG20, sharing identical EC 2.5.1.10 activity and playing a central role in isoprenoid metabolism."
+  }
+]

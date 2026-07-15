@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P21507",
+    "evidence": "Beta-carotene 3-hydroxylase from Pantoea agglomerans. Shares high sequence identity with P54973 and is experimentally verified to catalyze the hydroxylation of beta-carotene to zeaxanthin."
+  },
+  {
+    "uniprot_id": "Q938A9",
+    "evidence": "Beta-carotene 3-hydroxylase from Brevundimonas sp. SD212. Experimentally characterized to possess EC 1.14.15.24 activity, converting beta-carotene to zeaxanthin."
+  },
+  {
+    "uniprot_id": "Q938A8",
+    "evidence": "Beta-carotene 3-hydroxylase from Flavobacterium sp. PC-1. Highly related to P54973 and functionally confirmed to perform the 3-hydroxylation of carotenoid beta-ionone rings."
+  },
+  {
+    "uniprot_id": "Q9Z7P9",
+    "evidence": "Beta-carotene 3-hydroxylase from Paracoccus sp. N81106. Part of the carotenoid biosynthesis gene cluster, functionally equivalent to CrtZ."
+  },
+  {
+    "uniprot_id": "Q938B0",
+    "evidence": "Beta-carotene 3-hydroxylase from Sphingomonas elodea. Shows high sequence similarity to P54973 and contains the conserved histidine motifs characteristic of CrtZ hydroxylases."
+  },
+  {
+    "uniprot_id": "Q56262",
+    "evidence": "Beta-carotene 3-hydroxylase from Thermus thermophilus. A thermophilic homolog of CrtZ that catalyzes the hydroxylation of beta-carotene."
+  },
+  {
+    "uniprot_id": "Q2SFD6",
+    "evidence": "Beta-carotene 3-hydroxylase from Hahella chejuensis. Identified via sequence homology and conserved domain architecture as a CrtZ-like beta-carotene hydroxylase."
+  },
+  {
+    "uniprot_id": "Q2NAT5",
+    "evidence": "Beta-carotene 3-hydroxylase from Erythrobacter litoralis. Contains the characteristic di-iron binding active site and is involved in the synthesis of hydroxylated carotenoids."
+  },
+  {
+    "uniprot_id": "Q2G884",
+    "evidence": "Beta-carotene 3-hydroxylase from Novosphingobium aromaticivorans. Possesses high sequence homology to CrtZ and is predicted to catalyze the EC 1.14.15.24 reaction."
+  },
+  {
+    "uniprot_id": "P74313",
+    "evidence": "Beta-carotene hydroxylase (CrtR) from Synechocystis sp. PCC 6803. A cyanobacterial enzyme functionally related to CrtZ that catalyzes the same EC 1.14.15.24 reaction."
+  }
+]

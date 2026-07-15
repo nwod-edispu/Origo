@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9ZT08",
+    "evidence": "Type III PKS that uses the same substrates as CHS (4-coumaroyl-CoA + 3 malonyl-CoA) but performs a C2–C7 intramolecular aldol condensation to generate resveratrol; shares the Cys-His-Asn catalytic triad and homodimeric thiolase fold."
+  },
+  {
+    "uniprot_id": "P43311",
+    "evidence": "EC 2.3.1.95; functionally and structurally homologous to CHS, catalyzing identical starter loading and extension steps, but diverges in cyclization geometry to produce stilbenes rather than chalcones."
+  },
+  {
+    "uniprot_id": "Q9M6X2",
+    "evidence": "Type III PKS closely related to CHS that condenses 4-coumaroyl-CoA with a single malonyl-CoA to form 4-hydroxybenzalacetone; retains the conserved active-site cysteine and acyl-binding pocket architecture."
+  },
+  {
+    "uniprot_id": "Q9XHG5",
+    "evidence": "Type III PKS (~55% identity to CHS) that uses acetoacetyl-CoA or related starters with malonyl-CoA to produce 6-substituted 2-pyrones; employs the same decarboxylative condensation and thioester chemistry."
+  },
+  {
+    "uniprot_id": "Q9ARU5",
+    "evidence": "Type III PKS that utilizes the aliphatic starter isovaleryl-CoA and malonyl-CoA to synthesize phlorisovalerophenone; maintains the overall CHS fold and catalytic machinery despite altered starter specificity."
+  },
+  {
+    "uniprot_id": "Q8L5K4",
+    "evidence": "Type III PKS that catalyzes five malonyl-CoA condensations to form 5,7-dihydroxy-2-methylchromone; shares ~50% identity with CHS and the same homodimeric structure, illustrating modified chain-length control."
+  },
+  {
+    "uniprot_id": "Q8L5K3",
+    "evidence": "Type III PKS closely related to PCS and CHS that condenses eight malonyl-CoA units to produce octaketide SEK4/SEK4b; retains the thiolase fold and catalytic triad, differing mainly in downstream pocket volume."
+  },
+  {
+    "uniprot_id": "Q6Q3F5",
+    "evidence": "Type III PKS that catalyzes the condensation of feruloyl-CoA with malonyl-CoA to yield a diketide-CoA intermediate for curcuminoid biosynthesis; possesses the same catalytic triad and homodimeric architecture as CHS."
+  },
+  {
+    "uniprot_id": "Q9XHG4",
+    "evidence": "Type III PKS that uses benzoyl-CoA starter and three malonyl-CoA to form 2,4,6-trihydroxybenzophenone; conserves the catalytic Cys and homodimeric architecture, representing an adaptation of the CHS scaffold for aromatic starter specificity."
+  },
+  {
+    "uniprot_id": "Q9SPK9",
+    "evidence": "Type III PKS that condenses cinnamoyl-CoA with malonyl-CoA to produce the stilbene pinosylvin; shares the same thiolase fold, catalytic triad, and decarboxylative condensation chemistry as CHS, but with distinct starter specificity."
+  }
+]

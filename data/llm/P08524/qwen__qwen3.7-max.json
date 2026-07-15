@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human ortholog of ERG20; catalyzes the exact EC 2.5.1.10 reaction (condensation of IPP and DMAPP/GPP to FPP); contains conserved DDXXD motifs for allylic substrate binding."
+  },
+  {
+    "uniprot_id": "P53609",
+    "evidence": "Murine FPP synthase; shares high sequence identity with human FDPS and identical catalytic function in the mevalonate pathway as yeast ERG20."
+  },
+  {
+    "uniprot_id": "P49353",
+    "evidence": "Plant FPP synthase isoform 1; functionally complements S. cerevisiae erg20 mutants and catalyzes the formation of farnesyl diphosphate (EC 2.5.1.10)."
+  },
+  {
+    "uniprot_id": "P0A7A4",
+    "evidence": "Bacterial FPP synthase; catalyzes the sequential addition of IPP to DMAPP to form FPP (EC 2.5.1.10) and shares the conserved trans-prenyltransferase structural fold with ERG20."
+  },
+  {
+    "uniprot_id": "O14264",
+    "evidence": "Fission yeast FPP synthase; direct fungal ortholog essential for ergosterol biosynthesis, possessing identical EC 2.5.1.10 activity and aspartate-rich catalytic motifs."
+  },
+  {
+    "uniprot_id": "Q96292",
+    "evidence": "Plant FPP synthase isoform 2; paralogous to FPS1, exhibits EC 2.5.1.10 activity, and provides FPP for sesquiterpene and sterol biosynthesis."
+  },
+  {
+    "uniprot_id": "Q8I5N5",
+    "evidence": "Plasmodium FPP synthase; exhibits EC 2.5.1.10 activity to produce FPP for isoprenoid biosynthesis and is a validated target for antimalarial drugs."
+  },
+  {
+    "uniprot_id": "P9WGY1",
+    "evidence": "Mycobacterial FPP/GGPP synthase; exhibits EC 2.5.1.10-like activity (produces FPP and GGPP) and shares the conserved prenyltransferase fold and catalytic aspartates with ERG20."
+  },
+  {
+    "uniprot_id": "Q9V3Y5",
+    "evidence": "Insect FPP synthase; crucial for producing FPP (EC 2.5.1.10) as a precursor for juvenile hormone, structurally and functionally homologous to yeast ERG20."
+  },
+  {
+    "uniprot_id": "Q59W85",
+    "evidence": "Pathogenic yeast FPP synthase; direct ortholog of S. cerevisiae ERG20, catalyzes the identical EC 2.5.1.10 reaction and is a target for antifungal drug development."
+  }
+]

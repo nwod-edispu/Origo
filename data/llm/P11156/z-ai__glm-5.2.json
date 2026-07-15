@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P09959",
+    "evidence": "Ribonucleoside-diphosphate reductase 1 subunit alpha (NrdA) from E. coli. It directly forms the active class Ia RNR complex with P11156 (NrdB), catalyzing the same EC 1.17.4.1 reaction."
+  },
+  {
+    "uniprot_id": "P00452",
+    "evidence": "Ribonucleoside-diphosphate reductase large subunit (RRM1) from human. It is the functional ortholog of the E. coli alpha subunit, possessing the same catalytic activity and structural complex formation with a beta subunit."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Ribonucleoside-diphosphate reductase small subunit (RRM2) from human. It is the direct ortholog of P11156, providing the essential tyrosyl radical required for EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P37246",
+    "evidence": "Ribonucleoside-diphosphate reductase small subunit M2 B (RRM2B) from human. It is a p53-inducible alternative beta subunit that functionally replaces RRM2 to form an active RNR complex."
+  },
+  {
+    "uniprot_id": "P28903",
+    "evidence": "Ribonucleoside-diphosphate reductase 2 subunit beta (NrdF) from E. coli. It is a paralog of P11156, functioning as the beta subunit for the alternative class Ib RNR complex under aerobic, iron-restricted conditions."
+  },
+  {
+    "uniprot_id": "P33221",
+    "evidence": "Ribonucleoside-diphosphate reductase small subunit M2 B (RRM2B) from mouse. It is the mammalian ortholog of P11156, retaining the diiron-tyrosyl radical center necessary for ribonucleotide reduction."
+  },
+  {
+    "uniprot_id": "P00453",
+    "evidence": "Ribonucleoside-diphosphate reductase large subunit (Rrm1) from mouse. It is the catalytic alpha subunit ortholog, directly interacting with its corresponding beta subunit to execute EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P33222",
+    "evidence": "Ribonucleoside-diphosphate reductase small subunit (Rrm2) from mouse. It is the direct functional equivalent of P11156 in mice, responsible for generating the stable tyrosyl radical."
+  },
+  {
+    "uniprot_id": "P00451",
+    "evidence": "Ribonucleoside-diphosphate reductase large subunit (RNR1) from Saccharomyces cerevisiae. It is the fungal ortholog of the alpha subunit, forming the active RNR complex with its beta partner."
+  },
+  {
+    "uniprot_id": "P09958",
+    "evidence": "Ribonucleoside-diphosphate reductase small subunit (RNR2) from Saccharomyces cerevisiae. It is the fungal ortholog of P11156, providing the radical-generating diiron center for the RNR complex."
+  }
+]

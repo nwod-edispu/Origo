@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9M547",
+    "evidence": "Flavonol synthase from Malus domestica (Apple) that shares high sequence similarity with Arabidopsis FLS1 and catalyzes the conversion of dihydrokaempferol to kaempferol (EC 1.14.20.6)."
+  },
+  {
+    "uniprot_id": "Q9S7B3",
+    "evidence": "Flavonol synthase from Solanum tuberosum (Potato), functionally characterized to possess flavonol synthase activity, converting dihydroflavonols to flavonols."
+  },
+  {
+    "uniprot_id": "O04396",
+    "evidence": "Flavonol synthase from Citrus unshiu (Satsuma mandarin), which exhibits bifunctional flavonol synthase and flavanone 3-hydroxylase activity, highly related to Q96330."
+  },
+  {
+    "uniprot_id": "Q9FUA0",
+    "evidence": "Flavonol synthase from Gentiana triflora (Japanese gentian), involved in the biosynthesis of flavonols, showing high sequence homology and conserved 2-oxoglutarate-dependent dioxygenase domains."
+  },
+  {
+    "uniprot_id": "Q9ZP09",
+    "evidence": "Flavonol synthase from Allium cepa (Garden onion), characterized as a 2-oxoglutarate-dependent dioxygenase with FLS activity, involved in quercetin production."
+  },
+  {
+    "uniprot_id": "Q9XHE6",
+    "evidence": "Flavonol synthase from Petunia hybrida, a well-characterized FLS that shares conserved catalytic residues and high sequence identity with Arabidopsis FLS1 (Q96330)."
+  },
+  {
+    "uniprot_id": "O22259",
+    "evidence": "Flavonol synthase from Eustoma alatum (Lisianthus), catalyzes the formation of flavonols from dihydroflavonols, showing high sequence identity to Q96330."
+  },
+  {
+    "uniprot_id": "Q9FVE5",
+    "evidence": "Flavonol synthase from Gossypium hirsutum (Upland cotton), involved in flavonoid biosynthesis, possessing the conserved Fe2+ and 2-oxoglutarate binding sites characteristic of EC 1.14.20.6."
+  },
+  {
+    "uniprot_id": "Q96331",
+    "evidence": "Flavonol synthase 3 (FLS3) from Arabidopsis thaliana, a paralog of FLS1 (Q96330) with high sequence identity and predicted flavonol synthase activity."
+  },
+  {
+    "uniprot_id": "Q96329",
+    "evidence": "Flavonol synthase 6 (FLS6) from Arabidopsis thaliana, another paralog of FLS1 (Q96330) belonging to the 2-oxoglutarate-dependent dioxygenase family with potential FLS activity."
+  }
+]

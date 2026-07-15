@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9UT09",
+    "evidence": "Paralog of Q9Y7X5 in Schizosaccharomyces pombe, sharing high sequence identity and confirmed EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "P14178",
+    "evidence": "Saccharomyces cerevisiae GAL10, a yeast homolog containing the UDP-glucose 4-epimerase domain with demonstrated EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "P09147",
+    "evidence": "Human UDP-glucose 4-epimerase (GALE), a highly conserved NAD-dependent epimerase with confirmed EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "P0AEP1",
+    "evidence": "Escherichia coli GalE, a well-characterized bacterial UDP-glucose 4-epimerase sharing the conserved NAD-binding Rossmann-fold."
+  },
+  {
+    "uniprot_id": "Q9M1K4",
+    "evidence": "Arabidopsis thaliana UGE1, a plant UDP-glucose 4-epimerase isoform functionally characterized with EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9LVA3",
+    "evidence": "Arabidopsis thaliana UGE2, a plant UDP-glucose 4-epimerase involved in cell wall carbohydrate biosynthesis."
+  },
+  {
+    "uniprot_id": "P32251",
+    "evidence": "Kluyveromyces lactis GAL10, a yeast bifunctional enzyme with confirmed UDP-glucose 4-epimerase activity."
+  },
+  {
+    "uniprot_id": "Q01413",
+    "evidence": "Bacillus subtilis GalE, a Gram-positive bacterial homolog with demonstrated EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9HE15",
+    "evidence": "Neurospora crassa GalE, a filamentous fungal homolog belonging to the NAD-dependent epimerase/dehydratase family."
+  },
+  {
+    "uniprot_id": "Q6FNA9",
+    "evidence": "Nakaseomyces glabratus GAL10, a yeast homolog with high sequence similarity to S. pombe UGE1 and confirmed epimerase function."
+  }
+]

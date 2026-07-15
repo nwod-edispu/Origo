@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9R6J4",
+    "evidence": "High sequence similarity to P54973; functionally characterized as a beta-carotene 3-hydroxylase (CrtZ) in Pantoea agglomerans, catalyzing the hydroxylation of beta-carotene to zeaxanthin."
+  },
+  {
+    "uniprot_id": "P74134",
+    "evidence": "Characterized beta-carotene hydroxylase (CrtR/CrtZ) in Synechocystis sp. PCC 6803; essential for zeaxanthin synthesis and shares the conserved non-heme di-iron binding motifs with P54973."
+  },
+  {
+    "uniprot_id": "P21684",
+    "evidence": "One of the earliest characterized bacterial beta-carotene 3-hydroxylases from Rhodobacter capsulatus; shares conserved histidine motifs required for di-iron center coordination and is functionally interchangeable with P54973."
+  },
+  {
+    "uniprot_id": "Q9X7N0",
+    "evidence": "Functionally validated CrtZ from Paracoccus marcusii that converts beta-carotene to zeaxanthin; widely used in metabolic engineering for astaxanthin production, demonstrating EC 1.14.15.24-like activity."
+  },
+  {
+    "uniprot_id": "Q8Y9L1",
+    "evidence": "Characterized beta-carotene hydroxylase from Xanthomonas campestris; shares significant sequence identity with P54973 and contains the characteristic histidine residues for non-heme di-iron oxygenase activity."
+  },
+  {
+    "uniprot_id": "Q9Z4Q2",
+    "evidence": "Identified as a beta-carotene 3-hydroxylase from Agrobacterium aurantiacum involved in astaxanthin biosynthesis; structurally and functionally related to P54973."
+  },
+  {
+    "uniprot_id": "Q8GAX8",
+    "evidence": "CrtZ from Flavobacterium sp. demonstrated to hydroxylate beta-carotene at the 3-position; shares the conserved non-heme di-iron oxygenase domain with P54973."
+  },
+  {
+    "uniprot_id": "Q9F7T4",
+    "evidence": "Characterized enzyme from Alcaligenes sp. PC-1 involved in zeaxanthin biosynthesis; exhibits high sequence homology and functional equivalence to P54973."
+  },
+  {
+    "uniprot_id": "Q5E5M3",
+    "evidence": "CrtZ from Brevundimonas aurantiaca functionally related to P54973; involved in the hydroxylation of carotenoid beta-rings, sharing the same EC classification and catalytic mechanism."
+  },
+  {
+    "uniprot_id": "Q9R8E4",
+    "evidence": "Beta-carotene 3-hydroxylase from Sphingomonas elodea with demonstrated activity in zeaxanthin production; contains the conserved histidine-rich regions typical of the CrtZ family."
+  }
+]

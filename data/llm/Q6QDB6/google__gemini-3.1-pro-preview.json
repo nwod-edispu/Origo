@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9M1W4",
+    "evidence": "UGT73B1 from Arabidopsis thaliana; a direct paralog of UGT73B6 sharing high sequence identity and belonging to the same UGT73B subfamily of UDP-glycosyltransferases (EC 2.4.1.-)."
+  },
+  {
+    "uniprot_id": "Q9M1W3",
+    "evidence": "UGT73B2 from Arabidopsis thaliana; closely related UDP-glycosyltransferase in the UGT73B subfamily, involved in plant secondary metabolism and sharing the conserved PSPG motif."
+  },
+  {
+    "uniprot_id": "Q9M1W2",
+    "evidence": "UGT73B3 from Arabidopsis thaliana; member of the UGT73B subfamily, sharing conserved UDP-binding domains with UGT73B6 for glycosyltransferase activity."
+  },
+  {
+    "uniprot_id": "Q9M1W1",
+    "evidence": "UGT73B4 from Arabidopsis thaliana; structurally and functionally related to UGT73B6 with predicted EC 2.4.1.- activity and involvement in stress response."
+  },
+  {
+    "uniprot_id": "Q9M1W0",
+    "evidence": "UGT73B5 from Arabidopsis thaliana; paralogous UDP-glycosyltransferase known to glycosylate plant metabolites, sharing the family 1 glycosyltransferase fold."
+  },
+  {
+    "uniprot_id": "Q9LVR1",
+    "evidence": "UGT73C1 from Arabidopsis thaliana; belongs to the closely related UGT73C subfamily, sharing the signature plant secondary product glycosyltransferase (PSPG) motif with UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9LVR0",
+    "evidence": "UGT73C2 from Arabidopsis thaliana; UDP-glycosyltransferase sharing significant sequence homology and the conserved PSPG box required for UDP-sugar binding."
+  },
+  {
+    "uniprot_id": "Q9LVR2",
+    "evidence": "UGT73C3 from Arabidopsis thaliana; plant UDP-glycosyltransferase (EC 2.4.1.-) functionally related to UGT73B6 in the glycosylation of secondary metabolites."
+  },
+  {
+    "uniprot_id": "Q9LVR3",
+    "evidence": "UGT73C4 from Arabidopsis thaliana; shares the conserved UDP-sugar binding domain characteristic of family 1 glycosyltransferases, indicating similar EC 2.4.1.x activity."
+  },
+  {
+    "uniprot_id": "Q9LVR4",
+    "evidence": "UGT73C5 from Arabidopsis thaliana; involved in brassinosteroid and secondary metabolite glycosylation, sharing the broader UGT73 family classification and catalytic mechanism."
+  }
+]

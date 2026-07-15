@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q84FL0",
+    "evidence": "Annotated as tyrosine ammonia-lyase (EC 4.3.1.23) in UniProt; experimentally characterized from Rhodobacter capsulatus with kinetic data confirming specific activity on L-tyrosine."
+  },
+  {
+    "uniprot_id": "D3Y1Y6",
+    "evidence": "Annotated as tyrosine ammonia-lyase (EC 4.3.1.23); cloned and characterized from Saccharothrix espanaensis (Sam8), showing high catalytic efficiency for tyrosine deamination."
+  },
+  {
+    "uniprot_id": "Q9KHR9",
+    "evidence": "EncP from Streptomyces maritimus; annotated as phenylalanine/tyrosine ammonia-lyase, experimentally demonstrated to possess TAL activity essential for enterocin biosynthesis."
+  },
+  {
+    "uniprot_id": "P10248",
+    "evidence": "Bifunctional phenylalanine/tyrosine ammonia-lyase from Rhodosporidium toruloides; extensive kinetic studies show significant TAL activity (kcat/Km for tyrosine)."
+  },
+  {
+    "uniprot_id": "P73963",
+    "evidence": "Phenylalanine ammonia-lyase from Synechocystis sp. PCC 6803; shown to accept tyrosine as substrate with measurable TAL activity, confirmed by product analysis."
+  },
+  {
+    "uniprot_id": "Q3M5Z3",
+    "evidence": "Phenylalanine ammonia-lyase from Anabaena variabilis; biochemical assays demonstrate conversion of L-tyrosine to p-coumaric acid, indicating TAL functionality."
+  },
+  {
+    "uniprot_id": "Q82LZ2",
+    "evidence": "Phenylalanine ammonia-lyase from Streptomyces avermitilis; a 2014 study (Zhu et al.) characterized this enzyme as a genuine tyrosine ammonia-lyase with high TAL activity."
+  },
+  {
+    "uniprot_id": "Q9UVY4",
+    "evidence": "Phenylalanine ammonia-lyase from Trichosporon cutaneum; reported to have TAL side activity, enabling production of p-hydroxycinnamic acid from tyrosine."
+  },
+  {
+    "uniprot_id": "I0H6L9",
+    "evidence": "Annotated as tyrosine ammonia-lyase (EC 4.3.1.23) from Kutzneria albida; sequence homology and conserved active site motif support TAL function."
+  },
+  {
+    "uniprot_id": "B5L9G6",
+    "evidence": "Annotated as tyrosine ammonia-lyase from Streptomyces sp. NRRL S-1868; involved in coumarin biosynthesis, with confirmed TAL activity in vitro."
+  }
+]

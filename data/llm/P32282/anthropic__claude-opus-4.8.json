@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P00452",
+    "evidence": "E. coli ribonucleoside-diphosphate reductase 1 subunit alpha (NrdA), prototypical class Ia RNR catalytic subunit with EC 1.17.4.1 activity, directly orthologous to P32282."
+  },
+  {
+    "uniprot_id": "P39452",
+    "evidence": "E. coli ribonucleoside-diphosphate reductase 2 subunit alpha (NrdE), class Ib RNR catalytic subunit catalyzing the same EC 1.17.4.1 reduction of ribonucleotides."
+  },
+  {
+    "uniprot_id": "P21524",
+    "evidence": "Bacteriophage T4 ribonucleoside-diphosphate reductase large subunit (NrdA), class Ia RNR alpha chain with conserved active-site cysteines and EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Human ribonucleoside-diphosphate reductase large subunit M1 (RRM1), eukaryotic class Ia RNR catalytic alpha subunit performing EC 1.17.4.1, functionally homologous to NrdA."
+  },
+  {
+    "uniprot_id": "P09938",
+    "evidence": "Saccharomyces cerevisiae ribonucleotide reductase large subunit RNR1, class Ia RNR alpha chain catalyzing deoxyribonucleotide formation, EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P50620",
+    "evidence": "Mouse ribonucleoside-diphosphate reductase large subunit M1 (Rrm1), mammalian class Ia RNR catalytic subunit with EC 1.17.4.1 activity homologous to NrdA."
+  },
+  {
+    "uniprot_id": "P37426",
+    "evidence": "Salmonella typhimurium ribonucleoside-diphosphate reductase 1 subunit alpha (NrdA), close enterobacterial ortholog of P32282 with EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P68341",
+    "evidence": "Bacillus subtilis ribonucleoside-diphosphate reductase subunit alpha (NrdE), class Ib RNR catalytic subunit carrying out EC 1.17.4.1 reduction."
+  },
+  {
+    "uniprot_id": "Q9XSH4",
+    "evidence": "Ribonucleoside-diphosphate reductase large subunit, class Ia RNR alpha chain conserving the catalytic cysteine triad and allosteric sites, EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P26474",
+    "evidence": "Herpes simplex virus ribonucleoside-diphosphate reductase large subunit (RIR1), viral class Ia RNR catalytic alpha subunit with EC 1.17.4.1 activity related to NrdA."
+  }
+]

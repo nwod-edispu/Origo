@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q39231",
+    "evidence": "Founding member of the Arabidopsis KCS family; seed-specific VLCFA elongase with EC 2.3.1.199 activity; shares conserved catalytic Cys-His-Asn triad and multiple transmembrane domains with KCS17; high sequence identity within the elongase domain."
+  },
+  {
+    "uniprot_id": "Q9SV30",
+    "evidence": "Cuticular wax VLCFA elongase with confirmed EC 2.3.1.199 activity; belongs to the same KCS gene family as KCS17; shares conserved active-site residues and ER-localized multi-pass transmembrane topology; functionally complements elongase-deficient yeast mutants."
+  },
+  {
+    "uniprot_id": "Q9SAB1",
+    "evidence": "Member of the Arabidopsis KCS/FAE1-type elongase family; involved in cuticular VLCFA biosynthesis; shares high sequence similarity with KCS17 in the condensing enzyme domain and conserved catalytic residues required for malonyl-CoA condensation."
+  },
+  {
+    "uniprot_id": "Q8WWY3",
+    "evidence": "Human VLCFA elongase with EC 2.3.1.199 activity; catalyzes condensation of C20–C26 acyl-CoAs with malonyl-CoA; orthologous to plant KCS enzymes; shares conserved histidine-rich motif and transmembrane architecture with KCS17."
+  },
+  {
+    "uniprot_id": "Q9NXB9",
+    "evidence": "Human VLCFA elongase with confirmed EC 2.3.1.199 activity; extends C20–C24 fatty acids; belongs to the same 3-oxoacyl-CoA synthase superfamily as KCS17; contains conserved catalytic Cys and His-box motif essential for condensation activity."
+  },
+  {
+    "uniprot_id": "Q9HB03",
+    "evidence": "Human elongase with EC 2.3.1.199-like activity toward C18–C22 substrates; shares the characteristic KCS/elongase fold with multiple transmembrane helices and a conserved active-site Cys residue; functionally analogous to Arabidopsis KCS17 in VLCFA production."
+  },
+  {
+    "uniprot_id": "Q9GZR5",
+    "evidence": "Human VLCFA elongase extending C26–C36 acyl-CoAs; EC 2.3.1.199 activity confirmed; orthologous to plant KCS enzymes; shares conserved catalytic machinery and ER membrane topology with KCS17; mutations cause Stargardt-like macular dystrophy due to VLCFA deficiency."
+  },
+  {
+    "uniprot_id": "Q9NYP7",
+    "evidence": "Human elongase with EC 2.3.1.199 activity toward C18–C22 polyunsaturated fatty acids; member of the conserved KCS/elongase family; shares sequence homology in the condensing enzyme domain and conserved membrane-spanning regions with KCS17."
+  },
+  {
+    "uniprot_id": "P19454",
+    "evidence": "Yeast VLCFA elongase with EC 2.3.1.199 activity; catalyzes condensation step in C26 fatty acid biosynthesis; founding member of the eukaryotic elongase family; shares conserved catalytic Cys, His-box, and transmembrane topology with KCS17; widely used as a reference for KCS functional assays."
+  },
+  {
+    "uniprot_id": "P19455",
+    "evidence": "Yeast VLCFA elongase with EC 2.3.1.199 activity; specifically extends C26 to C30+ acyl-CoAs for sphingolipid biosynthesis; shares the conserved elongase domain architecture, catalytic residues, and ER membrane localization with KCS17; functionally complements plant KCS mutants."
+  }
+]

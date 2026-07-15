@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "evidence": "Human thymidylate synthase (TYMS), ortholog of yeast CDC21, catalyzes dUMP to dTMP conversion; annotated with EC 2.1.1.45 in UniProt."
+  },
+  {
+    "uniprot_id": "P0A884",
+    "evidence": "E. coli thymidylate synthase (ThyA), well-characterized folate-dependent TS; shares conserved active site with CDC21."
+  },
+  {
+    "uniprot_id": "P07607",
+    "evidence": "Mouse thymidylate synthase (Tyms), high sequence identity to human and yeast TS; essential for DNA synthesis."
+  },
+  {
+    "uniprot_id": "Q9LIR8",
+    "evidence": "Arabidopsis thaliana thymidylate synthase 1 (TS1), functional ortholog; complements yeast CDC21 mutant."
+  },
+  {
+    "uniprot_id": "Q9V3V6",
+    "evidence": "Drosophila melanogaster thymidylate synthase, conserved catalytic residues; required for development."
+  },
+  {
+    "uniprot_id": "Q9U2Q8",
+    "evidence": "C. elegans thymidylate synthase (TYMS-1), ortholog of CDC21; RNAi causes embryonic lethality."
+  },
+  {
+    "uniprot_id": "P36592",
+    "evidence": "S. pombe thymidylate synthase, direct ortholog of S. cerevisiae CDC21; essential for dTMP synthesis."
+  },
+  {
+    "uniprot_id": "P9WFR5",
+    "evidence": "M. tuberculosis thymidylate synthase (ThyA), validated drug target; shares structural fold with CDC21."
+  },
+  {
+    "uniprot_id": "Q8I3X8",
+    "evidence": "P. falciparum bifunctional DHFR-TS, TS domain has EC 2.1.1.45 activity; essential for parasite survival."
+  },
+  {
+    "uniprot_id": "P0CI78",
+    "evidence": "B. subtilis thymidylate synthase (ThyA), functional homolog; complements E. coli thyA mutant."
+  }
+]

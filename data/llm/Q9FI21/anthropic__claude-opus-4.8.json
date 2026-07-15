@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30986",
+    "evidence": "Berberine bridge enzyme from Eschscholzia californica (California poppy); the prototypical (S)-reticuline:oxygen oxidoreductase (EC 1.21.3.3) catalyzing the berberine bridge formation, FAD-dependent oxidase of the BBE-like family."
+  },
+  {
+    "uniprot_id": "Q9FI21",
+    "evidence": "Reference query enzyme itself; an Arabidopsis BBE-like FAD-binding oxidoreductase belonging to the berberine bridge enzyme family, used to define the EC 1.21.3.3-like functional class."
+  },
+  {
+    "uniprot_id": "Q06813",
+    "evidence": "Reticuline oxidase / berberine bridge enzyme precursor from Berberis stolonifera; FAD-linked oxidase converting (S)-reticuline to (S)-scoulerine, direct EC 1.21.3.3 activity."
+  },
+  {
+    "uniprot_id": "Q9SWR6",
+    "evidence": "Arabidopsis thaliana BBE-like protein (FAD-binding berberine family) with conserved bicovalent FAD attachment, predicted (S)-reticuline-like oxidase activity homologous to BBE."
+  },
+  {
+    "uniprot_id": "Q9LYL5",
+    "evidence": "Arabidopsis thaliana FAD-binding berberine-bridge enzyme-like protein; member of the BBE family clade sharing the catalytic His/Cys FAD anchoring residues characteristic of EC 1.21.3.3-type oxidases."
+  },
+  {
+    "uniprot_id": "O64743",
+    "evidence": "Arabidopsis thaliana BBE-like oxidoreductase with FAD-binding PCMH-type domain, structurally and phylogenetically related to berberine bridge enzyme, candidate carbohydrate/alkaloid oxidase."
+  },
+  {
+    "uniprot_id": "Q5XF38",
+    "evidence": "Arabidopsis BBE-like protein (cellodextrin/monolignol oxidase family) retaining bicovalent FAD binding typical of berberine bridge enzyme, EC 1.1.3.-/1.21.3.3-like oxidase candidate."
+  },
+  {
+    "uniprot_id": "Q5VKC9",
+    "evidence": "Papaver somniferum berberine bridge enzyme homolog involved in benzylisoquinoline alkaloid biosynthesis; FAD-dependent reticuline oxidase with EC 1.21.3.3 activity."
+  },
+  {
+    "uniprot_id": "Q108P7",
+    "evidence": "Coptis japonica reticuline oxidase (berberine bridge enzyme); FAD-linked oxidoreductase catalyzing the C-C bond forming oxidation of (S)-reticuline, classic EC 1.21.3.3."
+  },
+  {
+    "uniprot_id": "P56221",
+    "evidence": "Berberis-derived berberine bridge enzyme homolog; FAD-binding oxidase of the BBE family catalyzing intramolecular oxidative cyclization analogous to EC 1.21.3.3."
+  }
+]

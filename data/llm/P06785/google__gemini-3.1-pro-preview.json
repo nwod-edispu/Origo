@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "evidence": "Human thymidylate synthase (TYMS), shares high sequence homology with yeast CDC21 and catalyzes the same EC 2.1.1.45 reaction converting dUMP to dTMP."
+  },
+  {
+    "uniprot_id": "P00469",
+    "evidence": "Escherichia coli thymidylate synthase (thyA), a well-characterized EC 2.1.1.45 enzyme structurally and functionally analogous to CDC21."
+  },
+  {
+    "uniprot_id": "P04046",
+    "evidence": "Mouse thymidylate synthase, an ortholog of CDC21 responsible for the de novo synthesis of dTMP in murine models."
+  },
+  {
+    "uniprot_id": "P19366",
+    "evidence": "Rat thymidylate synthase, exhibits conserved catalytic residues for EC 2.1.1.45 activity and is functionally equivalent to CDC21."
+  },
+  {
+    "uniprot_id": "P25017",
+    "evidence": "Pneumocystis carinii thymidylate synthase, a fungal ortholog of CDC21 that performs the identical folate-dependent methylation of dUMP."
+  },
+  {
+    "uniprot_id": "P00470",
+    "evidence": "Bacillus subtilis thymidylate synthase A (thyA), a bacterial EC 2.1.1.45 enzyme sharing the core catalytic mechanism with eukaryotic CDC21."
+  },
+  {
+    "uniprot_id": "P00471",
+    "evidence": "Enterobacteria phage T4 thymidylate synthase, a viral EC 2.1.1.45 enzyme that is evolutionarily related and functionally similar to CDC21."
+  },
+  {
+    "uniprot_id": "P45352",
+    "evidence": "Mycoplasma genitalium thymidylate synthase, an essential bacterial EC 2.1.1.45 enzyme that mirrors the dTMP synthesis function of CDC21."
+  },
+  {
+    "uniprot_id": "P28273",
+    "evidence": "Candida albicans thymidylate synthase, a closely related fungal ortholog to S. cerevisiae CDC21 with confirmed EC 2.1.1.45 activity."
+  },
+  {
+    "uniprot_id": "P26246",
+    "evidence": "Drosophila melanogaster thymidylate synthase, the fruit fly ortholog of CDC21 maintaining the highly conserved EC 2.1.1.45 catalytic domain."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P09939",
+    "evidence": "Catalytic R1/alpha subunit that directly pairs with NrdB (P11156) to form the active class Ia RNR holoenzyme with EC 1.17.4.1 activity; contains the substrate-binding and allosteric regulation sites."
+  },
+  {
+    "uniprot_id": "P0A4N4",
+    "evidence": "Paralog of NrdB (P11156); serves as the R2/beta subunit of the class Ib RNR system, containing the di-metal center that generates the essential tyrosyl radical for EC 1.17.4.1 catalysis."
+  },
+  {
+    "uniprot_id": "P0A4N2",
+    "evidence": "R1/alpha subunit of the class Ib RNR system; pairs with NrdF to reconstitute EC 1.17.4.1 activity, functionally analogous to the NrdA-NrdB (P11156) class Ia system."
+  },
+  {
+    "uniprot_id": "P10364",
+    "evidence": "Eukaryotic ortholog of NrdB (P11156); small/R2 subunit containing the di-iron tyrosyl radical center essential for EC 1.17.4.1 activity in proliferating human cells."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Eukaryotic R1/alpha catalytic subunit that pairs with RRM2 to form the active human RNR holoenzyme with EC 1.17.4.1 activity; contains conserved active-site cysteines and allosteric sites."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "p53-inducible paralog of RRM2; functions as an alternative R2/beta subunit providing the tyrosyl radical for EC 1.17.4.1 activity during DNA repair in non-proliferating cells."
+  },
+  {
+    "uniprot_id": "P16524",
+    "evidence": "Yeast R1/alpha catalytic subunit; essential component of the yeast RNR holoenzyme with EC 1.17.4.1 activity, functionally equivalent to E. coli NrdA that partners with NrdB (P11156)."
+  },
+  {
+    "uniprot_id": "P14000",
+    "evidence": "Yeast R2/beta subunit and direct eukaryotic ortholog of NrdB (P11156); contains the conserved di-iron center and tyrosyl radical required for EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "Q01668",
+    "evidence": "DNA damage-inducible yeast R1/alpha subunit; paralog of RNR1 that provides EC 1.17.4.1 activity under genotoxic stress, functionally analogous to the NrdA partner of P11156."
+  },
+  {
+    "uniprot_id": "P38682",
+    "evidence": "Yeast R2/beta subunit paralog of RNR2; contributes to the di-iron center assembly and tyrosyl radical generation for EC 1.17.4.1 activity, functionally related to NrdB (P11156)."
+  }
+]

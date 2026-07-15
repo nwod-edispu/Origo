@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9M0A8",
+    "evidence": "Closest paralog of UGT73B6 within the UGT73B subfamily; shares highest pairwise sequence identity (>85%) and nearly identical PSPG box; catalyzes UDP-glucose-dependent glucosylation of overlapping aglycone substrates with EC 2.4.1.x activity."
+  },
+  {
+    "uniprot_id": "Q8L5C8",
+    "evidence": "UGT73 family member with well-characterized EC 2.4.1.x activity; catalyzes 23-O-glucosylation of brassinosteroids for hormone homeostasis; shares conserved GT-B fold and UDP-sugar binding residues with UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9S7B5",
+    "evidence": "UGT73 family member functioning as brassinosteroid-23-O-glucosyltransferase; high sequence identity to UGT73B6 with conserved catalytic histidine and PSPG domain; confirmed EC 2.4.1.x activity toward steroidal aglycones."
+  },
+  {
+    "uniprot_id": "Q9FK50",
+    "evidence": "UGT73 family member with UDP-glucosyltransferase activity; involved in secondary metabolite glycosylation; contains conserved PSPG box and GT1 family signature motifs shared with UGT73B6; exhibits broad substrate specificity under EC 2.4.1.x."
+  },
+  {
+    "uniprot_id": "Q8W4K0",
+    "evidence": "UGT73 family member catalyzing glucosylation of diverse phenolic and terpenoid aglycones; shares structural GT-B fold and conserved catalytic machinery with UGT73B6; biochemically verified EC 2.4.1.x hexosyltransferase activity."
+  },
+  {
+    "uniprot_id": "Q9C5L9",
+    "evidence": "Functionally related GT1 family UDP-glucosyltransferase; catalyzes thiohydroximate S-glucosylation in glucosinolate biosynthesis; shares conserved PSPG box and catalytic acid/base residue with UGT73B6; classified under EC 2.4.1.x."
+  },
+  {
+    "uniprot_id": "Q9LJZ0",
+    "evidence": "Well-characterized UDP-glucosyltransferase catalyzing coniferyl alcohol 4-O-glucosylation in lignin monolignol metabolism; shares GT1 superfamily membership, PSPG domain, and EC 2.4.1.x catalytic mechanism with UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9S7B3",
+    "evidence": "UDP-glucosyltransferase involved in flavonoid and phenolic glycosylation; shares GT1 family classification and conserved PSPG domain architecture with UGT73B6; catalyzes glucose transfer from UDP-glucose to hydroxylated aglycones (EC 2.4.1.x)."
+  },
+  {
+    "uniprot_id": "Q9M1B0",
+    "evidence": "Flavonol 3-O-glucosyltransferase in anthocyanin/flavonol biosynthesis; belongs to GT1 superfamily like UGT73B6; contains conserved PSPG box for UDP-sugar recognition and catalytic histidine; well-documented EC 2.4.1.x activity."
+  },
+  {
+    "uniprot_id": "Q9C5L8",
+    "evidence": "UDP-glucosyltransferase in cyanogenic glucoside biosynthesis pathway; shares GT1 superfamily membership and conserved GT-B catalytic fold with UGT73B6; catalyzes glucosylation of aldoxime intermediates with confirmed EC 2.4.1.x activity."
+  }
+]

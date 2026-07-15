@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P21688",
+    "evidence": "CrtZ from Pantoea agglomerans; shares high sequence identity with P54973 and is experimentally characterized to catalyze the hydroxylation of beta-carotene to zeaxanthin."
+  },
+  {
+    "uniprot_id": "O49901",
+    "evidence": "BCH1 from Arabidopsis thaliana; a well-characterized plant non-heme diiron beta-carotene 3-hydroxylase that converts beta-carotene to zeaxanthin in the xanthophyll cycle."
+  },
+  {
+    "uniprot_id": "O49902",
+    "evidence": "BCH2 from Arabidopsis thaliana; an isozyme of BCH1 that exhibits EC 1.14.15.24 activity and functions redundantly in plant zeaxanthin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9ZUH4",
+    "evidence": "CrtZ homolog from the green microalga Haematococcus pluvialis; functionally characterized to hydroxylate beta-carotene, a critical step in astaxanthin and zeaxanthin production."
+  },
+  {
+    "uniprot_id": "P74306",
+    "evidence": "CrtR from Synechocystis sp. PCC 6803; a cyanobacterial beta-carotene 3-hydroxylase that functionally complements CrtZ and is required for zeaxanthin synthesis."
+  },
+  {
+    "uniprot_id": "Q43503",
+    "evidence": "Beta-carotene hydroxylase from Capsicum annuum (Bell pepper); experimentally shown to possess EC 1.14.15.24 activity essential for xanthophyll accumulation in chromoplasts."
+  },
+  {
+    "uniprot_id": "Q8L9N3",
+    "evidence": "CrtR-b2 from Solanum lycopersicum (Tomato); a chromoplast-specific beta-carotene hydroxylase that functionally complements bacterial CrtZ mutants."
+  },
+  {
+    "uniprot_id": "Q9M7M5",
+    "evidence": "BCH from Crocus sativus (Saffron); catalyzes the hydroxylation of beta-carotene to zeaxanthin, providing the primary precursor for saffron's apocarotenoids."
+  },
+  {
+    "uniprot_id": "Q9S7C8",
+    "evidence": "Beta-carotene 3-hydroxylase from Oryza sativa (Rice); functionally characterized plant homolog that converts beta-carotene to zeaxanthin via beta-cryptoxanthin."
+  },
+  {
+    "uniprot_id": "Q012B3",
+    "evidence": "CrtZ from Paracoccus zeaxanthinifaciens; a bacterial beta-carotene 3-hydroxylase from a known zeaxanthin-hyperproducing marine bacterium, highly homologous to Pantoea CrtZ."
+  }
+]

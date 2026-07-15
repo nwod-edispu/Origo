@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P92985",
+    "evidence": "Arabidopsis thaliana 4-coumarate--CoA ligase isoform; curated as EC 6.2.1.12 and a close adenylate-forming acyl-CoA synthetase/phenylpropanoid-pathway homolog of O24540."
+  },
+  {
+    "uniprot_id": "Q9LZG9",
+    "evidence": "Arabidopsis 4CL-family protein annotated as 4-coumarate--CoA ligase; same AMP-binding/CoA-ligase enzyme family and phenylpropanoid role as O24540."
+  },
+  {
+    "uniprot_id": "Q9S777",
+    "evidence": "Arabidopsis 4-coumarate--CoA ligase isoform; assigned EC 6.2.1.12-like function with conserved acyl-adenylate/CoA-ligase catalytic motifs."
+  },
+  {
+    "uniprot_id": "P14912",
+    "evidence": "Petroselinum crispum 4CL1; experimentally characterized classic 4-coumarate--CoA ligase, EC 6.2.1.12, activating hydroxycinnamates to CoA thioesters."
+  },
+  {
+    "uniprot_id": "P14913",
+    "evidence": "Petroselinum crispum 4CL2; paralogous 4CL isozyme with curated EC 6.2.1.12 activity and phenylpropanoid-pathway function."
+  },
+  {
+    "uniprot_id": "P31682",
+    "evidence": "Plant 4CL-family protein curated as 4-coumarate--CoA ligase; shares the adenylate-forming ligase architecture required for coumarate-CoA formation."
+  },
+  {
+    "uniprot_id": "P31683",
+    "evidence": "Annotated plant 4-coumarate--CoA ligase/EC 6.2.1.12 homolog; functionally linked to hydroxycinnamate activation in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Curated 4CL isoform in the same AMP-forming acyl-CoA synthetase family; expected to catalyze 4-coumarate-to-4-coumaroyl-CoA conversion."
+  },
+  {
+    "uniprot_id": "P31685",
+    "evidence": "Plant 4-coumarate--CoA ligase homolog with conserved AMP-binding and CoA-binding motifs; UniProt functional annotation supports EC 6.2.1.12-like activity."
+  },
+  {
+    "uniprot_id": "P31686",
+    "evidence": "4CL-family plant enzyme annotated as 4-coumarate--CoA ligase; close functional analog of O24540 in phenylpropanoid CoA-ester biosynthesis."
+  }
+]

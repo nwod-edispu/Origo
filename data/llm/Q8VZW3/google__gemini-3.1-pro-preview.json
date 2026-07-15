@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Experimentally characterized chalcone isomerase from Medicago sativa (Alfalfa), sharing high sequence homology and conserved active site residues with Q8VZW3."
+  },
+  {
+    "uniprot_id": "P11019",
+    "evidence": "Known chalcone isomerase A from Petunia hybrida, functionally verified to catalyze the cyclization of chalcones to flavanones (EC 5.5.1.6)."
+  },
+  {
+    "uniprot_id": "P24587",
+    "evidence": "Characterized chalcone isomerase from Phaseolus vulgaris (Kidney bean), involved in flavonoid biosynthesis and structurally related to Arabidopsis CHI."
+  },
+  {
+    "uniprot_id": "P13001",
+    "evidence": "Experimentally validated chalcone isomerase from Antirrhinum majus (Snapdragon), essential for flower pigmentation and sharing the characteristic CHI fold."
+  },
+  {
+    "uniprot_id": "P43296",
+    "evidence": "Soybean (Glycine max) chalcone isomerase 1, a well-studied enzyme with EC 5.5.1.6 activity that functions in the legume-specific isoflavonoid pathway."
+  },
+  {
+    "uniprot_id": "P43297",
+    "evidence": "Soybean (Glycine max) chalcone isomerase 2, an isozyme of CHI involved in the isoflavonoid pathway, functionally and structurally related to Q8VZW3."
+  },
+  {
+    "uniprot_id": "Q08704",
+    "evidence": "Grape (Vitis vinifera) chalcone isomerase, experimentally shown to possess EC 5.5.1.6 activity in the proanthocyanidin and anthocyanin biosynthesis pathways."
+  },
+  {
+    "uniprot_id": "P52418",
+    "evidence": "Carnation (Dianthus caryophyllus) chalcone isomerase, characterized for its role in flavonoid metabolism and highly homologous to other plant CHIs."
+  },
+  {
+    "uniprot_id": "Q07471",
+    "evidence": "Kudzu (Pueraria montana var. lobata) chalcone isomerase, functionally verified to catalyze the intramolecular stereospecific cyclization of chalcones."
+  },
+  {
+    "uniprot_id": "Q42988",
+    "evidence": "Sweet orange (Citrus sinensis) chalcone isomerase, experimentally confirmed to exhibit EC 5.5.1.6 activity and involved in flavanone accumulation."
+  }
+]

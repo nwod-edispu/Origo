@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S7Q5",
+    "evidence": "Well-characterized 2-ODD with confirmed EC 1.14.20.6 activity; catalyzes desaturation of dihydroquercetin and dihydrokaempferol to quercetin and kaempferol; contains conserved H-X-D Fe(II)-binding and R-X-S 2-oxoglutarate-binding motifs; high sequence identity and structural homology to Q96330."
+  },
+  {
+    "uniprot_id": "Q43642",
+    "evidence": "One of the first biochemically characterized FLS enzymes; demonstrated in vitro conversion of dihydroflavonols to flavonols; shares conserved 2-ODD catalytic domain and key active-site residues with Q96330; phylogenetically clusters within the FLS clade."
+  },
+  {
+    "uniprot_id": "O49806",
+    "evidence": "Characterized FLS from citrus with confirmed flavonol synthase activity; 2-ODD family member with conserved Fe(II)-coordinating histidine and aspartate residues; involved in flavonol accumulation in citrus fruit tissues; high sequence similarity to Q96330."
+  },
+  {
+    "uniprot_id": "Q9M0V9",
+    "evidence": "Characterized FLS from apple with confirmed EC 1.14.20.6 activity; 2-ODD with conserved catalytic triad and 2-oxoglutarate-binding motif; high sequence similarity to Q96330; expression correlates with flavonol biosynthesis in apple peel and flesh."
+  },
+  {
+    "uniprot_id": "B4FZZ7",
+    "evidence": "FLS from maize belonging to the 2-ODD superfamily; contains conserved H-X-D and R-X-S motifs essential for Fe(II) and 2-OG binding; phylogenetically clusters with biochemically verified FLS enzymes; implicated in flavonol biosynthesis in maize tissues."
+  },
+  {
+    "uniprot_id": "I1M7R0",
+    "evidence": "FLS candidate from rice; 2-ODD family member with high sequence similarity to characterized FLS enzymes from dicots; contains all conserved catalytic motifs required for dioxygenase activity; phylogenetic analysis places it within the FLS-specific clade."
+  },
+  {
+    "uniprot_id": "Q8L4X4",
+    "evidence": "Gymnosperm FLS ortholog from pine; 2-ODD family member with conserved active-site residues for Fe(II) and 2-OG coordination; phylogenetically related to angiosperm FLS enzymes; involved in flavonol biosynthesis in conifer tissues."
+  },
+  {
+    "uniprot_id": "Q9LXY9",
+    "evidence": "FLS paralog from Arabidopsis arising from tandem gene duplication with FLS1 on chromosome 5; 2-ODD family member with high sequence identity to FLS1 and Q96330; retains conserved catalytic domain architecture; may exhibit residual or tissue-specific flavonol synthase activity."
+  },
+  {
+    "uniprot_id": "A5C2L3",
+    "evidence": "FLS from grapevine characterized in the context of flavonol biosynthesis; 2-ODD family member with conserved H-X-D and R-X-S catalytic motifs; high sequence similarity to Q96330; expression correlates with flavonol accumulation in grape berry skins."
+  },
+  {
+    "uniprot_id": "Q9FKV9",
+    "evidence": "FLS paralog from Arabidopsis and member of the FLS gene cluster on chromosome 5; 2-ODD family member with conserved domain architecture and key catalytic residues; sequence similarity to FLS1 and Q96330 suggests potential flavonol synthase activity; may represent a neofunctionalized or pseudogenized copy."
+  }
+]

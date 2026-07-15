@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P46204",
+    "evidence": "Annotated beta-carotene 3-hydroxylase from Capsicum annuum; carotenoid beta-ring hydroxylase involved in zeaxanthin/astaxanthin-pathway hydroxylation, functionally matching CrtZ."
+  },
+  {
+    "uniprot_id": "Q40015",
+    "evidence": "Haematococcus beta-carotene hydroxylase candidate; participates in carotenoid hydroxylation toward astaxanthin formation, the same beta-ring 3-hydroxylation chemistry as CrtZ-like enzymes."
+  },
+  {
+    "uniprot_id": "O49385",
+    "evidence": "Arabidopsis carotene beta-ring hydroxylase/BCH entry; chloroplast carotenoid hydroxylase implicated in beta-carotene to zeaxanthin conversion, EC 1.14.15.24-like function."
+  },
+  {
+    "uniprot_id": "O49675",
+    "evidence": "Arabidopsis BCH paralog annotated as beta-carotene hydroxylase; same carotenoid beta-ring hydroxylation role and functionally related to bacterial CrtZ."
+  },
+  {
+    "uniprot_id": "Q9XHC6",
+    "evidence": "Tomato beta-carotene hydroxylase candidate; plant BCH enzyme acting on beta-carotene/beta-cryptoxanthin in xanthophyll biosynthesis, analogous to CrtZ."
+  },
+  {
+    "uniprot_id": "A8IXZ3",
+    "evidence": "Maize carotenoid beta-ring hydroxylase candidate; associated with beta-carotene hydroxylation and provitamin-A/xanthophyll flux, consistent with EC 1.14.15.24-like activity."
+  },
+  {
+    "uniprot_id": "Q9FZE0",
+    "evidence": "Plant carotene beta-hydroxylase candidate reported in xanthophyll/crocetin-apocarotenoid precursor metabolism; expected beta-ring hydroxylation chemistry overlaps CrtZ function."
+  },
+  {
+    "uniprot_id": "Q9ZQW8",
+    "evidence": "Narcissus carotenoid beta-hydroxylase candidate; involved in conversion of beta-carotene-derived substrates to hydroxylated xanthophylls, functionally CrtZ-like."
+  },
+  {
+    "uniprot_id": "A0A178WKP3",
+    "evidence": "Eukaryotic carotene beta-hydroxylase candidate annotated in carotenoid biosynthesis; sequence/function class indicates beta-ring 3-hydroxylase activity related to CrtZ."
+  },
+  {
+    "uniprot_id": "Q6K8R1",
+    "evidence": "Rice carotenoid beta-ring hydroxylase candidate; predicted/annotated BCH enzyme in xanthophyll biosynthesis, likely catalyzing beta-carotene 3-hydroxylation analogous to CrtZ."
+  }
+]

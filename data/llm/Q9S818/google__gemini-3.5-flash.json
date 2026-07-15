@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q05963",
+    "evidence": "Highly conserved 2-oxoglutarate-dependent dioxygenase from Petunia hybrida with experimentally verified flavanone 3-hydroxylase (EC 1.14.11.9) activity."
+  },
+  {
+    "uniprot_id": "P41090",
+    "evidence": "Characterized flavanone 3-hydroxylase from Dianthus caryophyllus involved in anthocyanin biosynthesis, sharing high sequence similarity and conserved catalytic residues with Q9S818."
+  },
+  {
+    "uniprot_id": "Q08272",
+    "evidence": "Monocot representative from Hordeum vulgare (encoded by the Ant17 locus) with biochemically validated flavanone 3-hydroxylase activity."
+  },
+  {
+    "uniprot_id": "O24650",
+    "evidence": "Flavanone 3-hydroxylase from Malus domestica involved in flavonoid biosynthesis in apple fruit, showing high sequence identity and functional conservation to Arabidopsis F3H."
+  },
+  {
+    "uniprot_id": "Q9ZP99",
+    "evidence": "Gymnosperm flavanone 3-hydroxylase from Ginkgo biloba demonstrating evolutionary conservation of EC 1.14.11.9 activity across seed plants."
+  },
+  {
+    "uniprot_id": "Q9SEU5",
+    "evidence": "Well-characterized flavanone 3-hydroxylase from Callistephus chinensis involved in the floral flavonoid pathway, sharing key 2-oxoglutarate and iron-binding motifs."
+  },
+  {
+    "uniprot_id": "Q39750",
+    "evidence": "Legume representative from Glycine max with demonstrated flavanone 3-hydroxylase activity, essential for initiating downstream isoflavonoid and anthocyanin pathways."
+  },
+  {
+    "uniprot_id": "P28067",
+    "evidence": "Flavanone 3-hydroxylase from Medicago sativa involved in the biosynthesis of flavonoid precursors, sharing conserved 2-ODD superfamily domains with Q9S818."
+  },
+  {
+    "uniprot_id": "Q43787",
+    "evidence": "Solanaceae representative from Solanum lycopersicum with verified flavanone 3-hydroxylase activity in tomato fruit and vegetative tissues."
+  },
+  {
+    "uniprot_id": "O04274",
+    "evidence": "Flavanone 3-hydroxylase from Vitis vinifera involved in grape berry skin anthocyanin biosynthesis, highly homologous to the Arabidopsis Q9S818 reference."
+  }
+]

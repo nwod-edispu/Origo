@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S7Z2",
+    "evidence": "Arabidopsis thaliana BCH1; a non-heme diiron monooxygenase that catalyzes the two-step hydroxylation of β-carotene to zeaxanthin via cryptoxanthin. It functionally complements bacterial crtZ mutants, contains the canonical HX₄HX₄H diiron-binding motif, and is annotated with EC 1.14.15.24 activity."
+  },
+  {
+    "uniprot_id": "Q9C5Q8",
+    "evidence": "Arabidopsis thaliana BCH2; a close paralog of BCH1 with redundant β-carotene 3-hydroxylase activity in leaves and seeds. Phylogenetic and structural analyses place it within the CrtZ/BCH clade of ferredoxin-dependent diiron carotenoid hydroxylases."
+  },
+  {
+    "uniprot_id": "Q6Z7G1",
+    "evidence": "Oryza sativa (rice) BCH1; chloroplastic non-heme diiron enzyme required for zeaxanthin synthesis in photosynthetic tissues. It harbors the fatty-acid-hydroxylase-like domain (PF04116) and the four conserved histidine residues essential for diiron center formation characteristic of CrtZ."
+  },
+  {
+    "uniprot_id": "B4FMI0",
+    "evidence": "Zea mays (maize) β-carotene 3-hydroxylase 1; demonstrated to convert β-carotene to zeaxanthin in heterologous E. coli assays. Its active-site architecture and diiron-coordinating residues are highly conserved with the bacterial CrtZ reference (P54973)."
+  },
+  {
+    "uniprot_id": "Q8LPS7",
+    "evidence": "Solanum lycopersicum (tomato) chloroplastic β-carotene hydroxylase; contributes to xanthophyll (zeaxanthin/lutein) biosynthesis. Sequence alignment reveals the signature CrtZ-type diiron motif and substrate-binding pocket compatible with β-carotene 3-hydroxylation."
+  },
+  {
+    "uniprot_id": "O22250",
+    "evidence": "Lactuca sativa (lettuce) β-carotene 3-hydroxylase; biochemically shown to hydroxylate β-carotene to cryptoxanthin and zeaxanthin. It clusters phylogenetically with bacterial CrtZ proteins and lacks the P450 signature, confirming non-heme diiron mechanism."
+  },
+  {
+    "uniprot_id": "P95804",
+    "evidence": "Pantoea agglomerans (Erwinia herbicola) CrtZ; a direct bacterial ortholog of P54973 with >75% sequence identity. It performs the same ferredoxin-dependent 3-hydroxylation of β-carotene in the carotenoid operon and is interchangeable with P54973 in astaxanthin/zeaxanthin pathways."
+  },
+  {
+    "uniprot_id": "A9XPA5",
+    "evidence": "Dunaliella salina CrtZ; a green-algal non-heme diiron carotenoid hydroxylase upregulated under high-light stress to produce zeaxanthin. It retains the CrtZ-specific diiron histidine clusters and functionally substitutes for bacterial CrtZ in pigment complementation studies."
+  },
+  {
+    "uniprot_id": "O77305",
+    "evidence": "Haematococcus pluvialis CrtZ; essential for astaxanthin biosynthesis, catalyzing the 3-hydroxylation of β-carotene to zeaxanthin as a precursor step. The protein possesses the characteristic HX₄HX₄H diiron-binding region and operates via the same monooxygenase mechanism as P54973."
+  },
+  {
+    "uniprot_id": "A8J6P3",
+    "evidence": "Chlamydomonas reinhardtii BCH1; a chloroplastic non-heme diiron enzyme involved in photoprotective xanthophyll synthesis. It shares the CrtZ-family fold, ferredoxin-dependent reaction chemistry, and substrate specificity for β-carotene 3-hydroxylation."
+  }
+]

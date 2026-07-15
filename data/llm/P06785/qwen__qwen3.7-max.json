@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "evidence": "Human ortholog of yeast CDC21; catalyzes the reductive methylation of dUMP to dTMP (EC 2.1.1.45) and is essential for DNA replication and cell proliferation."
+  },
+  {
+    "uniprot_id": "P21642",
+    "evidence": "Mouse ortholog sharing high sequence identity with CDC21; provides dTMP for DNA synthesis via EC 2.1.1.45 activity and is crucial for embryonic development."
+  },
+  {
+    "uniprot_id": "P13035",
+    "evidence": "Rat ortholog functionally equivalent to CDC21; exhibits identical EC 2.1.1.45 catalytic mechanism and is widely used in antifolate drug screening."
+  },
+  {
+    "uniprot_id": "P00493",
+    "evidence": "Bacterial prototype of the thymidylate synthase family; possesses conserved active site residues for EC 2.1.1.45 activity and shares structural homology with eukaryotic CDC21."
+  },
+  {
+    "uniprot_id": "P28019",
+    "evidence": "Insect ortholog required for cell cycle progression; catalyzes the EC 2.1.1.45 reaction to maintain dTTP pools, functionally complementing yeast cdc21 mutants."
+  },
+  {
+    "uniprot_id": "P31154",
+    "evidence": "Nematode ortholog involved in nucleotide metabolism; functionally analogous to CDC21 with conserved EC 2.1.1.45 activity essential for rapid cell division."
+  },
+  {
+    "uniprot_id": "Q9C553",
+    "evidence": "Plant ortholog localized in the cytosol and chloroplasts; catalyzes dTMP synthesis via EC 2.1.1.45 and is vital for plant growth and DNA repair."
+  },
+  {
+    "uniprot_id": "P26672",
+    "evidence": "Fission yeast ortholog directly homologous to S. cerevisiae CDC21; shares identical cell-cycle regulated EC 2.1.1.45 function and genetic nomenclature."
+  },
+  {
+    "uniprot_id": "P49432",
+    "evidence": "Amphibian ortholog highly expressed in early embryos; provides dTMP via EC 2.1.1.45 activity to support rapid DNA replication, mirroring CDC21 function."
+  },
+  {
+    "uniprot_id": "P13922",
+    "evidence": "Slime mold ortholog essential for vegetative growth and development; catalyzes the EC 2.1.1.45 reaction and shares functional conservation with fungal CDC21."
+  }
+]

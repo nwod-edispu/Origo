@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human FDPS; reviewed farnesyl diphosphate synthase/geranyltranstransferase annotated with EC 2.5.1.10 and clear ortholog of yeast ERG20 in isoprenoid sterol-biosynthesis."
+  },
+  {
+    "uniprot_id": "P22939",
+    "evidence": "Escherichia coli IspA; reviewed trans-prenyltransferase annotated as farnesyl diphosphate synthase, catalyzing GPP + IPP to FPP, the bacterial functional equivalent of ERG20."
+  },
+  {
+    "uniprot_id": "Q09799",
+    "evidence": "Schizosaccharomyces pombe ERG20/FPP synthase homolog; fungal ortholog of S. cerevisiae ERG20 with conserved prenyltransferase motifs and sterol/isoprenoid pathway role."
+  },
+  {
+    "uniprot_id": "P49353",
+    "evidence": "Arabidopsis thaliana FPS1; plant farnesyl diphosphate synthase annotated for EC 2.5.1.10-like activity and supplies FPP for sterols/sesquiterpenes."
+  },
+  {
+    "uniprot_id": "Q38929",
+    "evidence": "Arabidopsis thaliana FPS2; paralogous plant FPP synthase with geranyltranstransferase activity, functionally redundant/related to FPS1 and ERG20."
+  },
+  {
+    "uniprot_id": "P08836",
+    "evidence": "Gallus gallus farnesyl diphosphate synthase; experimentally characterized vertebrate FPPS with conserved DDXXD catalytic motifs and same product as ERG20."
+  },
+  {
+    "uniprot_id": "Q920E5",
+    "evidence": "Mouse FDPS; mammalian ortholog of human FDPS/yeast ERG20, annotated as farnesyl diphosphate synthase in the mevalonate/isoprenoid pathway."
+  },
+  {
+    "uniprot_id": "P53798",
+    "evidence": "Rat farnesyl diphosphate synthase; vertebrate FDPS homolog associated with cholesterol/isoprenoid biosynthesis and expected EC 2.5.1.10 activity."
+  },
+  {
+    "uniprot_id": "P54383",
+    "evidence": "Bacillus subtilis IspA; bacterial farnesyl diphosphate synthase candidate with conserved trans-isoprenyl diphosphate synthase family motifs and FPP-biosynthetic role."
+  },
+  {
+    "uniprot_id": "Q99T13",
+    "evidence": "Staphylococcus aureus IspA/FPPS homolog; annotated/prenyltransferase-family enzyme in bacterial isoprenoid biosynthesis, functionally analogous to ERG20."
+  }
+]

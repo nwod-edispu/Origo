@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O24471",
+    "evidence": "Arabidopsis thaliana 4-coumarate-CoA ligase 2 (4CL2). Shares 83% sequence identity with O24540 (4CL1) and catalyzes the same reaction (EC 6.2.1.12) with a preference for 4-coumarate and caffeate."
+  },
+  {
+    "uniprot_id": "O24472",
+    "evidence": "Arabidopsis thaliana 4-coumarate-CoA ligase 3 (4CL3). Shares 61% sequence identity with O24540 and is functionally characterized to catalyze EC 6.2.1.12, playing a key role in flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P14912",
+    "evidence": "Petroselinum crispum (Parsley) 4-coumarate-CoA ligase. A highly characterized plant 4CL with high sequence homology to O24540, containing the conserved AMP-binding domain essential for EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "Q40664",
+    "evidence": "Solanum tuberosum (Potato) 4-coumarate-CoA ligase 1. Demonstrates high sequence similarity to O24540 and is experimentally verified to catalyze the activation of 4-coumarate to its CoA ester."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Petunia hybrida (Petunia) 4-coumarate-CoA ligase. Shares strong sequence conservation and functional identity with O24540, driving the activation of cinnamic acid derivatives in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "O24145",
+    "evidence": "Glycine max (Soybean) 4-coumarate-CoA ligase 1. Highly homologous to O24540, experimentally confirmed to exhibit EC 6.2.1.12 activity, and involved in lignin and phytoalexin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9FN35",
+    "evidence": "Arabidopsis thaliana oxo-phytodienoic acid-CoA ligase 1 (OPCL1/4CL-like 9). A closely related member of the AMP-binding enzyme superfamily that shares high sequence similarity and evolutionary lineage with O24540."
+  },
+  {
+    "uniprot_id": "Q68GH5",
+    "evidence": "Oryza sativa (Rice) 4-coumarate-CoA ligase 1. A well-characterized monocot ortholog of O24540 that catalyzes EC 6.2.1.12, essential for lignin biosynthesis in rice cell walls."
+  },
+  {
+    "uniprot_id": "Q0D7E7",
+    "evidence": "Oryza sativa (Rice) 4-coumarate-CoA ligase 2. Closely related paralog to Q68GH5 and ortholog to O24540, exhibiting conserved substrate-binding pockets and verified EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "P52723",
+    "evidence": "Pinus taeda (Loblolly pine) 4-coumarate-CoA ligase. A gymnosperm ortholog of O24540 with conserved catalytic residues and verified 4-coumarate-CoA ligase activity, representing evolutionary conservation of EC 6.2.1.12."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S725",
+    "evidence": "Reference 4CL from Arabidopsis thaliana; forms CoA thioesters of 4-coumarate and other hydroxycinnamates; EC 6.2.1.12/6.2.1.21."
+  },
+  {
+    "uniprot_id": "P31686",
+    "evidence": "4CL1 from Arabidopsis; directly characterized with EC 6.2.1.12 activity; activates 4-coumarate, caffeate, ferulate, and sinapate."
+  },
+  {
+    "uniprot_id": "P31687",
+    "evidence": "4CL2 from Arabidopsis; closely related paralog to Q9S725; same substrate scope and EC 6.2.1.12 classification."
+  },
+  {
+    "uniprot_id": "P31688",
+    "evidence": "4CL3 from Arabidopsis; additional paralog in the same family; confirmed 4-coumarate-CoA ligase activity."
+  },
+  {
+    "uniprot_id": "Q8L9K4",
+    "evidence": "4CL from Oryza sativa; functional ortholog of Arabidopsis 4CLs; catalyzes formation of hydroxycinnamoyl-CoA thioesters."
+  },
+  {
+    "uniprot_id": "Q9LEL0",
+    "evidence": "4CL from Nicotiana tabacum; characterized 4-coumarate-CoA ligase; phenylpropanoid pathway enzyme with identical EC."
+  },
+  {
+    "uniprot_id": "Q9M4W7",
+    "evidence": "4CL from Petroselinum crispum (parsley); historically one of the first characterized plant 4CLs; EC 6.2.1.12."
+  },
+  {
+    "uniprot_id": "Q9SS45",
+    "evidence": "4CL from Lithospermum erythrorhizon; involved in shikonin biosynthesis; confirmed 4-coumarate-CoA ligase activity."
+  },
+  {
+    "uniprot_id": "Q9M541",
+    "evidence": "4CL from Solanum tuberosum (potato); phenylpropanoid metabolism; characterized as 4-coumarate-CoA ligase."
+  },
+  {
+    "uniprot_id": "Q9FZ35",
+    "evidence": "4CL from Pinus taeda (loblolly pine); gymnosperm ortholog; activates 4-coumarate and coniferate; EC 6.2.1.12-like."
+  }
+]

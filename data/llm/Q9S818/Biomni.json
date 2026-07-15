@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P41090",
+    "evidence": "Flavanone 3-hydroxylase (F3H), EC 1.14.11.9, Vitis vinifera; Swiss-Prot reviewed. Direct ortholog of Q9S818: identical catalytic activity ((2S)-flavan-4-one + 2-oxoglutarate + O2 = (2R,3R)-dihydroflavonol + succinate + CO2), Fe2OG dioxygenase domain, Fe(II)/L-ascorbate cofactors, iron/ascorbate-dependent oxidoreductase family, flavonoid biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "Q06942",
+    "evidence": "Flavanone 3-hydroxylase (F3H), EC 1.14.11.9, Malus domestica; Swiss-Prot reviewed. Strict ortholog of Q9S818 with the same naringenin 3-dioxygenase reaction, Fe2OG dioxygenase domain, Fe(II)/L-ascorbate cofactors, flavonoid biosynthesis; functionally identical to F3H."
+  },
+  {
+    "uniprot_id": "P28038",
+    "evidence": "Flavanone 3-hydroxylase (F3H), EC 1.14.11.9, Hordeum vulgare; Swiss-Prot reviewed. Ortholog of Q9S818 sharing the Fe2OG dioxygenase domain, Fe(II)/L-ascorbate-dependent mechanism, and flavonoid biosynthesis pathway; monocot representative of the F3H family."
+  },
+  {
+    "uniprot_id": "Q07353",
+    "evidence": "Flavanone 3-hydroxylase (F3H), EC 1.14.11.9, Petunia hybrida; Swiss-Prot reviewed, direct protein sequencing evidence. Ortholog of Q9S818 with Fe2OG dioxygenase domain, Fe(II)/L-ascorbate cofactors, flavonoid biosynthesis; experimentally characterized F3H."
+  },
+  {
+    "uniprot_id": "Q96330",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase (FLS1), EC 1.14.11.9 + 1.14.20.6, Arabidopsis thaliana; Swiss-Prot reviewed. Bifunctional enzyme that directly carries EC 1.14.11.9 (F3H activity) plus flavonol synthase activity; Fe2OG dioxygenase domain, Fe(II)/L-ascorbate, iron/ascorbate-dependent oxidoreductase family, flavonoid biosynthesis; same pathway and organism as Q9S818."
+  },
+  {
+    "uniprot_id": "Q9FFQ5",
+    "evidence": "Flavonol synthase 3 (FLS3), EC 1.14.20.6, Arabidopsis thaliana; Swiss-Prot reviewed. 2-oxoglutarate-dependent flavonoid dioxygenase acting on dihydroflavonols (the direct products of F3H); Fe2OG dioxygenase domain, Fe(II) cofactor, iron/ascorbate-dependent oxidoreductase family; same flavonoid biosynthesis pathway as Q9S818."
+  },
+  {
+    "uniprot_id": "Q41452",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase, EC 1.14.11.9 + 1.14.20.6, Solanum tuberosum; Swiss-Prot reviewed. Bifunctional FLS/F3H retaining EC 1.14.11.9 activity; Fe2OG dioxygenase domain, Fe(II)/L-ascorbate-dependent mechanism, flavonoid biosynthesis; mechanistically and functionally tied to F3H."
+  },
+  {
+    "uniprot_id": "Q96323",
+    "evidence": "Leucoanthocyanidin dioxygenase / anthocyanidin synthase (LDOX/ANS), EC 1.14.20.4, Arabidopsis thaliana; Swiss-Prot reviewed. Fe(II)/2-oxoglutarate/ascorbate-dependent dioxygenase in flavonoid/anthocyanin biosynthesis; Fe2OG dioxygenase domain, iron/ascorbate-dependent oxidoreductase family; acts on leucoanthocyanidins downstream of F3H and shows low FLS activity, sharing F3H's mechanism and pathway."
+  },
+  {
+    "uniprot_id": "P51093",
+    "evidence": "Leucoanthocyanidin dioxygenase (LDOX/ANS), EC 1.14.20.4, Vitis vinifera; Swiss-Prot reviewed. Fe(II)/2-oxoglutarate/ascorbate-dependent dioxygenase oxidizing leucoanthocyanidins to anthocyanidins in flavonoid biosynthesis; Fe2OG dioxygenase domain, iron/ascorbate-dependent oxidoreductase family; same mechanism and pathway as F3H."
+  },
+  {
+    "uniprot_id": "Q7XZQ8",
+    "evidence": "Flavone synthase I (FNS I), EC 1.14.20.5, Petroselinum crispum; Swiss-Prot reviewed. Fe(II)/2-oxoglutarate/ascorbate-dependent dioxygenase converting flavanones (e.g., naringenin, the F3H substrate) to flavones via 2,3-desaturation; Fe2OG dioxygenase domain, iron/ascorbate-dependent oxidoreductase family, flavonoid biosynthesis; shares F3H's mechanism and acts on the same flavanone substrate class."
+  }
+]

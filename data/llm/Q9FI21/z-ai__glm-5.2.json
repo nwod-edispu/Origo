@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9SP05",
+    "evidence": "Direct ortholog in Papaver somniferum (opium poppy); experimentally characterized to catalyze the oxidative cyclization of (S)-reticuline to (S)-scoulerine (EC 1.21.3.3) in benzylisoquinoline alkaloid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9SWW5",
+    "evidence": "Characterized BBE in Coptis japonica; shares high sequence identity with Q9FI21 and performs the identical berberine bridge formation reaction."
+  },
+  {
+    "uniprot_id": "Q9SAJ0",
+    "evidence": "Orthologous BBE from Chelidonium majus; functionally validated in sanguinarine and chelidonine biosynthesis, catalyzing the same EC 1.21.3.3 reaction."
+  },
+  {
+    "uniprot_id": "B3EWE1",
+    "evidence": "BBE homolog from Thalictrum flavum; identified in benzylisoquinoline alkaloid pathways, possessing the conserved FAD-binding PCMC fold required for the oxidase activity."
+  },
+  {
+    "uniprot_id": "P31622",
+    "evidence": "(S)-tetrahydroprotoberberine oxidase (STOX) from Berberis stolonifera; a BBE-family FAD-dependent oxidase (EC 1.21.3.2) that shares the same structural fold and mechanistic oxidation of alkaloid substrates."
+  },
+  {
+    "uniprot_id": "Q8GVJ6",
+    "evidence": "Tetrahydrocannabinolic acid synthase (THCAS) from Cannabis sativa; structurally and mechanistically related BBE-like FAD-dependent oxidase (EC 1.21.3.8) catalyzing oxidative cyclization."
+  },
+  {
+    "uniprot_id": "Q8GVJ8",
+    "evidence": "Cannabidiolic acid synthase (CBDAS) from Cannabis sativa; another BBE-like FAD-dependent oxidase (EC 1.21.3.7) sharing the same protein family and oxidative cyclization mechanism."
+  },
+  {
+    "uniprot_id": "Q9SP06",
+    "evidence": "BBE-like 1 from Papaver somniferum; a paralog of Q9SP05 with high sequence similarity and conserved FAD-binding residues, indicating similar EC 1.21.3.3-like activity."
+  },
+  {
+    "uniprot_id": "Q9SAJ1",
+    "evidence": "BBE-like from Chelidonium majus; a paralog of Q9SAJ0, co-expressed in alkaloid-producing tissues, sharing the conserved FAD-dependent oxidase domain."
+  },
+  {
+    "uniprot_id": "Q8H0B8",
+    "evidence": "THCAS-like from Cannabis sativa; a close homolog of THCAS within the BBE-like oxidase family, retaining the FAD-binding domain and oxidative catalytic capabilities."
+  }
+]

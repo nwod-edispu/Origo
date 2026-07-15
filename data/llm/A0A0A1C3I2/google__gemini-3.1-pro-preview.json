@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04035",
+    "evidence": "Human HMG-CoA reductase, a well-characterized enzyme with EC 1.1.1.34 activity, sharing high sequence homology and functional conservation with other eukaryotic HMGRs."
+  },
+  {
+    "uniprot_id": "P01130",
+    "evidence": "Chinese hamster HMGR, experimentally validated to catalyze the conversion of HMG-CoA to mevalonate (EC 1.1.1.34)."
+  },
+  {
+    "uniprot_id": "P12703",
+    "evidence": "Mouse HMGR, a key rate-limiting enzyme in the mevalonate pathway with confirmed EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "P14773",
+    "evidence": "Rat HMGR, extensively studied for its role in cholesterol biosynthesis and possesses established EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "P12683",
+    "evidence": "Yeast HMG1, a primary HMG-CoA reductase in S. cerevisiae, functionally analogous to A0A0A1C3I2 in the mevalonate pathway."
+  },
+  {
+    "uniprot_id": "P12684",
+    "evidence": "Yeast HMG2, an isozyme of HMG1 in S. cerevisiae, exhibiting confirmed EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "P13703",
+    "evidence": "Arabidopsis thaliana HMGR1, a plant ortholog with EC 1.1.1.34 activity essential for isoprenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P48022",
+    "evidence": "Drosophila melanogaster HMGR, functionally conserved enzyme responsible for mevalonate production (EC 1.1.1.34)."
+  },
+  {
+    "uniprot_id": "P09610",
+    "evidence": "Fission yeast (S. pombe) HMGR, sharing conserved catalytic domains for EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "Q01581",
+    "evidence": "C. elegans HMGR ortholog, predicted and functionally characterized to have EC 1.1.1.34 activity in the nematode mevalonate pathway."
+  }
+]

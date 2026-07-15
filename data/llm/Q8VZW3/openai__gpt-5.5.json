@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P41088",
+    "evidence": "Reviewed plant chalcone--flavanone isomerase/TT5; annotated with EC 5.5.1.6 and participates in flavonoid biosynthesis, making it a direct functional homolog of CHI Q8VZW3."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Reviewed Medicago chalcone--flavanone isomerase isoenzyme; annotated EC 5.5.1.6 and catalyzes chalcone-to-flavanone cyclization in the same CHI/flavonoid pathway."
+  },
+  {
+    "uniprot_id": "P28013",
+    "evidence": "Reviewed CHI isoform closely related to P28012; annotated as chalcone--flavanone isomerase with EC 5.5.1.6, supporting CHI-like catalytic activity."
+  },
+  {
+    "uniprot_id": "P11651",
+    "evidence": "Reviewed Petunia chalcone--flavanone isomerase; experimentally established CHI-family enzyme with EC 5.5.1.6 activity in anthocyanin/flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P14721",
+    "evidence": "Reviewed Antirrhinum chalcone--flavanone isomerase; annotated EC 5.5.1.6 and functionally equivalent to CHI enzymes that produce flavanones from chalcones."
+  },
+  {
+    "uniprot_id": "P19171",
+    "evidence": "Reviewed plant chalcone--flavanone isomerase; UniProt functional annotation links it to EC 5.5.1.6 and flavonoid/anthocyanin biosynthesis."
+  },
+  {
+    "uniprot_id": "P51103",
+    "evidence": "UniProt CHI-family protein annotated as chalcone--flavanone isomerase; shares the defining function of EC 5.5.1.6 enzymes in converting chalcones to flavanones."
+  },
+  {
+    "uniprot_id": "P51104",
+    "evidence": "UniProt-annotated chalcone--flavanone isomerase candidate; CHI-family membership and EC 5.5.1.6-type annotation support functional relatedness to Q8VZW3."
+  },
+  {
+    "uniprot_id": "Q42807",
+    "evidence": "Plant CHI homolog annotated in UniProt as chalcone--flavanone isomerase; selected because it is assigned/associated with EC 5.5.1.6-like flavonoid-biosynthetic activity."
+  },
+  {
+    "uniprot_id": "Q43641",
+    "evidence": "UniProt plant chalcone--flavanone isomerase homolog; CHI-family annotation and flavonoid pathway role support likely EC 5.5.1.6-like activity related to Q8VZW3."
+  }
+]

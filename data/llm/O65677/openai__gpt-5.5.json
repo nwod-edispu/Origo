@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P93045",
+    "evidence": "Arabidopsis FAE1/KCS18; close KCS-family paralog of KCS17 in the same VLCFA elongation clade, annotated as 3-ketoacyl-CoA synthase and experimentally associated with seed fatty-acid elongation, consistent with EC 2.3.1.199-like condensing activity."
+  },
+  {
+    "uniprot_id": "Q42369",
+    "evidence": "Arabidopsis CER6/CUT1/KCS6; well-characterized very-long-chain 3-ketoacyl-CoA synthase required for cuticular-wax VLCFA elongation, making it a strong EC 2.3.1.199-like functional relative of KCS17."
+  },
+  {
+    "uniprot_id": "Q9MAM3",
+    "evidence": "Arabidopsis KCS1; annotated 3-ketoacyl-CoA synthase/paralog in the KCS family, implicated in VLCFA biosynthesis and expected to catalyze malonyl-CoA-dependent acyl-CoA condensation like KCS17."
+  },
+  {
+    "uniprot_id": "Q9ZUL5",
+    "evidence": "Arabidopsis KCS2/DAISY; KCS-family elongase component involved in VLCFA/suberin-associated lipid elongation, sharing the characteristic 3-ketoacyl-CoA synthase function related to KCS17."
+  },
+  {
+    "uniprot_id": "Q9LQQ7",
+    "evidence": "Arabidopsis KCS3-like KCS paralog; annotated/named as a 3-ketoacyl-CoA synthase and belongs to the same plant fatty-acid elongase condensing-enzyme family as KCS17."
+  },
+  {
+    "uniprot_id": "Q9C6K5",
+    "evidence": "Arabidopsis KCS5/CER60-like paralog; KCS-domain protein functionally linked to very-long-chain fatty-acid/cuticular-lipid elongation, supporting EC 2.3.1.199-like activity."
+  },
+  {
+    "uniprot_id": "Q9ZVI7",
+    "evidence": "Arabidopsis KCS8; member of the KCS elongase family, predicted ER membrane condensing enzyme for VLCFA synthesis and therefore functionally related to KCS17."
+  },
+  {
+    "uniprot_id": "Q9LZJ3",
+    "evidence": "Arabidopsis KCS19; annotated 3-ketoacyl-CoA synthase-family protein with conserved KCS catalytic role in VLCFA elongation, making it a plausible EC 2.3.1.199-like candidate."
+  },
+  {
+    "uniprot_id": "Q9FZ48",
+    "evidence": "Arabidopsis KCS20/CER60-related protein; KCS-family enzyme associated with very-long-chain lipid/wax biosynthesis, sharing the same biochemical class as KCS17."
+  },
+  {
+    "uniprot_id": "Q9FKW6",
+    "evidence": "Arabidopsis KCS21; 3-ketoacyl-CoA synthase paralog in the VLCFA elongation system, expected to perform the KCS condensation step analogous to EC 2.3.1.199 and related to KCS17."
+  }
+]

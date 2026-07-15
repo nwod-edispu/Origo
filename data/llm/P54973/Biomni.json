@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q44262",
+    "evidence": "Swiss-Prot reviewed CrtZ from Paracoccus sp. PC1; EC 1.14.15.24; GO:0010291 beta-carotene 3-hydroxylase activity; catalyzes beta-carotene->zeaxanthin via beta-cryptoxanthin (ferredoxin/Fe(II)); astaxanthin biosynthesis pathway; 88.9% sequence identity to P54973 (same genus, non-heme diiron, IPR045019/IPR006694)."
+  },
+  {
+    "uniprot_id": "P21688",
+    "evidence": "Swiss-Prot reviewed CrtZ from Pantoea ananas; EC 1.14.15.24; GO:0010291 beta-carotene 3-hydroxylase activity; catalyzes beta-carotene->zeaxanthin; zeaxanthin biosynthesis pathway; 58.5% sequence identity to P54973; non-heme diiron fatty acid hydroxylase family (IPR045019/IPR006694)."
+  },
+  {
+    "uniprot_id": "Q9SZZ8",
+    "evidence": "Swiss-Prot reviewed Beta-carotene 3-hydroxylase 1 (BCH1) from Arabidopsis thaliana; PE1 (protein-level evidence); EC 1.14.15.24; GO:0010291; experimentally characterized non-heme diiron monooxygenase specific for beta-ring hydroxylation of beta-carotene; 40.7% identity to P54973; IPR045019/IPR006694."
+  },
+  {
+    "uniprot_id": "O49815",
+    "evidence": "Swiss-Prot reviewed Beta-carotene hydroxylase 1 from Capsicum annuum (pepper); PE1 (protein-level evidence); EC 1.14.15.24; GO:0010291; experimentally characterized non-heme diiron monooxygenase for beta-ring hydroxylation; 39.1% identity to P54973; IPR045019/IPR006694."
+  },
+  {
+    "uniprot_id": "Q9SPK6",
+    "evidence": "Swiss-Prot reviewed CrtZ from Haematococcus lacustris (green alga); PE2 (transcript-level); EC 1.14.15.24; GO:0010291; non-heme diiron monooxygenase hydroxylating beta-ring of beta-carotene and canthaxanthin in astaxanthin biosynthesis; 40.7% identity to P54973; IPR045019/IPR006694."
+  },
+  {
+    "uniprot_id": "B3SGL0",
+    "evidence": "Swiss-Prot reviewed Beta-carotene 3-hydroxylase (BHY) from Gentiana lutea; PE2 (transcript-level); EC 1.14.15.24; GO:0010291; non-heme diiron monooxygenase for beta-ring hydroxylation in xanthophyll biosynthesis; 39.0% identity to P54973; IPR045019."
+  },
+  {
+    "uniprot_id": "O49814",
+    "evidence": "Swiss-Prot reviewed Beta-carotene hydroxylase 2 from Capsicum annuum; PE1 (protein-level evidence); EC 1.14.15.24; GO:0010291; experimentally characterized non-heme diiron monooxygenase for beta-ring hydroxylation; 35.1% identity to P54973; IPR045019."
+  },
+  {
+    "uniprot_id": "Q9LTG0",
+    "evidence": "Swiss-Prot reviewed Beta-carotene 3-hydroxylase 2 (BCH2) from Arabidopsis thaliana; PE2 (transcript-level); EC 1.14.15.24; GO:0010291; non-heme diiron monooxygenase specific for beta-ring hydroxylation of beta-carotene; 33.3% identity to P54973; IPR045019/IPR006694."
+  },
+  {
+    "uniprot_id": "Q93VK5",
+    "evidence": "Swiss-Prot reviewed CYP97A3 (LUTEIN DEFICIENT 5) from Arabidopsis thaliana; PE1 (protein-level evidence); GO:0010291 beta-carotene 3-hydroxylase activity; heme-containing cytochrome P450 specific for beta-ring hydroxylation of alpha- and beta-carotene in xanthophyll biosynthesis; BRENDA lists CYP97A3 under EC 1.14.15.24; 35.9% identity to P54973; P450 family (PF00067)."
+  },
+  {
+    "uniprot_id": "Q746J6",
+    "evidence": "Thermus thermophilus HB27 CYP175A1; PE1 (protein-level evidence); PDB structure 1N97; cytochrome P450 (PF00067) with demonstrated beta-carotene hydroxylase activity (beta-carotene->beta-cryptoxanthin->zeaxanthin) reconstituted in vitro with ferredoxin/flavodoxin; BRENDA assigns EC 1.14.15.24; 34.6% identity to P54973; ferredoxin-dependent like CrtZ."
+  }
+]

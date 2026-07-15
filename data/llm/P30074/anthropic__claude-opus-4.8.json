@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30074",
+    "evidence": "Reference chalcone synthase (CHS) from Hordeum vulgare; canonical EC 2.3.1.74 naringenin-chalcone synthase activity, type III PKS."
+  },
+  {
+    "uniprot_id": "P13114",
+    "evidence": "Petroselinum crispum chalcone synthase; well-characterized EC 2.3.1.74 enzyme condensing 4-coumaroyl-CoA with malonyl-CoA."
+  },
+  {
+    "uniprot_id": "P51070",
+    "evidence": "Petunia hybrida chalcone synthase, type III PKS catalyzing naringenin-chalcone formation, functionally homologous to CHS."
+  },
+  {
+    "uniprot_id": "P30078",
+    "evidence": "Antirrhinum majus chalcone synthase; classic CHS family enzyme with EC 2.3.1.74 activity."
+  },
+  {
+    "uniprot_id": "P48386",
+    "evidence": "Arabidopsis thaliana chalcone synthase (TT4); central flavonoid biosynthesis enzyme with naringenin-chalcone synthase activity."
+  },
+  {
+    "uniprot_id": "P23509",
+    "evidence": "Glycine max (soybean) chalcone synthase; EC 2.3.1.74, condenses coumaroyl-CoA and malonyl-CoA."
+  },
+  {
+    "uniprot_id": "P53799",
+    "evidence": "Pinus sylvestris chalcone synthase; conifer CHS with EC 2.3.1.74 activity in flavonoid pathway."
+  },
+  {
+    "uniprot_id": "P16108",
+    "evidence": "Zea mays chalcone synthase (C2); type III PKS catalyzing chalcone synthesis, functionally related to CHS."
+  },
+  {
+    "uniprot_id": "P30077",
+    "evidence": "Vitis vinifera chalcone synthase; EC 2.3.1.74 enzyme, key for grape flavonoid/anthocyanin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q43012",
+    "evidence": "Medicago sativa chalcone synthase 2; characterized type III PKS with naringenin-chalcone synthase activity."
+  }
+]

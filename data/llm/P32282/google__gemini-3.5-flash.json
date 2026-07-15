@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P00452",
+    "evidence": "Escherichia coli ribonucleoside-diphosphate reductase subunit alpha (NrdA). Shares extremely high sequence identity and identical EC 1.17.4.1 activity with the query protein."
+  },
+  {
+    "uniprot_id": "P21893",
+    "evidence": "Salmonella typhimurium ribonucleoside-diphosphate reductase subunit alpha (NrdA). Highly conserved bacterial homolog that functions as the catalytic large subunit of class Ia RNR."
+  },
+  {
+    "uniprot_id": "P13435",
+    "evidence": "Pseudomonas aeruginosa ribonucleoside-diphosphate reductase subunit alpha (NrdA). Bacterial homolog belonging to the class Ia ribonucleoside-diphosphate reductase family, catalyzing EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P07607",
+    "evidence": "Enterobacteria phage T4 ribonucleoside-diphosphate reductase large subunit (NrdA). Viral homolog sharing conserved catalytic residues and mechanism for EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P23919",
+    "evidence": "Homo sapiens ribonucleoside-diphosphate reductase large subunit (RRM1). Human homolog that catalyzes the rate-limiting step of dNTP synthesis (EC 1.17.4.1) and is functionally related to NrdA."
+  },
+  {
+    "uniprot_id": "P07742",
+    "evidence": "Mus musculus ribonucleoside-diphosphate reductase large subunit (Rrm1). Mouse homolog of the ribonucleotide reductase large subunit, sharing high sequence conservation and EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "Q01589",
+    "evidence": "Saccharomyces cerevisiae ribonucleoside-diphosphate reductase large chain 1 (RNR1). Major eukaryotic large subunit isoform in yeast, functionally related to NrdA with EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Saccharomyces cerevisiae ribonucleoside-diphosphate reductase large chain 2 (RNR3). Alternative DNA damage-inducible large subunit isoform in yeast, possessing EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "Q06266",
+    "evidence": "Schizosaccharomyces pombe ribonucleoside-diphosphate reductase large subunit (cdc22). Fission yeast large subunit of ribonucleoside-diphosphate reductase, essential for dNTP synthesis (EC 1.17.4.1)."
+  },
+  {
+    "uniprot_id": "O35684",
+    "evidence": "Rattus norvegicus ribonucleoside-diphosphate reductase large subunit (Rrm1). Rat homolog of the large subunit of ribonucleoside-diphosphate reductase, exhibiting EC 1.17.4.1 activity."
+  }
+]

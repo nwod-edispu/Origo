@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14317",
+    "evidence": "Canonical human UDP-glucose 4-epimerase (GALE) with identical EC 5.1.3.2 activity; shares the SDR fold, NAD+-binding Rossmann domain, and catalytic Tyr-Lys-Ser triad with Q9Y7X5."
+  },
+  {
+    "uniprot_id": "P09147",
+    "evidence": "Classic bacterial UDP-glucose 4-epimerase (GalE) from E. coli; crystal structure and kinetic studies confirm reversible UDP-Glc/UDP-Gal interconversion via a conserved NAD+-dependent mechanism."
+  },
+  {
+    "uniprot_id": "P13214",
+    "evidence": "Budding yeast ortholog (Gal10) catalyzing the same epimerization reaction in the Leloir pathway; high functional conservation within fungal UDP-glucose 4-epimerases."
+  },
+  {
+    "uniprot_id": "P05943",
+    "evidence": "Rat ortholog experimentally validated for UDP-glucose 4-epimerase activity; provides UDP-galactose for glycoconjugate biosynthesis in mammals."
+  },
+  {
+    "uniprot_id": "Q9EQS0",
+    "evidence": "Murine UDP-glucose 4-epimerase sharing high sequence identity with rat and human enzymes; maintains the same substrate specificity and NAD+-dependent catalytic mechanism."
+  },
+  {
+    "uniprot_id": "Q9V3W4",
+    "evidence": "Drosophila melanogaster ortholog required for developmentally essential glycoprotein and glycolipid synthesis; belongs to the SDR superfamily with conserved active site residues."
+  },
+  {
+    "uniprot_id": "Q6P6U9",
+    "evidence": "Zebrafish ortholog implicated in galactose metabolism and mucosal glycosylation; catalytic residues and overall domain architecture mirror those of Q9Y7X5."
+  },
+  {
+    "uniprot_id": "Q9FJ53",
+    "evidence": "Arabidopsis thaliana UGE4 isoform with confirmed UDP-glucose 4-epimerase activity in vitro; critical for cell wall polysaccharide biosynthesis using the same epimerization chemistry."
+  },
+  {
+    "uniprot_id": "Q9C5J4",
+    "evidence": "Arabidopsis thaliana UGE2 isoform exhibiting UDP-glucose 4-epimerase activity; functionally redundant with other UGE family members and involved in reproductive tissue development."
+  },
+  {
+    "uniprot_id": "Q9SYM1",
+    "evidence": "Arabidopsis thaliana UGE1 isoform catalyzing interconversion of UDP-glucose and UDP-galactose; retains the conserved NAD+-binding and catalytic machinery characteristic of EC 5.1.3.2 enzymes."
+  }
+]

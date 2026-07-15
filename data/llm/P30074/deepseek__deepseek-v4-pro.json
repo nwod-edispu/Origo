@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P13114",
+    "evidence": "Annotated as chalcone synthase (EC 2.3.1.74) in UniProt; shares >85% sequence identity with Medicago sativa CHS (P30074); key enzyme of flavonoid biosynthesis in Arabidopsis thaliana."
+  },
+  {
+    "uniprot_id": "P08894",
+    "evidence": "Chalcone synthase from Petunia hybrida with EC 2.3.1.74; high homology to P30074; well-characterized role in anthocyanin pigmentation."
+  },
+  {
+    "uniprot_id": "P24824",
+    "evidence": "Maize chalcone synthase C2 (EC 2.3.1.74); functionally equivalent to P30074 in flavonoid pathway; sequence identity >80%."
+  },
+  {
+    "uniprot_id": "Q9FZ87",
+    "evidence": "Glycine max chalcone synthase 1 (EC 2.3.1.74); legume CHS closely related to alfalfa CHS; catalyzes naringenin chalcone formation."
+  },
+  {
+    "uniprot_id": "P51090",
+    "evidence": "Vitis vinifera chalcone synthase (EC 2.3.1.74); high similarity to P30074; essential for grape flavonoid production."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Barley chalcone synthase (EC 2.3.1.74); ortholog of P30074; involved in phytoalexin and anthocyanin synthesis."
+  },
+  {
+    "uniprot_id": "Q6Z2P9",
+    "evidence": "Oryza sativa chalcone synthase (EC 2.3.1.74); shares conserved type III PKS domain with P30074; functions in rice flavonoid pathway."
+  },
+  {
+    "uniprot_id": "P23420",
+    "evidence": "Tomato chalcone synthase (EC 2.3.1.74); high sequence identity to P30074; required for flavonol and anthocyanin biosynthesis."
+  },
+  {
+    "uniprot_id": "P30075",
+    "evidence": "Pea chalcone synthase 1 (EC 2.3.1.74); legume CHS with >90% identity to P30074; catalyzes the same committed step in flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M2Y0",
+    "evidence": "Medicago truncatula chalcone synthase (EC 2.3.1.74); ortholog from a closely related legume species; functionally interchangeable with P30074."
+  }
+]

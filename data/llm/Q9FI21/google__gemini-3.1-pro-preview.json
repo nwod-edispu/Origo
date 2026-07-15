@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P32017",
+    "evidence": "Characterized berberine bridge enzyme (BBE) from Eschscholzia californica; directly exhibits EC 1.21.3.3 activity by catalyzing the conversion of (S)-reticuline to (S)-scoulerine."
+  },
+  {
+    "uniprot_id": "P47175",
+    "evidence": "Berberine bridge enzyme from Papaver somniferum (opium poppy); a well-characterized ortholog with confirmed EC 1.21.3.3 reticuline oxidase activity."
+  },
+  {
+    "uniprot_id": "Q6WPC8",
+    "evidence": "Berberine bridge enzyme from Thalictrum flavum; functionally characterized to possess EC 1.21.3.3 activity in benzylisoquinoline alkaloid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9S7K4",
+    "evidence": "BBE-like protein 15 from Arabidopsis thaliana; shares a highly conserved FAD-binding domain and structural topology with classic berberine bridge enzymes."
+  },
+  {
+    "uniprot_id": "Q9FUB7",
+    "evidence": "BBE-like protein 11 from Arabidopsis thaliana; a functionally related FAD-linked oxidase belonging to the same structural family as Q9FI21."
+  },
+  {
+    "uniprot_id": "Q9FUB8",
+    "evidence": "BBE-like protein 12 from Arabidopsis thaliana; exhibits the characteristic bicovalent FAD-attachment motif found in EC 1.21.3.3 enzymes."
+  },
+  {
+    "uniprot_id": "Q9FUB9",
+    "evidence": "BBE-like protein 13 from Arabidopsis thaliana; part of the plant BBE-like oxidoreductase family, sharing significant sequence homology with reticuline oxidases."
+  },
+  {
+    "uniprot_id": "Q9LVA0",
+    "evidence": "BBE-like protein 18 from Arabidopsis thaliana; contains the conserved BBE domain (Pfam: PF08031) indicative of similar oxidoreductase activity."
+  },
+  {
+    "uniprot_id": "Q9LVA1",
+    "evidence": "BBE-like protein 19 from Arabidopsis thaliana; structurally related to BBEs, utilizing a similar FAD-dependent mechanism for substrate oxidation."
+  },
+  {
+    "uniprot_id": "Q9LVA2",
+    "evidence": "BBE-like protein 20 from Arabidopsis thaliana; a paralog of Q9FI21 that maintains the core catalytic architecture required for BBE-like oxidative cyclization."
+  }
+]

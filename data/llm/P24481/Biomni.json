@@ -1,0 +1,102 @@
+[
+  {
+    "uniprot_id": "P11544",
+    "protein_name": "Phenylalanine/tyrosine ammonia-lyase",
+    "organism": "Rhodotorula toruloides",
+    "ec_number": "4.3.1.25",
+    "relationship_type": "Bifunctional PAL/TAL (EC 4.3.1.25) with PAL activity",
+    "sequence_identity_to_P24481_pct": 34.7,
+    "pdb_ids": ["1T6J", "1T6P", "1Y2M"],
+    "evidence": "Bifunctional phenylalanine/tyrosine ammonia-lyase (EC 4.3.1.25) with direct PAL activity on L-phenylalanine; experimentally characterized at the protein level. Crystal structures available (PDB: 1T6J, 1Y2M). MIO-dependent aromatic amino acid lyase family; 34.7% global sequence identity to P24481. Same homotetrameric fold and catalytic mechanism as parsley PAL."
+  },
+  {
+    "uniprot_id": "P35510",
+    "protein_name": "Phenylalanine ammonia-lyase 1",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "4.3.1.24",
+    "relationship_type": "Direct PAL ortholog (EC 4.3.1.24)",
+    "sequence_identity_to_P24481_pct": 81.6,
+    "pdb_ids": [],
+    "evidence": "Phenylalanine ammonia-lyase 1 (EC 4.3.1.24) from Arabidopsis thaliana, a direct PAL ortholog and the canonical model dicot PAL; experimentally characterized at the protein level. Highest sequence identity to P24481 among candidates (81.6%), consistent with conserved plant PAL function in the phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "B2J528",
+    "protein_name": "Phenylalanine ammonia-lyase",
+    "organism": "Nostoc punctiforme (strain ATCC 29133 / PCC 73102)",
+    "ec_number": "4.3.1.24",
+    "relationship_type": "Direct PAL ortholog (EC 4.3.1.24)",
+    "sequence_identity_to_P24481_pct": 28.3,
+    "pdb_ids": ["2NYF"],
+    "evidence": "Phenylalanine ammonia-lyase (EC 4.3.1.24) from the cyanobacterium Nostoc punctiforme; experimentally characterized at the protein level with a crystal structure (PDB: 2NYF). A bacterial PAL demonstrating that EC 4.3.1.24 activity exists outside plants; 28.3% identity to P24481 but shares the MIO cofactor and lyase mechanism."
+  },
+  {
+    "uniprot_id": "A0A4Y6HUD7",
+    "protein_name": "Phenylalanine ammonia-lyase 2",
+    "organism": "Pleurotus ostreatus",
+    "ec_number": "4.3.1.24",
+    "relationship_type": "Direct PAL ortholog (EC 4.3.1.24)",
+    "sequence_identity_to_P24481_pct": 32.8,
+    "pdb_ids": [],
+    "evidence": "Phenylalanine ammonia-lyase 2 (EC 4.3.1.24) from the basidiomycete fungus Pleurotus ostreatus; experimentally characterized at the protein level. A fungal PAL, expanding PAL-like activity into Fungi; 32.8% identity to P24481, same MIO-dependent lyase family."
+  },
+  {
+    "uniprot_id": "Q68G84",
+    "protein_name": "Phenylalanine aminomutase (L-beta-phenylalanine forming)",
+    "organism": "Taxus chinensis",
+    "ec_number": "4.3.1.24,5.4.3.10",
+    "relationship_type": "MIO-family aminomutase with PAL/lyase activity (EC 5.4.3.x / 4.3.1.x)",
+    "sequence_identity_to_P24481_pct": 43.1,
+    "pdb_ids": ["2YII", "4BAA", "4BAB", "4C5R", "4C5S", "4C5U", "4C6G", "4CQ5", "4V2Q", "4V2R"],
+    "evidence": "Phenylalanine aminomutase (PAM; EC 5.4.3.10) from Taxus chinensis that also carries PAL alternative activity (EC 4.3.1.24). Extensively characterized with 10 crystal structures (PDB: 2YII, 4BAA, 4C5S, others). Referenced directly in P24481's UniProt annotation for active-site/MIO features; 43.1% identity to P24481. PAMs are engineerable into beta-phenylalanine ammonia-lyases, confirming 4.3.1.24-like activity potential."
+  },
+  {
+    "uniprot_id": "Q3IWB0",
+    "protein_name": "Tyrosine ammonia-lyase",
+    "organism": "Cereibacter sphaeroides (strain ATCC 17023 / DSM 158 / JCM 6121 / CCUG 31486 / LMG 2827 / NBFC 12203 / NCIMB 8253 / ATH 2.4.1.)",
+    "ec_number": "4.3.1.23",
+    "relationship_type": "MIO-family tyrosine ammonia-lyase (EC 4.3.1.23), switchable to PAL activity",
+    "sequence_identity_to_P24481_pct": 23.3,
+    "pdb_ids": ["2O6Y", "2O78", "2O7B", "2O7D", "2O7E", "2O7F"],
+    "evidence": "Tyrosine ammonia-lyase (RsTAL; EC 4.3.1.23) from Cereibacter sphaeroides; experimentally characterized with high-resolution structures (PDB: 2O6Y, 2O78). Substrate specificity is switchable from tyrosine to phenylalanine by the H89F mutation, demonstrating 4.3.1.24-like activity; 23.3% identity to P24481 but conserved MIO catalytic machinery."
+  },
+  {
+    "uniprot_id": "Q8VXG7",
+    "protein_name": "Phenylalanine/tyrosine ammonia-lyase",
+    "organism": "Zea mays",
+    "ec_number": "4.3.1.25",
+    "relationship_type": "Bifunctional PAL/TAL (EC 4.3.1.25) with PAL activity",
+    "sequence_identity_to_P24481_pct": 65.6,
+    "pdb_ids": [],
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase (EC 4.3.1.25) from Zea mays, a bifunctional plant PAL/TAL with demonstrated PAL activity; experimentally characterized at the protein level. 65.6% identity to P24481; monocot representative of the plant PAL family."
+  },
+  {
+    "uniprot_id": "Q8GMG0",
+    "protein_name": "MIO-dependent tyrosine 2,3-aminomutase",
+    "organism": "Streptomyces globisporus",
+    "ec_number": "4.3.1.23,5.4.3.6",
+    "relationship_type": "MIO-family aminomutase with PAL/lyase activity (EC 5.4.3.x / 4.3.1.x)",
+    "sequence_identity_to_P24481_pct": 24.6,
+    "pdb_ids": ["2OHY", "2QVE", "2RJR", "2RJS", "3KDY", "3KDZ"],
+    "evidence": "MIO-dependent tyrosine 2,3-aminomutase (SgTAM; EC 5.4.3.6, alternative EC 4.3.1.23) from Streptomyces globisporus; experimentally characterized with crystal structures (PDB: 2OHY, 2QVE). Shares the MIO cofactor and the aryl-acid lyase intermediate with PAL; 24.6% identity to P24481. TAMs are engineerable toward lyase activity, supporting 4.3.1.24-like potential."
+  },
+  {
+    "uniprot_id": "P21310",
+    "protein_name": "Histidine ammonia-lyase",
+    "organism": "Pseudomonas putida",
+    "ec_number": "4.3.1.3",
+    "relationship_type": "MIO-family histidine ammonia-lyase (EC 4.3.1.3), same PAL/histidase family",
+    "sequence_identity_to_P24481_pct": 24.8,
+    "pdb_ids": ["1B8F", "1EB4", "1GK2", "1GK3", "1GKJ", "1GKM"],
+    "evidence": "Histidine ammonia-lyase (PpHAL; EC 4.3.1.3) from Pseudomonas putida, the founding structurally characterized MIO enzyme (PDB: 1B8F, 1GKM at 1.0 A). Defines the S1/S2 substrate-specificity switch positions shared with PAL; 24.8% identity to P24481. Same PAL/histidase family and MIO mechanism."
+  },
+  {
+    "uniprot_id": "P42357",
+    "protein_name": "Histidine ammonia-lyase",
+    "organism": "Homo sapiens",
+    "ec_number": "4.3.1.3",
+    "relationship_type": "MIO-family histidine ammonia-lyase (EC 4.3.1.3), same PAL/histidase family",
+    "sequence_identity_to_P24481_pct": 24.7,
+    "pdb_ids": [],
+    "evidence": "Histidine ammonia-lyase (histidase; EC 4.3.1.3) from Homo sapiens; experimentally characterized at the protein level. Metazoan member of the PAL/histidase MIO family (P24481 is annotated 'Belongs to the PAL/histidase family'); 24.7% identity to P24481. Clinically relevant (histidinemia); same autocatalytic MIO cofactor and elimination mechanism."
+  }
+]

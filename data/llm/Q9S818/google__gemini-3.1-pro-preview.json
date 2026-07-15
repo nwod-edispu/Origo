@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P51092",
+    "evidence": "Characterized Flavanone 3-hydroxylase (F3H) from Petunia hybrida, experimentally shown to catalyze the 3-hydroxylation of flavanones and shares high sequence identity with Arabidopsis F3H."
+  },
+  {
+    "uniprot_id": "Q08704",
+    "evidence": "Maize (Zea mays) F3H, functionally characterized in vivo and in vitro to possess EC 1.14.11.9 activity, playing a key role in the anthocyanin biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "P93722",
+    "evidence": "Grapevine (Vitis vinifera) F3H, essential for flavonoid and anthocyanin production in grapes, containing the conserved 2-oxoglutarate-dependent dioxygenase domains."
+  },
+  {
+    "uniprot_id": "P93736",
+    "evidence": "Tea plant (Camellia sinensis) F3H, experimentally verified to convert naringenin to dihydrokaempferol, a crucial step in catechin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q05964",
+    "evidence": "Carnation (Dianthus caryophyllus) F3H, cloned and biochemically characterized for its specific role in flower pigmentation via the flavonoid pathway."
+  },
+  {
+    "uniprot_id": "P28038",
+    "evidence": "Barley (Hordeum vulgare) F3H, functionally validated to possess flavanone 3-hydroxylase activity involved in the synthesis of proanthocyanidins and anthocyanins."
+  },
+  {
+    "uniprot_id": "Q9XJ25",
+    "evidence": "Tomato (Solanum lycopersicum) F3H, functionally validated in the flavonoid pathway of tomato fruits, sharing the same catalytic mechanism as Q9S818."
+  },
+  {
+    "uniprot_id": "O24430",
+    "evidence": "Apple (Malus domestica) F3H, a characterized enzyme responsible for dihydroflavonol synthesis in apple skin, directly orthologous to Arabidopsis F3H."
+  },
+  {
+    "uniprot_id": "P93333",
+    "evidence": "Alfalfa (Medicago sativa) F3H, active in the legume-specific flavonoid pathways, experimentally confirmed to exhibit EC 1.14.11.9 activity."
+  },
+  {
+    "uniprot_id": "Q05962",
+    "evidence": "Snapdragon (Antirrhinum majus) F3H, one of the earliest cloned and biochemically characterized flavanone 3-hydroxylases, serving as a reference for EC 1.14.11.9 activity."
+  }
+]

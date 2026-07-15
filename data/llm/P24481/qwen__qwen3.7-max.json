@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P42357",
+    "evidence": "MIO-dependent lyase that shares the conserved Ala-Ser-Gly MIO-forming motif and core structural fold with parsley PAL (P24481); specifically catalyzes L-histidine deamination (EC 4.3.1.24)."
+  },
+  {
+    "uniprot_id": "P42358",
+    "evidence": "Mammalian HAL ortholog possessing the characteristic MIO cofactor and alpha/beta fold homologous to plant PALs; strictly exhibits EC 4.3.1.24 activity in histidine catabolism."
+  },
+  {
+    "uniprot_id": "Q9CQ68",
+    "evidence": "Murine HAL structurally and mechanistically related to PAL via the MIO electrophilic cofactor; catalyzes the first step of histidine degradation (EC 4.3.1.24)."
+  },
+  {
+    "uniprot_id": "P21336",
+    "evidence": "Well-characterized bacterial HAL whose crystal structures confirm the conserved MIO-containing active site and structural homology to PAL; highly specific for EC 4.3.1.24 activity."
+  },
+  {
+    "uniprot_id": "P14315",
+    "evidence": "Bacterial histidase (HutH) that shares the MIO-dependent catalytic mechanism and overall tetrameric architecture with PAL; mediates the EC 4.3.1.24 reaction."
+  },
+  {
+    "uniprot_id": "P06994",
+    "evidence": "Contains the conserved ASG tripeptide for MIO formation identical to that in PAL; extensively studied for its EC 4.3.1.24 catalytic mechanism converting histidine to urocanate."
+  },
+  {
+    "uniprot_id": "Q9I3X2",
+    "evidence": "Pseudomonad HAL encoded by the hut operon; shares the MIO-dependent lyase fold with plant PALs and exhibits specific EC 4.3.1.24 ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "Q9V3Y5",
+    "evidence": "Invertebrate HAL that maintains the conserved MIO cofactor and structural homology to the PAL/HAL superfamily; specifically catalyzes EC 4.3.1.24."
+  },
+  {
+    "uniprot_id": "Q9U9Q2",
+    "evidence": "Nematode HAL possessing the characteristic MIO-forming motif and tetrameric structure shared with PAL; specific for L-histidine deamination (EC 4.3.1.24)."
+  },
+  {
+    "uniprot_id": "Q5F4C2",
+    "evidence": "Avian HAL representing an evolutionarily conserved MIO-dependent ammonia-lyase that shares the core catalytic domain with plant PALs; mediates EC 4.3.1.24 activity."
+  }
+]

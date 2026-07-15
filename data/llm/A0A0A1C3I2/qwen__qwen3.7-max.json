@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04035",
+    "evidence": "Canonical human HMG-CoA reductase. Catalyzes the NADPH-dependent reduction of HMG-CoA to mevalonate (EC 1.1.1.34). It is the rate-limiting enzyme in cholesterol biosynthesis and shares a highly conserved C-terminal catalytic domain with the reference HMGR."
+  },
+  {
+    "uniprot_id": "P13152",
+    "evidence": "Rat HMG-CoA reductase. Extensively studied mammalian ortholog with identical EC 1.1.1.34 activity. Shares high sequence identity with human and fungal HMGRs, functioning as the key regulatory node in the mevalonate pathway."
+  },
+  {
+    "uniprot_id": "P14323",
+    "evidence": "Yeast HMG-CoA reductase isozyme 1. Possesses EC 1.1.1.34 activity and is essential for ergosterol biosynthesis. Functionally analogous to A0A0A1C3I2, featuring the characteristic N-terminal transmembrane domain and C-terminal catalytic domain."
+  },
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Yeast HMG-CoA reductase isozyme 2. Functionally redundant with HMG1 (EC 1.1.1.34) but differentially regulated by sterol depletion. Highly conserved catalytic mechanism reducing HMG-CoA to mevalonate."
+  },
+  {
+    "uniprot_id": "P13731",
+    "evidence": "Bacterial class II HMG-CoA reductase. Soluble enzyme with EC 1.1.1.34 activity. Lacks the transmembrane domain of eukaryotic HMGRs but retains the identical catalytic fold and NADPH-dependent reduction mechanism, representing a structural relative."
+  },
+  {
+    "uniprot_id": "P14891",
+    "evidence": "Plant HMG-CoA reductase 1. Catalyzes EC 1.1.1.34 reaction for the production of phytosterols and isoprenoids. Shares the conserved catalytic domain architecture and NADPH-binding motifs with the reference fungal/plant HMGR."
+  },
+  {
+    "uniprot_id": "Q9V3Y2",
+    "evidence": "Fruit fly HMG-CoA reductase. Essential for the biosynthesis of juvenile hormone and ecdysone precursors via the mevalonate pathway (EC 1.1.1.34). Exhibits strong functional and sequence homology in the reductase domain."
+  },
+  {
+    "uniprot_id": "O16877",
+    "evidence": "Nematode HMG-CoA reductase. Mediates the EC 1.1.1.34 reaction for sterol and isoprenoid synthesis. Functionally related to A0A0A1C3I2 through conserved mevalonate pathway regulation and catalytic residue preservation."
+  },
+  {
+    "uniprot_id": "Q6P0A8",
+    "evidence": "Zebrafish HMG-CoA reductase. Vertebrate ortholog with EC 1.1.1.34 activity. Highly conserved catalytic domain and membrane topology, playing a critical role in embryonic development via cholesterol and isoprenoid production."
+  },
+  {
+    "uniprot_id": "Q97VM5",
+    "evidence": "Archaeal class II HMG-CoA reductase. Catalyzes the EC 1.1.1.34 reaction in the archaeal mevalonate pathway. Provides an evolutionary link to eukaryotic HMGRs, sharing the core catalytic reduction mechanism despite being a soluble, truncated variant."
+  }
+]

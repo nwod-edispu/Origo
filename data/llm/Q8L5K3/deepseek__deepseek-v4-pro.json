@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q40322",
+    "evidence": "Mentha spicata (Spearmint) (4S)-limonene synthase; identical EC 4.2.3.20 activity. Shares ~70% sequence identity with Q8L5K3 and catalyzes the same cyclization of geranyl diphosphate to (4S)-limonene."
+  },
+  {
+    "uniprot_id": "Q6Q2H2",
+    "evidence": "Citrus limon (Lemon) (4S)-limonene synthase 1; experimentally confirmed EC 4.2.3.20. Phylogenetically close to Q8L5K3 within angiosperm monoterpene synthases."
+  },
+  {
+    "uniprot_id": "Q8L5K2",
+    "evidence": "Citrus unshiu (Satsuma mandarin) (4S)-limonene synthase; annotated with EC 4.2.3.20. High sequence similarity and functionally redundant with Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q84ZW7",
+    "evidence": "Cannabis sativa (Hemp) (+)-limonene synthase; shares common catalytic mechanism (ionization-dependent cyclization of GPP) and active-site structural fold with Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q9ARB1",
+    "evidence": "Abies grandis (Grand fir) limonene synthase; produces both enantiomers of limonene. Terpenoid synthase domain architecture conserved with Citrus limonene synthase."
+  },
+  {
+    "uniprot_id": "A0A0K0PW47",
+    "evidence": "Solanum lycopersicum (Tomato) limonene synthase; participates in glandular trichome monoterpene biosynthesis. Contains canonical DDxxD and NSE/DTE motifs characteristic of limonene synthases."
+  },
+  {
+    "uniprot_id": "Q9FQ00",
+    "evidence": "Lavandula angustifolia (Lavender) limonene synthase; catalyzes EC 4.2.3.20 reaction as major activity. Retrieved from Monoterpene synthase TPS-b subfamily which includes Q8L5K3."
+  },
+  {
+    "uniprot_id": "O24475",
+    "evidence": "Perilla frutescens (Beefsteak plant) limonene synthase; annotated with EC 4.2.3.20. Contains R(R)X8W motif and metal-binding sites aligned with Q8L5K3 active site residues."
+  },
+  {
+    "uniprot_id": "Q93RA6",
+    "evidence": "Picea sitchensis (Sitka spruce) (+)-limonene synthase; functional expression verified (+)-limonene as sole product from GPP. Terpene synthase C-terminal domain exhibits same catalytic fold as Q8L5K3."
+  },
+  {
+    "uniprot_id": "Q8GYL9",
+    "evidence": "Citrus jambhiri (Rough lemon) limonene synthase; putative EC 4.2.3.20 based on high identity (~95%) to Q8L5K3 and genome synteny in Citrus species."
+  }
+]

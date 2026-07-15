@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9ZU10",
+    "evidence": "UGT73B5 is a close paralog of UGT73B6 within the UGT73B subfamily. Both share high sequence identity, the conserved PSPG (Plant Secondary Product Glycosyltransferase) box, and are functionally characterized in stress responses, specifically in the glycosylation of phenolic compounds and xenobiotics (EC 2.4.1.x)."
+  },
+  {
+    "uniprot_id": "Q9ZU11",
+    "evidence": "UGT73B3 is another member of the UGT73B clade. It shares a recent common ancestor with UGT73B6, indicating overlapping substrate specificities and functional redundancy in the glycosylation of secondary metabolites."
+  },
+  {
+    "uniprot_id": "Q9ZU09",
+    "evidence": "Belonging to the UGT73B subfamily, UGT73B4 is phylogenetically closely related to UGT73B6. It possesses the same UDP-glycosyltransferase domain and is co-expressed in pathways related to plant defense and detoxification."
+  },
+  {
+    "uniprot_id": "Q9ZU12",
+    "evidence": "UGT73B2 is a direct paralog of UGT73B6. It exhibits high sequence similarity and shares the same EC 2.4.1.x-like activity, participating in the glycosylation of small hydrophobic molecules."
+  },
+  {
+    "uniprot_id": "Q9ZU13",
+    "evidence": "As a member of the UGT73B family, UGT73B1 shares the conserved C-terminal PSPG motif responsible for binding the UDP-sugar donor. It is functionally related to UGT73B6 through its role in modifying secondary metabolites."
+  },
+  {
+    "uniprot_id": "Q9LVH0",
+    "evidence": "UGT73C5 belongs to the broader UGT73 family. It is a well-characterized brassinosteroid glycosyltransferase, demonstrating functional relatedness to UGT73B6 in the regulation of plant hormone homeostasis via glycosylation."
+  },
+  {
+    "uniprot_id": "Q9LVG9",
+    "evidence": "UGT73C6 is a member of the UGT73 family known to glycosylate cytokinins. This highlights a shared functional role with UGT73B6 in modulating phytohormone activity through UDP-glycosyltransferase activity."
+  },
+  {
+    "uniprot_id": "Q9LVH1",
+    "evidence": "UGT73C3 is closely related to UGT73C5 and is involved in brassinosteroid metabolism. It shares the same evolutionary origin and EC 2.4.1.x activity as UGT73B6, indicating functional overlap in hormone regulation."
+  },
+  {
+    "uniprot_id": "Q9LVH2",
+    "evidence": "As a paralog in the UGT73C subfamily, UGT73C4 shares the highly conserved PSPG motif and participates in the glycosylation of structurally similar substrates, making it a strong functional candidate related to UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9LVH4",
+    "evidence": "UGT73C1 belongs to the UGT73C clade and is functionally associated with the glycosylation of brassinosteroids. It shares the core UDP-glycosyltransferase fold and functional traits with UGT73B6."
+  }
+]

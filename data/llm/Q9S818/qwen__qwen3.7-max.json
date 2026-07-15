@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P52578",
+    "evidence": "Direct F3H ortholog in maize; experimentally characterized 2-oxoglutarate-dependent dioxygenase catalyzing naringenin to dihydrokaempferol conversion in the flavonoid/anthocyanin biosynthetic pathway."
+  },
+  {
+    "uniprot_id": "Q43642",
+    "evidence": "Well-characterized F3H enzyme in petunia; key regulatory step in anthocyanin pigmentation pathway with confirmed EC 1.14.11.9 activity and high sequence identity to Arabidopsis F3H."
+  },
+  {
+    "uniprot_id": "O24527",
+    "evidence": "Barley F3H ortholog; conserved 2-oxoglutarate/Fe(2+)-dependent dioxygenase domain with demonstrated flavanone 3-hydroxylation activity in proanthocyanidin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M0D5",
+    "evidence": "Rice F3H ortholog; shares conserved 2-OG dioxygenase catalytic residues (H-X-D motif and R-S motif) with Q9S818 and functions in rice flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9FXP0",
+    "evidence": "Soybean F3H enzyme; experimentally verified to hydroxylate flavanones at the 3-position, critical branch-point enzyme in isoflavonoid and flavonol biosynthesis in legumes."
+  },
+  {
+    "uniprot_id": "Q8L4V4",
+    "evidence": "Grapevine F3H; characterized enzyme in berry skin anthocyanin and proanthocyanidin pathways with conserved 2-oxoglutarate binding site and Fe(2+)-coordinating residues."
+  },
+  {
+    "uniprot_id": "B8A2G4",
+    "evidence": "Poplar F3H ortholog; phylogenetically clusters with Arabidopsis F3H (Q9S818), contains conserved DIOX_N and 2OG-FeII_Oxy domains essential for EC 1.14.11.9 catalytic activity."
+  },
+  {
+    "uniprot_id": "P93663",
+    "evidence": "Apple F3H; biochemically characterized in fruit flavonoid biosynthesis, catalyzes stereospecific 3β-hydroxylation of flavanones with requirement for 2-oxoglutarate, Fe(2+), and ascorbate."
+  },
+  {
+    "uniprot_id": "Q40602",
+    "evidence": "Tobacco F3H ortholog; involved in flavonol biosynthesis pathway, shares high sequence similarity and conserved active-site architecture with Arabidopsis F3H for naringenin 3-hydroxylation."
+  },
+  {
+    "uniprot_id": "Q9M0D4",
+    "evidence": "Barrel medic F3H; model legume enzyme with confirmed flavanone 3-hydroxylase activity, conserved 2-OG dioxygenase fold and key catalytic residues (His, Asp, His triad) matching EC 1.14.11.9."
+  }
+]

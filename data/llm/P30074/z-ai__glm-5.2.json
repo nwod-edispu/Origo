@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30073",
+    "evidence": "Chalcone synthase from Antirrhinum majus. It is a direct ortholog of P30074, sharing high sequence identity, the same EC 2.3.1.74 activity, and the conserved Cys-His-Asn catalytic triad characteristic of type III polyketide synthases (PKS)."
+  },
+  {
+    "uniprot_id": "P13114",
+    "evidence": "Chalcone synthase from Glycine max. Another well-characterized ortholog of P30074, performing the exact same iterative condensation of p-coumaroyl-CoA with malonyl-CoA to produce naringenin chalcone."
+  },
+  {
+    "uniprot_id": "P51118",
+    "evidence": "Stilbene synthase (STS) from Vitis vinifera. STS is a classic paralog of CHS. It shares the same structural fold and catalytic mechanism but cyclizes the linear tetraketide intermediate via an aldol condensation instead of a Claisen condensation."
+  },
+  {
+    "uniprot_id": "Q42593",
+    "evidence": "Acridone synthase (ACS) from Ruta graveolens. A type III PKS closely related to CHS that uses N-methylanthraniloyl-CoA as a starter substrate instead of p-coumaroyl-CoA, demonstrating functional divergence within the same enzyme family."
+  },
+  {
+    "uniprot_id": "Q9S7T2",
+    "evidence": "2-pyrone synthase (2-PS) from Gerbera hybrida. A CHS homolog that uses acetyl-CoA as a starter and performs only two condensation steps, highlighting the structural and mechanistic plasticity of the CHS scaffold."
+  },
+  {
+    "uniprot_id": "Q9FRL7",
+    "evidence": "Benzalacetone synthase (BAS) from Rheum palmatum. A type III PKS that performs a single condensation of p-coumaroyl-CoA with malonyl-CoA and catalyzes a decarboxylative condensation, sharing the CHS catalytic core but differing in chain length control."
+  },
+  {
+    "uniprot_id": "Q9ZUQ4",
+    "evidence": "Benzophenone synthase (BPS) from Hypericum androsaemum. A CHS-related enzyme that uses benzoyl-CoA as a starter substrate, retaining the conserved catalytic triad and overall type III PKS fold."
+  },
+  {
+    "uniprot_id": "Q8LIF9",
+    "evidence": "Aloenin synthase from Aloe arborescens. A functionally distinct type III PKS that shares ancestry with CHS but produces a hexaketide, demonstrating how minor active site modifications in the CHS scaffold alter product specificity."
+  },
+  {
+    "uniprot_id": "Q6Q4J5",
+    "evidence": "Curcumin synthase (CURS) from Curcuma longa. A type III PKS closely related to CHS that accepts feruloyl-CoA and performs condensations to produce curcuminoids, retaining the core CHS-like iterative condensation mechanism."
+  },
+  {
+    "uniprot_id": "Q9SWQ0",
+    "evidence": "Valerophenone synthase (VPS) from Humulus lupulus. A CHS homolog that uses isovaleryl-CoA or isobutyryl-CoA as starter substrates to produce phloroglucinol derivatives, sharing the same structural backbone and catalytic machinery as CHS."
+  }
+]

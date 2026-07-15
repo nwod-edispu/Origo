@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human HMG-CoA reductase; classic NADPH-dependent oxidoreductase in the mevalonate pathway that catalyzes reduction of HMG-CoA to mevalonate via a mevaldehyde intermediate, sharing the same NADPH-dependent reductase chemistry and metabolic context as EC 1.1.1.34-like enzymes and the query HMGR A0A0A1C3I2."
+  },
+  {
+    "uniprot_id": "Q01237",
+    "evidence": "Murine ortholog of HMG-CoA reductase; conserves the sterol-sensing and catalytic domains required for NADPH-dependent reduction of hydroxymethylglutaryl-CoA, functioning in the same mevalonate biosynthetic route and exhibiting reductase kinetics analogous to EC 1.1.1.34-type reactions."
+  },
+  {
+    "uniprot_id": "P51639",
+    "evidence": "Rat HMG-CoA reductase; directly functionally related to HMGR activity, performing NADPH-driven reductive deacylation of HMG-CoA to produce mevalonate, placing it in the same oxidoreductase class and metabolic network as the query enzyme."
+  },
+  {
+    "uniprot_id": "P13702",
+    "evidence": "Hamster HMG-CoA reductase; one of the earliest characterized HMGR proteins, it carries out NADPH-dependent reduction identical to the query pathway step, with conserved active-site architecture supporting mevalonate production and EC 1.1.1.34-like reductase behavior."
+  },
+  {
+    "uniprot_id": "P12683",
+    "evidence": "Yeast HMG1; major S. cerevisiae isoform of HMG-CoA reductase, transcriptionally regulated by sterol levels, catalyzing the committed NADPH-dependent reduction step in ergosterol biosynthesis and thereby functionally aligning with HMGR-related oxidoreductase activity."
+  },
+  {
+    "uniprot_id": "P12684",
+    "evidence": "Yeast HMG2; second yeast isoform of HMG-CoA reductase, sharing catalytic mechanism with HMG1 and the query protein, acting as an NADPH-specific oxidoreductase in the mevalonate pathway and complementing HMG1 loss."
+  },
+  {
+    "uniprot_id": "O05008",
+    "evidence": "Arabidopsis HMGR1; plant HMG-CoA reductase that executes the identical NADPH-dependent reductive reaction in isoprenoid/sterol biosynthesis, possessing the conserved catalytic residues and mevalonate-pathway context that define EC 1.1.1.34-like functional relatives."
+  },
+  {
+    "uniprot_id": "Q9SLA0",
+    "evidence": "Arabidopsis HMGR2; paralog of HMGR1 in the same species, also an NADPH-dependent HMG-CoA reductase involved in cytosolic mevalonate generation, expanding the functional HMGR family that shares EC 1.1.1.34-like oxidoreductase properties."
+  },
+  {
+    "uniprot_id": "P14891",
+    "evidence": "Plant HMG-CoA reductase; established NADPH-dependent oxidoreductase in plant mevalonate metabolism, converting HMG-CoA to mevalonate with the same overall chemistry as the query, supporting its selection as a functionally related EC 1.1.1.34-like candidate."
+  },
+  {
+    "uniprot_id": "Q9VMA3",
+    "evidence": "Drosophila HMG-CoA reductase; invertebrate HMGR ortholog performing the NADPH-dependent reductive step essential for ecdysteroid and isoprenoid synthesis, with sequence and functional conservation linking it to the query HMGR and analogous mevaldate reductase chemistry."
+  }
+]

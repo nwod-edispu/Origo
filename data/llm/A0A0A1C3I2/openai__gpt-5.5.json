@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04035",
+    "evidence": "Reviewed human HMGCR; annotated 3-hydroxy-3-methylglutaryl-CoA reductase with EC 1.1.1.34, catalyzing the rate-limiting NADPH-dependent step of mevalonate/cholesterol biosynthesis; strong HMGR ortholog to A0A0A1C3I2."
+  },
+  {
+    "uniprot_id": "P12683",
+    "evidence": "Reviewed Saccharomyces cerevisiae HMG1; annotated HMG-CoA reductase with EC 1.1.1.34 and mevalonate-pathway function; contains conserved catalytic HMGR domain."
+  },
+  {
+    "uniprot_id": "P12684",
+    "evidence": "Reviewed Saccharomyces cerevisiae HMG2; paralogous HMG-CoA reductase annotated with EC 1.1.1.34; functionally redundant/related to HMG1 in sterol/isoprenoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P14891",
+    "evidence": "Reviewed Arabidopsis thaliana HMG1/HMGR1; annotated NADPH-dependent HMG-CoA reductase, EC 1.1.1.34; plant mevalonate-pathway enzyme with conserved HMGR motifs."
+  },
+  {
+    "uniprot_id": "Q43312",
+    "evidence": "Reviewed Arabidopsis thaliana HMG2/HMGR2; HMG-CoA reductase isoform annotated with EC 1.1.1.34; involved in isoprenoid precursor biosynthesis and homologous to HMGR."
+  },
+  {
+    "uniprot_id": "P51639",
+    "evidence": "Reviewed Rattus norvegicus HMGCR; annotated HMG-CoA reductase EC 1.1.1.34; mammalian ortholog performing NADPH-dependent reduction of HMG-CoA to mevalonate."
+  },
+  {
+    "uniprot_id": "Q01237",
+    "evidence": "Reviewed Mus musculus HMGCR; annotated HMG-CoA reductase with EC 1.1.1.34; conserved membrane/catalytic architecture and mevalonate-pathway role."
+  },
+  {
+    "uniprot_id": "P13702",
+    "evidence": "Reviewed bacterial HMG-CoA reductase from Pseudomonas mevalonii; experimentally characterized class II HMGR with EC 1.1.1.34-like NADPH-dependent HMG-CoA/mevalonate activity."
+  },
+  {
+    "uniprot_id": "P22791",
+    "evidence": "Reviewed Haloferax volcanii HMG-CoA reductase; archaeal HMGR annotated with EC 1.1.1.34; mevalonate-pathway enzyme and homolog of canonical HMGR catalytic domain."
+  },
+  {
+    "uniprot_id": "P23228",
+    "evidence": "Reviewed hamster HMGCR; annotated EC 1.1.1.34 HMG-CoA reductase; classic experimentally studied mammalian HMGR, functionally equivalent to A0A0A1C3I2-like HMGR."
+  }
+]

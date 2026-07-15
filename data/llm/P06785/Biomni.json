@@ -1,0 +1,72 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "protein_name": "Thymidylate synthase (TYMS)",
+    "organism": "Homo sapiens",
+    "ec_number": "2.1.1.45",
+    "evidence": "Direct 1:1 ortholog of CDC21; same EC 2.1.1.45, Pfam PF00303, InterPro IPR000398, GO:0004799/GO:0006231. Catalyzes dUMP->dTMP reductive methylation; human drug target (5-FU, pemetrexed)."
+  },
+  {
+    "uniprot_id": "P0A884",
+    "protein_name": "Thymidylate synthase (ThyA)",
+    "organism": "Escherichia coli (strain K12)",
+    "ec_number": "2.1.1.45",
+    "evidence": "Bacterial ortholog of CDC21; same EC 2.1.1.45, Pfam PF00303, InterPro IPR000398, GO:0004799/GO:0006231. Conserved dUMP->dTMP reaction; classic prokaryotic TS model."
+  },
+  {
+    "uniprot_id": "P12461",
+    "protein_name": "Thymidylate synthase",
+    "organism": "Candida albicans (strain SC5314)",
+    "ec_number": "2.1.1.45",
+    "evidence": "Fungal ortholog of CDC21; same EC 2.1.1.45, Pfam PF00303, InterPro IPR000398, GO:0004799/GO:0006231/GO:0034399. Close evolutionary relationship to S. cerevisiae CDC21."
+  },
+  {
+    "uniprot_id": "O76511",
+    "protein_name": "Thymidylate synthase",
+    "organism": "Drosophila melanogaster",
+    "ec_number": "2.1.1.45",
+    "evidence": "Insect ortholog of CDC21; same EC 2.1.1.45, Pfam PF00303, InterPro IPR000398, GO:0004799/GO:0006231. Extends TS orthology to metazoan model organism."
+  },
+  {
+    "uniprot_id": "P9WG57",
+    "protein_name": "Flavin-dependent thymidylate synthase (ThyX/FDTS)",
+    "organism": "Mycobacterium tuberculosis (strain H37Rv)",
+    "ec_number": "2.1.1.148",
+    "evidence": "Functional analog: catalyzes same dUMP->dTMP reaction (GO:0004799/GO:0006231) but via FAD/NADPH mechanism (EC 2.1.1.148, Pfam PF02511, InterPro IPR003669). Pathway replacement for ThyA in ThyA-lacking organisms; antimicrobial drug target."
+  },
+  {
+    "uniprot_id": "Q9WYT0",
+    "protein_name": "Flavin-dependent thymidylate synthase (ThyX/FDTS)",
+    "organism": "Thermotoga maritima",
+    "ec_number": "2.1.1.148",
+    "evidence": "Functional analog: same dUMP->dTMP reaction (GO:0004799/GO:0006231) via flavin-dependent mechanism (EC 2.1.1.148, Pfam PF02511, InterPro IPR003669). Structurally characterized ThyX; broadens analog coverage to deep-branching bacteria."
+  },
+  {
+    "uniprot_id": "P13922",
+    "protein_name": "Bifunctional dihydrofolate reductase-thymidylate synthase (DHFR-TS)",
+    "organism": "Plasmodium falciparum (isolate K1)",
+    "ec_number": "1.5.1.3, 2.1.1.45",
+    "evidence": "Bifunctional fusion carrying the TS domain (EC 2.1.1.45, Pfam PF00303, InterPro IPR000398, GO:0004799/GO:0006231) fused to DHFR (EC 1.5.1.3, Pfam PF00186). Same dUMP->dTMP reaction plus THF-regeneration coupling; major antimalarial drug target."
+  },
+  {
+    "uniprot_id": "Q05763",
+    "protein_name": "Bifunctional dihydrofolate reductase-thymidylate synthase 2 (DHFR-TS 2)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "1.5.1.3, 2.1.1.45",
+    "evidence": "Plant bifunctional DHFR-TS fusion; TS domain (EC 2.1.1.45, Pfam PF00303, InterPro IPR000398, GO:0004799/GO:0006231) fused to DHFR (EC 1.5.1.3). Same reaction and thymidylate-cycle pathway coupling as CDC21."
+  },
+  {
+    "uniprot_id": "P37292",
+    "protein_name": "Serine hydroxymethyltransferase, mitochondrial (SHMT)",
+    "organism": "Saccharomyces cerevisiae (strain S288c)",
+    "ec_number": "2.1.2.1",
+    "evidence": "Same organism as CDC21; folate-C1 pathway enzyme (EC 2.1.2.1, Pfam PF00464) that generates 5,10-methylene-THF, the one-carbon donor substrate for thymidylate synthase. Pathway-coupled methyltransferase; does NOT itself catalyze dUMP->dTMP."
+  },
+  {
+    "uniprot_id": "P46151",
+    "protein_name": "Methylenetetrahydrofolate reductase 1 (MTHFR)",
+    "organism": "Saccharomyces cerevisiae (strain S288c)",
+    "ec_number": "1.5.1.20",
+    "evidence": "Same organism as CDC21; folate-C1 pathway enzyme (EC 1.5.1.20, Pfam PF02219) that reduces 5,10-methylene-THF to 5-methyl-THF, competing for the TS one-carbon-donor pool. Pathway-related methyltransferase; does NOT itself catalyze dUMP->dTMP."
+  }
+]

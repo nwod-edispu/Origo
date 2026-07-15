@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14891",
+    "evidence": "Arabidopsis thaliana HMG-CoA reductase 1 (HMGR1). It is a well-characterized plant ortholog that catalyzes the rate-limiting step in the mevalonate pathway (EC 1.1.1.34), sharing high sequence similarity in the catalytic domain with the maize HMGR (A0A0A1C3I2)."
+  },
+  {
+    "uniprot_id": "P42932",
+    "evidence": "Arabidopsis thaliana HMG-CoA reductase 2 (HMGR2). A functional isoform of HMGR1 in Arabidopsis that possesses identical EC 1.1.1.34 activity and exhibits high sequence homology to other plant HMGRs."
+  },
+  {
+    "uniprot_id": "P48022",
+    "evidence": "Oryza sativa subsp. japonica HMG-CoA reductase. As a monocot plant ortholog, it shares extremely high sequence identity and evolutionary conservation with Zea mays HMGR (A0A0A1C3I2)."
+  },
+  {
+    "uniprot_id": "P29057",
+    "evidence": "Hevea brasiliensis HMG-CoA reductase 1. This plant enzyme is highly active in the biosynthesis of natural rubber (an isoprenoid) and contains the conserved catalytic domain responsible for EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "P13704",
+    "evidence": "Solanum lycopersicum HMG-CoA reductase 1. A plant homolog with conserved active site residues required for the NADP-dependent reduction of HMG-CoA to mevalonate."
+  },
+  {
+    "uniprot_id": "P12683",
+    "evidence": "Saccharomyces cerevisiae HMG-CoA reductase 1 (HMG1). A classic eukaryotic model for EC 1.1.1.34 activity, sharing the conserved C-terminal catalytic domain found in plant HMGRs."
+  },
+  {
+    "uniprot_id": "P12684",
+    "evidence": "Saccharomyces cerevisiae HMG-CoA reductase 2 (HMG2). An isoform of yeast HMGR that mediates sterol biosynthesis and shares functional and structural homology with plant HMGR enzymes."
+  },
+  {
+    "uniprot_id": "P04035",
+    "evidence": "Homo sapiens HMG-CoA reductase. The human ortholog of HMGR, containing the highly conserved Class I HMG-CoA reductase catalytic domain that performs EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "P13702",
+    "evidence": "Rattus norvegicus HMG-CoA reductase. An extensively studied mammalian HMGR that shares high sequence conservation in its catalytic region with plant counterparts."
+  },
+  {
+    "uniprot_id": "Q12514",
+    "evidence": "Schizosaccharomyces pombe HMG-CoA reductase. A fission yeast ortholog containing the conserved HMG-CoA reductase domain, demonstrating functional equivalence in the mevalonate pathway."
+  }
+]

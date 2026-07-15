@@ -1,0 +1,72 @@
+[
+  {
+    "uniprot_id": "Q9AT54",
+    "protein_name": "Scopoletin glucosyltransferase (TOGT1)",
+    "organism": "Nicotiana tabacum",
+    "ec_number": "2.4.1.128",
+    "evidence": "Top non-self BLAST hit vs Q6QDB6 (56% identity, E=0.0); reviewed Swiss-Prot; GT1/UDP-glycosyltransferase family; EC 2.4.1.128 (phenylpropanoid:glucosyltransferase); glycosylates phenylpropanoid coumarins, a phenolic substrate class overlapping UGT73B6's phenylethanol acceptor chemistry."
+  },
+  {
+    "uniprot_id": "Q94C57",
+    "protein_name": "UDP-glucosyl transferase 73B2 (UGT73B2)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.4.1.-; 2.4.1.237",
+    "evidence": "Closest UGT73-family paralog in BLAST (53% identity, E=0.0); reviewed Swiss-Prot; GT1; same UGT73B subfamily as the query; EC 2.4.1.237 flavonol 7-O-glucosyltransferase; UDP-glucosyltransferase activity (GO:0035251). Direct functional family relative."
+  },
+  {
+    "uniprot_id": "Q8W491",
+    "protein_name": "UDP-glycosyltransferase 73B3 (UGT73B3)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.4.1.-; 2.4.1.91",
+    "evidence": "UGT73B-subfamily paralog in BLAST (53% identity, E=0.0); reviewed Swiss-Prot; GT1; EC 2.4.1.91 flavonol 3-O-glucosyltransferase; UDP-glucosyltransferase activity (GO:0035251). Same subfamily as UGT73B6."
+  },
+  {
+    "uniprot_id": "Q8H0F2",
+    "protein_name": "Anthocyanin 3'-O-beta-glucosyltransferase (3'GT)",
+    "organism": "Gentiana triflora",
+    "ec_number": "2.4.1.238",
+    "evidence": "High-scoring BLAST hit (53% identity, E=0.0); reviewed Swiss-Prot; GT1; EC 2.4.1.238; UDP-glucosyltransferase activity (GO:0035251); glycosylates phenolic anthocyanin substrates, consistent with UGT73B6's phenolic acceptor profile."
+  },
+  {
+    "uniprot_id": "Q7Y232",
+    "protein_name": "UDP-glycosyltransferase 73B4 (UGT73B4)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.4.1.-; 2.4.1.91",
+    "evidence": "UGT73B-subfamily paralog in BLAST (53% identity, E=8e-179); reviewed Swiss-Prot; GT1; EC 2.4.1.91 flavonol 3-O-glucosyltransferase; UDP-glucosyltransferase activity (GO:0035251). Same subfamily as UGT73B6."
+  },
+  {
+    "uniprot_id": "Q8VZE9",
+    "protein_name": "UDP-glycosyltransferase 73B1 (UGT73B1)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.4.1.-",
+    "evidence": "UGT73B-subfamily paralog in BLAST (52% identity, E=2e-176); reviewed Swiss-Prot; GT1; UDP-glycosyltransferase family; quercetin 3-O/7-O-glucosyltransferase activities. Same subfamily as UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9ZQG4",
+    "protein_name": "UDP-glycosyltransferase 73B5 (UGT73B5)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.4.1.-; 2.4.1.91",
+    "evidence": "UGT73B-subfamily paralog in BLAST (52% identity, E=2e-175); reviewed Swiss-Prot; GT1; EC 2.4.1.91 flavonol 3-O-glucosyltransferase; UDP-glucosyltransferase activity (GO:0035251). Same subfamily as UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9SK82",
+    "protein_name": "UDP-glycosyltransferase 85A1 (UGT85A1 / AtZOG2)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.4.1.-",
+    "evidence": "Reviewed Swiss-Prot; GT1; UDP-glycosyltransferase family; BLAST hit (30% identity, E=8e-59). Strong pathway evidence: UGT85A1 experimentally demonstrated to glycosylate tyrosol to salidroside in multiple biosynthesis studies [12,24,25,26]; same product (salidroside) as UGT73B6. Selected for functional/pathway relatedness despite lower sequence identity."
+  },
+  {
+    "uniprot_id": "A4ZZ92",
+    "protein_name": "Glycosyltransferase UGT2",
+    "organism": "Rhodiola sachalinensis",
+    "ec_number": "2.4.1.-",
+    "evidence": "Same organism as UGT73B6 (Rhodiola sachalinensis); GT1; UDP-glycosyltransferase family; EC 2.4.1.-; quercetin 3-O/7-O-glucosyltransferase activities (GO:0080043/44). Unreviewed but a co-expressed same-species GT1 UGT likely operating in the same specialized-metabolite pathway context as UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9ZQ94",
+    "protein_name": "UDP-glycosyltransferase 73C5 (UGT73C5 / DOGT1)",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.4.1.-",
+    "evidence": "UGT73-family paralog in BLAST (46% identity, E=4e-144); reviewed Swiss-Prot; GT1; UDP-glycosyltransferase family; cytokinin O-glucosyltransferase and deoxynivalenol-glucosyltransferase; UDP-glucosyltransferase activity (GO:0035251). Same UGT73 family as UGT73B6, broad acceptor tolerance."
+  }
+]

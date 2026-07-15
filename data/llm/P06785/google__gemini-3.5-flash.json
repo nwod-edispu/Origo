@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04818",
+    "evidence": "Human thymidylate synthase (TYMS) shares high sequence similarity and the same EC 2.1.1.45 activity as CDC21, serving as a functional ortholog in dTMP synthesis."
+  },
+  {
+    "uniprot_id": "P07507",
+    "evidence": "Mouse thymidylate synthase (Tyms) is a highly conserved mammalian ortholog of CDC21 with demonstrated EC 2.1.1.45 activity."
+  },
+  {
+    "uniprot_id": "P25003",
+    "evidence": "Schizosaccharomyces pombe thymidylate synthase (ths1) is a closely related fungal ortholog of CDC21, sharing high sequence identity and identical enzymatic function."
+  },
+  {
+    "uniprot_id": "P0A884",
+    "evidence": "Escherichia coli thymidylate synthase (thyA) is the bacterial prototype of EC 2.1.1.45, sharing conserved active site residues and catalytic mechanism with CDC21."
+  },
+  {
+    "uniprot_id": "P49621",
+    "evidence": "Arabidopsis thaliana thymidylate synthase 1 (THY1) is a plant ortholog that catalyzes the dUMP to dTMP conversion, functionally equivalent to CDC21."
+  },
+  {
+    "uniprot_id": "P15448",
+    "evidence": "Drosophila melanogaster thymidylate synthase (Tyms) is the insect ortholog of CDC21, maintaining conserved folate-binding and catalytic domains."
+  },
+  {
+    "uniprot_id": "P52014",
+    "evidence": "Caenorhabditis elegans thymidylate synthase (tyms-1) is a nematode ortholog with conserved EC 2.1.1.45 activity essential for DNA replication."
+  },
+  {
+    "uniprot_id": "P13179",
+    "evidence": "Rattus norvegicus thymidylate synthase (Tyms) is a mammalian ortholog with high sequence identity to CDC21 and verified thymidylate synthase activity."
+  },
+  {
+    "uniprot_id": "P00470",
+    "evidence": "Bacillus subtilis thymidylate synthase A (thyA) is a bacterial homolog possessing EC 2.1.1.45 activity, sharing structural homology in the catalytic core with CDC21."
+  },
+  {
+    "uniprot_id": "P13922",
+    "evidence": "Plasmodium falciparum bifunctional dihydrofolate reductase-thymidylate synthase contains a C-terminal thymidylate synthase domain functionally homologous to CDC21."
+  }
+]

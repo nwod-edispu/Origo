@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P41090",
+    "evidence": "Catalyzes the committed step immediately upstream of FLS, converting naringenin to dihydrokaempferol (the preferred FLS substrate). Shares the non-heme Fe(II)/2-oxoglutarate-dependent double-stranded β-helix (DSBH) fold and the conserved HX(D/E)XnH metal-binding motif with FLS."
+  },
+  {
+    "uniprot_id": "P51117",
+    "evidence": "Phylogenetic sister to FLS within the flavonoid 2OGD clade; catalyzes oxidative cleavage of leucoanthocyanidins to anthocyanidins. Exhibits substrate promiscuity toward dihydroflavonols, yielding flavonols (FLS-like activity), and shares identical cofactor requirements (Fe²⁺, 2-OG, O₂)."
+  },
+  {
+    "uniprot_id": "P48367",
+    "evidence": "Classified in the same EC 1.14.20 sub-subclass; a structurally characterized 2OGD that oxidizes flavanones (naringenin/eriodictyol) to flavones. Uses the same oxidative decarboxylation mechanism and flavonoid C-ring positioning as FLS."
+  },
+  {
+    "uniprot_id": "Q6V9P0",
+    "evidence": "Grape ANS acts on leucoanthocyanidins and dihydroflavonols to produce anthocyanidins. Its substrate profile overlaps with FLS (e.g., dihydroquercetin), and it belongs to the same lineage of plant flavonoid dioxygenases with a conserved C-terminal DSBH catalytic domain."
+  },
+  {
+    "uniprot_id": "Q9XES5",
+    "evidence": "Apple ANS is functionally interchangeable with FLS in heterologous systems; it oxidizes leucocyanidin and can accept dihydroflavonol substrates. High active-site homology with FLS supports similar dioxygenase chemistry on related polyphenolic scaffolds."
+  },
+  {
+    "uniprot_id": "Q9SPH5",
+    "evidence": "Solanaceae F3H generates the dihydroflavonol pool channeled to FLS; phylogenetically clusters with the FLS/F3H subfamily. The enzyme performs C-3 hydroxylation of flavanones using Fe²⁺/2-OG, establishing the same stereochemical intermediate used by FLS."
+  },
+  {
+    "uniprot_id": "Q6Z1W7",
+    "evidence": "Monocot ortholog of F3H; converts naringenin to dihydrokaempferol. Retains the complete 2OGD catalytic triad and flavonoid-binding pocket architecture seen in FLS, indicating conserved EC 1.14.20.6-like dioxygenase activity within the grass flavonoid pathway."
+  },
+  {
+    "uniprot_id": "Q9ZWQ9",
+    "evidence": "Direct ortholog of Q96330; catalyzes the identical reaction (dihydrokaempferol → kaempferol). High sequence conservation in the DSBH domain and identical substrate/cofactor profile confirm it as a bona fide FLS with EC 1.14.20.6 activity."
+  },
+  {
+    "uniprot_id": "Q9FZC4",
+    "evidence": "Paralog of FLS1 (Q96330) arising from tandem duplication; retains the 2-oxoglutarate-binding DXD…D motif and iron-coordinating histidines. Phylogenetic placement within the FLS clade and conservation of flavonoid-interacting residues predict flavonol synthase or highly similar dioxygenase activity."
+  },
+  {
+    "uniprot_id": "O04005",
+    "evidence": "Biochemically characterized 2OGD that hydroxylates naringenin to dihydrokaempferol. Its reaction product is the obligate substrate for FLS, and it shares the same oxidative mechanism and flavonoid-pathway context, functionally coupling it to FLS activity."
+  }
+]

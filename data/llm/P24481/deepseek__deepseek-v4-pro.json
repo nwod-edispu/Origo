@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Histidine ammonia-lyase (HAL) from Homo sapiens. It catalyzes the non-oxidative deamination of L-histidine to urocanate, a reaction mechanistically identical to PAL (EC 4.3.1.24) but with a different aromatic amino acid substrate. It belongs to the same aromatic amino acid lyase family and contains the conserved MIO (4-methylideneimidazole-5-one) prosthetic group."
+  },
+  {
+    "uniprot_id": "P21300",
+    "evidence": "Histidine ammonia-lyase from Pseudomonas putida. This bacterial HAL shares high structural homology with PAL, including the MIO cofactor, and catalyzes the same alpha,beta-elimination reaction on the aromatic amino acid histidine, making it a close functional and mechanistic relative."
+  },
+  {
+    "uniprot_id": "Q9S792",
+    "evidence": "Phenylalanine ammonia-lyase 2 from Arabidopsis thaliana. This is a direct isozyme of the query PAL (P24481 is PAL1). It catalyzes the identical reaction (EC 4.3.1.24), converting L-phenylalanine to trans-cinnamic acid, and is involved in the same phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "Q9M2Q9",
+    "evidence": "Phenylalanine ammonia-lyase 3 from Arabidopsis thaliana. Another direct isozyme of the query PAL1, possessing EC 4.3.1.24 activity. It is functionally redundant in the phenylpropanoid pathway and shares the MIO-dependent catalytic mechanism."
+  },
+  {
+    "uniprot_id": "P45725",
+    "evidence": "Phenylalanine ammonia-lyase from Petroselinum crispum (parsley). A well-characterized plant PAL that catalyzes the deamination of L-phenylalanine. It is a classic model for studying PAL enzyme kinetics and structure, directly corresponding to EC 4.3.1.24."
+  },
+  {
+    "uniprot_id": "P10248",
+    "evidence": "Phenylalanine ammonia-lyase from Rhodosporidium toruloides (yeast). A fungal PAL with EC 4.3.1.24 activity. It is functionally identical to plant PALs but often used in industrial applications and enzyme replacement therapy, demonstrating the same MIO-dependent chemistry."
+  },
+  {
+    "uniprot_id": "Q9ATN7",
+    "evidence": "Phenylalanine ammonia-lyase from Nicotiana tabacum (tobacco). A plant PAL isozyme directly involved in the phenylpropanoid pathway, catalyzing the same reaction as the query protein. It is a key enzyme in plant defense and secondary metabolism."
+  },
+  {
+    "uniprot_id": "Q8VXG3",
+    "evidence": "Phenylalanine ammonia-lyase from Oryza sativa (rice). A monocot PAL that performs the identical EC 4.3.1.24 reaction. Its function in lignin and flavonoid biosynthesis is directly analogous to the query PAL from Arabidopsis."
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Tyrosine ammonia-lyase (TAL) from Rhodobacter capsulatus. While annotated as TAL, this enzyme often exhibits significant PAL activity and is a member of the same lyase family. It catalyzes the deamination of both tyrosine and phenylalanine via the MIO cofactor, making it functionally related."
+  },
+  {
+    "uniprot_id": "Q9HKY0",
+    "evidence": "Phenylalanine ammonia-lyase from Anabaena variabilis (cyanobacterium). A prokaryotic PAL that catalyzes the same reaction as plant PALs. Its characterization demonstrated that PAL activity is not limited to eukaryotes and confirmed the conserved MIO-dependent mechanism across kingdoms."
+  }
+]

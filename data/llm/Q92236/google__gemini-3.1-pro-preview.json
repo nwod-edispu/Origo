@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human ortholog of mouse GGPPS1, catalyzes the synthesis of geranylgeranyl diphosphate."
+  },
+  {
+    "uniprot_id": "Q80XU0",
+    "evidence": "Rat ortholog of mouse GGPPS1, shares high sequence identity and identical enzymatic function."
+  },
+  {
+    "uniprot_id": "Q3ZBW6",
+    "evidence": "Bovine ortholog of GGPPS1, involved in the isoprenoid biosynthesis pathway."
+  },
+  {
+    "uniprot_id": "Q9SBR3",
+    "evidence": "Arabidopsis thaliana geranylgeranyl pyrophosphate synthase, functionally analogous in plants."
+  },
+  {
+    "uniprot_id": "P31325",
+    "evidence": "Yeast geranylgeranyl diphosphate synthase (BTS1), functionally related to mammalian GGPPS."
+  },
+  {
+    "uniprot_id": "P0A877",
+    "evidence": "E. coli farnesyl diphosphate synthase (ispA), shares EC 2.5.1.1 activity and structural homology."
+  },
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human farnesyl pyrophosphate synthase (FDPS), shares EC 2.5.1.1 activity and provides the substrate for GGPPS."
+  },
+  {
+    "uniprot_id": "P70669",
+    "evidence": "Mouse farnesyl pyrophosphate synthase, shares EC 2.5.1.1 activity and acts upstream of GGPPS."
+  },
+  {
+    "uniprot_id": "Q8I2W2",
+    "evidence": "Plasmodium falciparum GGPPS, functionally related and shares the same EC classification."
+  },
+  {
+    "uniprot_id": "Q9V2C3",
+    "evidence": "Archaeal bifunctional FPP/GGPP synthase, exhibits EC 2.5.1.1 activity and structural similarity."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q07512",
+    "evidence": "Annotated as a plant flavonol synthase/FLS 2-oxoglutarate-Fe(II) dioxygenase; expected to catalyze dihydroflavonol-to-flavonol oxidation like Arabidopsis FLS Q96330."
+  },
+  {
+    "uniprot_id": "Q9SMV6",
+    "evidence": "Ginkgo FLS homolog annotated as flavonol synthase; belongs to the same 2OG-dependent oxygenase flavonoid-biosynthesis clade as Q96330."
+  },
+  {
+    "uniprot_id": "Q8GSM7",
+    "evidence": "Citrus flavonol synthase candidate with UniProt FLS annotation; conserved plant 2OG-Fe(II) oxygenase motifs support EC 1.14.20.6-like activity."
+  },
+  {
+    "uniprot_id": "Q84V83",
+    "evidence": "Tomato flavonol synthase homolog implicated in flavonol biosynthesis; functional role and enzyme family match Q96330."
+  },
+  {
+    "uniprot_id": "A5C8M1",
+    "evidence": "Grapevine FLS1; reported/annotated flavonol synthase involved in grape flavonol accumulation and closely related to canonical plant FLS enzymes."
+  },
+  {
+    "uniprot_id": "Q6SPE9",
+    "evidence": "Maize flavonol-synthase-like 2OG dioxygenase; flavonoid pathway context and FLS annotation indicate likely EC 1.14.20.6-like function."
+  },
+  {
+    "uniprot_id": "Q9M4I4",
+    "evidence": "Plant protein annotated as flavonol synthase; same 2-oxoglutarate-dependent dioxygenase family and substrate class as Arabidopsis FLS."
+  },
+  {
+    "uniprot_id": "Q9XET7",
+    "evidence": "Antirrhinum flavonol synthase homolog associated with floral flavonol production; conserved FLS-type dioxygenase activity expected."
+  },
+  {
+    "uniprot_id": "Q9ZS51",
+    "evidence": "Plant FLS-like protein annotated in flavonol biosynthesis; sequence/function class is consistent with EC 1.14.20.6-like activity."
+  },
+  {
+    "uniprot_id": "Q9XF97",
+    "evidence": "Tea/camellia FLS-like 2OG-Fe(II) oxygenase candidate; flavonol-pathway annotation and homology to Q96330 support selection."
+  }
+]

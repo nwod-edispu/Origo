@@ -1,0 +1,92 @@
+[
+  {
+    "uniprot_id": "P00452",
+    "protein_name": "Ribonucleoside-diphosphate reductase 1 subunit alpha (NrdA)",
+    "organism": "Escherichia coli (strain K12)",
+    "rnr_class": "Class Ia (NrdA)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 54.2,
+    "evidence": "Closest bacterial Class Ia NrdA ortholog of T4 P32282: 54.2% sequence identity over 99% query coverage (BLAST, E=0). UniProt-reviewed EC 1.17.4.1. Shares the full P32282 domain architecture (ATP-cone IPR005144, RNR_lgN IPR013509, RNR_lgC IPR000788) and the same thioredoxin-dependent NDP->dNDP reaction."
+  },
+  {
+    "uniprot_id": "O66503",
+    "protein_name": "Ribonucleoside-diphosphate reductase subunit alpha (NrdA)",
+    "organism": "Aquifex aeolicus (strain VF5)",
+    "rnr_class": "Class Ia (NrdA)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 29.8,
+    "evidence": "Thermophilic-bacterial Class Ia NrdA retaining the complete ATP-cone + RNR_lgN/lgC domain set of P32282; 29.8% identity over 99% coverage (BLAST, E=1.6e-102). UniProt-reviewed EC 1.17.4.1. Demonstrates deep conservation of the P32282 catalytic core across divergent bacteria."
+  },
+  {
+    "uniprot_id": "P74240",
+    "protein_name": "Ribonucleoside-diphosphate reductase subunit alpha (NrdA)",
+    "organism": "Synechocystis sp. (strain PCC 6803)",
+    "rnr_class": "Class Ia (NrdA)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 29.6,
+    "evidence": "Cyanobacterial Class Ia NrdA with identical domain architecture to P32282 (ATP-cone, RNR_lgN, RNR_lgC); 29.6% identity over 99% coverage (BLAST, E=3.8e-84). UniProt-reviewed EC 1.17.4.1. Extends the NrdA functional family into oxygenic photosynthetic bacteria."
+  },
+  {
+    "uniprot_id": "P23921",
+    "protein_name": "Ribonucleoside-diphosphate reductase large subunit (RRM1)",
+    "organism": "Homo sapiens",
+    "rnr_class": "Class Ia (RRM1, eukaryotic)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 27.2,
+    "evidence": "Human RRM1, the eukaryotic Class Ia RNR large subunit and therapeutic target; 27.2% identity over 98% coverage (BLAST, E=1.6e-68). UniProt-reviewed EC 1.17.4.1. Conserves the P32282 ATP-cone/RNR_lgN/RNR_lgC domain architecture and the same catalytic mechanism, anchoring the eukaryotic branch of the family."
+  },
+  {
+    "uniprot_id": "P21524",
+    "protein_name": "Ribonucleoside-diphosphate reductase large chain 1 (RNR1)",
+    "organism": "Saccharomyces cerevisiae (strain S288c)",
+    "rnr_class": "Class Ia (RRM1, eukaryotic)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 27.4,
+    "evidence": "Yeast RNR1, the eukaryotic Class Ia large subunit orthologous to human RRM1 and P32282; 27.4% identity over 96% coverage (BLAST, E=1.5e-68). UniProt-reviewed EC 1.17.4.1. Shares the ATP-cone/RNR_lgN/RNR_lgC domain architecture, providing a genetically tractable eukaryotic representative."
+  },
+  {
+    "uniprot_id": "P08543",
+    "protein_name": "Ribonucleoside-diphosphate reductase large subunit (RIR1)",
+    "organism": "Human herpesvirus 1 (strain 17) (HSV-1)",
+    "rnr_class": "Class Ia (viral RIR1)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 22.7,
+    "evidence": "Herpesvirus RNR large subunit, a viral Class Ia ortholog that (like T4 P32282) encodes its own RNR for DNA replication; 22.7% identity over 58% coverage (BLAST, E=2.4e-22). UniProt-reviewed EC 1.17.4.1. Retains RNR_lgN/RNR_lgC domains (IPR013509/IPR000788) and the herpesvirus-specific RNR signature IPR034717, paralleling P32282's phage-encoded RNR strategy."
+  },
+  {
+    "uniprot_id": "P39452",
+    "protein_name": "Ribonucleoside-diphosphate reductase 2 subunit alpha (NrdE)",
+    "organism": "Escherichia coli (strain K12)",
+    "rnr_class": "Class Ib (NrdE)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 24.3,
+    "evidence": "E. coli Class Ib NrdE, same EC 1.17.4.1 activity as P32282 but manganese-dependent radical generation; 24.3% identity over 86% coverage (BLAST, E=6.4e-42). UniProt-reviewed EC 1.17.4.1. Carries the NrdE-specific InterPro IPR026459 alongside the shared RNR_lgN/RNR_lgC core, confirming functional relatedness via conserved catalytic domains despite a distinct radical system."
+  },
+  {
+    "uniprot_id": "O64173",
+    "protein_name": "Ribonucleoside-diphosphate reductase nrdEB subunit alpha (bnrdE)",
+    "organism": "Bacillus phage SPbeta",
+    "rnr_class": "Class Ib (NrdE, phage-encoded)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 25.2,
+    "evidence": "Phage-encoded Class Ib NrdE, directly mirroring P32282 as a bacteriophage RNR large subunit; 25.2% identity over 75% coverage (BLAST, E=3.3e-26). UniProt-reviewed EC 1.17.4.1. Contains the NrdE-specific IPR013554 and shared RNR_lgN/RNR_lgC domains, showing phages recruit both Class Ia (T4) and Class Ib (SPbeta) RNRs for the same NDP->dNDP reaction."
+  },
+  {
+    "uniprot_id": "O69981",
+    "protein_name": "Vitamin B12-dependent ribonucleotide reductase (NrdJ)",
+    "organism": "Streptomyces coelicolor (strain A3(2))",
+    "rnr_class": "Class II (NrdJ, adenosylcobalamin-dependent)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 21.4,
+    "evidence": "Class II NrdJ using adenosylcobalamin (B12) for radical generation instead of the diiron-tyrosyl radical of P32282, yet catalyzing the identical EC 1.17.4.1 reaction; 21.4% identity over 60% coverage (BLAST, E=2.7e-10). UniProt-reviewed EC 1.17.4.1. Marked by the NrdJ-specific IPR050862/IPR013344 signatures plus the shared RNR_lgC domain (IPR000788), evidencing common ancestry and conserved activity."
+  },
+  {
+    "uniprot_id": "Q7UI46",
+    "protein_name": "Vitamin B12-dependent ribonucleotide reductase (NrdJ)",
+    "organism": "Rhodopirellula baltica (strain DSM 10527)",
+    "rnr_class": "Class II (NrdJ, adenosylcobalamin-dependent)",
+    "ec_number": "1.17.4.1",
+    "identity_to_P32282_pct": 22.2,
+    "evidence": "Planctomycete Class II NrdJ, expanding the B12-dependent RNR branch across a distinct bacterial phylum; 22.2% identity over 57% coverage (BLAST, E=1.9e-7). UniProt-reviewed EC 1.17.4.1. Carries the NrdJ-specific IPR050862/IPR013344 and shared RNR_lgC (IPR000788) domains, confirming EC 1.17.4.1-like activity via conserved catalytic core despite low overall sequence identity."
+  }
+]

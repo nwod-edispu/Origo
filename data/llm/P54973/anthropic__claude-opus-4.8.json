@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P21235",
+    "evidence": "Beta-carotene hydroxylase (CrtZ) from Erwinia uredovora (Pantoea ananatis); catalyzes hydroxylation of beta-carotene to zeaxanthin, directly homologous to P54973."
+  },
+  {
+    "uniprot_id": "Q01332",
+    "evidence": "Beta-carotene hydroxylase CrtZ from Erwinia herbicola (Pantoea agglomerans); membrane-bound nonheme di-iron hydroxylase converting beta-carotene to zeaxanthin."
+  },
+  {
+    "uniprot_id": "Q44262",
+    "evidence": "CrtZ beta-carotene 3-hydroxylase from Agrobacterium aurantiacum (Paracoccus sp.); functionally identical xanthophyll biosynthesis enzyme."
+  },
+  {
+    "uniprot_id": "P74334",
+    "evidence": "Beta-carotene hydroxylase CrtR from Synechocystis sp. PCC 6803; cyanobacterial homolog performing 3-hydroxylation in zeaxanthin biosynthesis."
+  },
+  {
+    "uniprot_id": "O66948",
+    "evidence": "CrtZ-type beta-carotene hydroxylase from Paracoccus; nonheme diiron membrane hydroxylase in carotenoid pathway."
+  },
+  {
+    "uniprot_id": "Q9SGR6",
+    "evidence": "Beta-carotene 3-hydroxylase BCH1 from Arabidopsis thaliana; plant ortholog producing zeaxanthin, shares conserved His motifs with CrtZ."
+  },
+  {
+    "uniprot_id": "O81360",
+    "evidence": "Beta-carotene hydroxylase BCH2 from Arabidopsis thaliana; second plant nonheme diiron carotenoid hydroxylase with CrtZ-like activity."
+  },
+  {
+    "uniprot_id": "Q9FK25",
+    "evidence": "Beta-carotene hydroxylase homolog from Arabidopsis; participates in xanthophyll cycle, conserved histidine-rich diiron motif."
+  },
+  {
+    "uniprot_id": "Q42435",
+    "evidence": "Capsanthin/capsorubin synthesis-related beta-carotene hydroxylase from Capsicum annuum; CrtZ-like carotenoid hydroxylase."
+  },
+  {
+    "uniprot_id": "Q38786",
+    "evidence": "Beta-carotene hydroxylase from Haematococcus pluvialis; algal CrtZ homolog in astaxanthin/zeaxanthin biosynthesis."
+  }
+]

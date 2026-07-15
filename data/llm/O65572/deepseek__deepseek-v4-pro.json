@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9M0G8",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1 (CCD1) from Arabidopsis thaliana. Direct ortholog of O65572 in the same species; catalyzes the same reaction (EC 1.13.11.69) cleaving carotenoids at the 9,10 and 9',10' positions."
+  },
+  {
+    "uniprot_id": "Q9FGF7",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1 (CCD1) from Zea mays. Experimentally characterized ortholog with demonstrated 9,10(9',10')-cleavage activity on multiple carotenoid substrates, producing C13 and C14 apocarotenoids."
+  },
+  {
+    "uniprot_id": "Q9M6E2",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1 (CCD1) from Oryza sativa. Rice ortholog that cleaves carotenoids at the 9,10 and 9',10' double bonds, confirmed by in vitro enzyme assays and functional complementation."
+  },
+  {
+    "uniprot_id": "Q9LIR8",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1 (CCD1) from Lycopersicon esculentum. Tomato ortholog with demonstrated 9,10(9',10')-cleavage activity; functionally related to O65572 in apocarotenoid flavor/aroma volatile production."
+  },
+  {
+    "uniprot_id": "Q9FYT8",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1 (CCD1) from Crocus sativus. Saffron ortholog responsible for the production of safranal and other apocarotenoids via 9,10(9',10')-cleavage, directly linked to pigment and aroma biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M0G7",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 4 (CCD4) from Arabidopsis thaliana. Closely related CCD family member; while primary activity is 7,8-cleavage, it shares the same structural fold and catalytic machinery, and some variants exhibit 9,10-cleavage activity."
+  },
+  {
+    "uniprot_id": "Q9M0G9",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 7 (CCD7) from Arabidopsis thaliana. Member of the CCD family with a conserved Fe2+-dependent dioxygenase domain; involved in strigolactone biosynthesis, sharing the carotenoid cleavage mechanism with CCD1."
+  },
+  {
+    "uniprot_id": "Q9M0H0",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 8 (CCD8) from Arabidopsis thaliana. CCD family member that acts sequentially with CCD7 in strigolactone biosynthesis; possesses the same non-heme iron active site architecture as O65572."
+  },
+  {
+    "uniprot_id": "Q9FGF8",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1 (CCD1) from Petunia hybrida. Petunia ortholog with confirmed 9,10(9',10')-cleavage activity; functionally characterized in volatile apocarotenoid production, similar to O65572."
+  },
+  {
+    "uniprot_id": "Q9M0H1",
+    "evidence": "Carotenoid 9,10(9',10')-cleavage dioxygenase 1 (CCD1) from Vitis vinifera. Grapevine ortholog with demonstrated 9,10(9',10')-cleavage activity; involved in the formation of C13-norisoprenoid aroma compounds, directly analogous to O65572 function."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04035",
+    "evidence": "Human HMG-CoA reductase (HMGCR), EC 1.1.1.34, catalyzes the NADPH-dependent reduction of HMG-CoA to mevalonate; the canonical enzyme for this activity."
+  },
+  {
+    "uniprot_id": "P00347",
+    "evidence": "Hamster (Cricetulus griseus) HMG-CoA reductase, a well-characterized EC 1.1.1.34 enzyme used extensively in catalytic and structural studies."
+  },
+  {
+    "uniprot_id": "P12683",
+    "evidence": "Hamster HMGCR isoform with NADPH-dependent HMG-CoA reductase activity, functionally equivalent to the target enzyme."
+  },
+  {
+    "uniprot_id": "P54839",
+    "evidence": "Arabidopsis thaliana HMG-CoA reductase 1 (HMG1), EC 1.1.1.34, key plant mevalonate pathway enzyme."
+  },
+  {
+    "uniprot_id": "P13702",
+    "evidence": "Drosophila melanogaster HMG-CoA reductase, catalyzes the committed step of isoprenoid biosynthesis, EC 1.1.1.34."
+  },
+  {
+    "uniprot_id": "P12685",
+    "evidence": "Pseudomonas mevalonii HMG-CoA reductase, a class II NAD-dependent enzyme with HMG-CoA reductase activity, related EC 1.1.1.34/1.1.1.88."
+  },
+  {
+    "uniprot_id": "P22971",
+    "evidence": "Saccharomyces cerevisiae HMG1, HMG-CoA reductase isoform 1, EC 1.1.1.34, central to yeast sterol biosynthesis."
+  },
+  {
+    "uniprot_id": "P12684",
+    "evidence": "Human HMGCR-related reductase sequence with NADPH-dependent mevalonate-forming catalytic domain, EC 1.1.1.34."
+  },
+  {
+    "uniprot_id": "P29057",
+    "evidence": "Saccharomyces cerevisiae HMG2, second yeast HMG-CoA reductase isozyme with EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "Q01581",
+    "evidence": "Human HMG-CoA synthase functionally adjacent in the mevalonate pathway; shares HMG-CoA substrate context and is functionally related to HMGR."
+  }
+]

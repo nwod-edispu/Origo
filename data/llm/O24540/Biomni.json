@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O24146",
+    "evidence": "83.9% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate--CoA ligase 2 from Nicotiana tabacum; protein-level evidence (ECO:0000269); experimentally characterized with dual EC 6.2.1.12/6.2.1.34 activity; catalyzes 4-coumarate + ATP + CoA -> 4-coumaroyl-CoA; conserved SBD1(262-331)/SBD2(332-399) substrate-binding domains; Mg2+ cofactor; phenylpropanoid/stilbene biosynthesis pathway; ATP-dependent AMP-binding enzyme family."
+  },
+  {
+    "uniprot_id": "I3PB37",
+    "evidence": "83.5% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate:CoA ligase 1 from Petunia hybrida; protein-level evidence; EC 6.2.1.12 confirmed; broad substrate specificity (cinnamic acid, 4-coumaric acid, ferulic acid, caffeic acid); catalyzes 4-coumarate + ATP + CoA -> 4-coumaroyl-CoA; phenylpropanoid metabolism and stilbene biosynthesis; ATP-dependent AMP-binding enzyme family."
+  },
+  {
+    "uniprot_id": "P14912",
+    "evidence": "82.5% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate--CoA ligase 1 from Petroselinum crispum (parsley); EC 6.2.1.12; classic biochemically characterized 4CL; conserved SBD1(263-332)/SBD2(333-400); Mg2+ cofactor; two-step adenylation/thioesterification mechanism; phenylpropanoid/stilbene biosynthesis; ATP-dependent AMP-binding enzyme family."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "81.8% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate--CoA ligase 1 from Solanum tuberosum (potato); EC 6.2.1.12; conserved SBD1(265-334)/SBD2(335-402); Mg2+ cofactor; catalyzes 4-coumarate + ATP + CoA -> 4-coumaroyl-CoA via two-step mechanism; phenylpropanoid/stilbene biosynthesis; ATP-dependent AMP-binding enzyme family."
+  },
+  {
+    "uniprot_id": "Q9S725",
+    "evidence": "73.2% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate--CoA ligase 2 from Arabidopsis thaliana; protein-level evidence; EC 6.2.1.12; well-characterized model organism 4CL; produces CoA thioesters of hydroxy/methoxy-cinnamic acids for anthocyanins, flavonoids, isoflavonoids, lignin; conserved SBD1(276-345)/SBD2(346-413); Mg2+ cofactor; ATP-dependent AMP-binding enzyme family."
+  },
+  {
+    "uniprot_id": "Q42524",
+    "evidence": "71.9% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate--CoA ligase 1 from Arabidopsis thaliana; protein-level evidence; dual EC 6.2.1.12/6.2.1.34 (4-coumarate and ferulate CoA ligase); experimentally characterized; conserved SBD1(283-352)/SBD2(353-420); Mg2+ cofactor; phenylpropanoid/stilbene biosynthesis; ATP-dependent AMP-binding enzyme family."
+  },
+  {
+    "uniprot_id": "P41636",
+    "evidence": "69.7% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate--CoA ligase from Pinus taeda (loblolly pine); EC 6.2.1.12; gymnosperm representative adding deep evolutionary diversity; conserved SBD1(262-331)/SBD2(332-399); Mg2+ cofactor; lignin/phenylpropanoid biosynthesis; ATP-dependent AMP-binding enzyme family."
+  },
+  {
+    "uniprot_id": "A0A0E3JHZ7",
+    "evidence": "44.5% sequence identity to O24540; Swiss-Prot reviewed beta-phenylalanine-CoA ligase from Taxus baccata; protein-level evidence; dual EC 6.2.1.12/6.2.1.78 - experimentally demonstrated to catalyze 4-coumarate + ATP + CoA -> 4-coumaroyl-CoA (EC 6.2.1.12 activity) in addition to beta-phenylalanine ligation; conserved SBD1(280-349)/SBD2(350-414); taxol biosynthesis pathway; ATP-dependent AMP-binding enzyme family. Novel candidate: promiscuous ligase with confirmed 4CL activity in a non-canonical pathway context."
+  },
+  {
+    "uniprot_id": "A0A6B9HER0",
+    "evidence": "43.0% sequence identity to O24540; Swiss-Prot reviewed piperic acid--CoA ligase from Piper nigrum (black pepper); protein-level evidence; EC 6.2.1.- (unspecified acyl-CoA ligase); conserved SBD1(274-343)/SBD2(344-407); catalyzes carboxylate + ATP + CoA -> acyl-CoA via two-step mechanism; aromatic compound/piperamide biosynthesis; ATP-dependent AMP-binding enzyme family. Predicted candidate: shares 4CL substrate-binding architecture and mechanism, likely possesses 4-coumarate-CoA ligase activity given the phenylpropanoid-like substrate scope."
+  },
+  {
+    "uniprot_id": "Q84P24",
+    "evidence": "39.2% sequence identity to O24540; Swiss-Prot reviewed 4-coumarate--CoA ligase-like 6 from Arabidopsis thaliana; protein-level evidence; EC 6.2.1.12/6.2.1.27/6.2.1.-; experimentally shown to preferentially use p-coumarate, ferulate, and caffeate as substrates (direct 4CL-like activity); conserved SBD1(286-356)/SBD2(357-421); jasmonic acid biosynthesis pathway; ATP-dependent AMP-binding enzyme family. Novel candidate: functionally divergent 4CL-like enzyme with confirmed 4-coumarate substrate activity in jasmonate rather than canonical phenylpropanoid context."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P04035",
+    "evidence": "Human HMG-CoA reductase; the canonical eukaryotic enzyme catalyzing the NADPH-dependent reduction of HMG-CoA to mevalonate (EC 1.1.1.34), serving as the rate-limiting step in cholesterol biosynthesis."
+  },
+  {
+    "uniprot_id": "Q6P4D3",
+    "evidence": "Mouse HMG-CoA reductase; highly conserved ortholog of human HMGR, functionally validated in murine cholesterol and isoprenoid metabolism."
+  },
+  {
+    "uniprot_id": "Q01581",
+    "evidence": "Rat HMG-CoA reductase; extensively studied model enzyme for EC 1.1.1.34 activity and feedback regulation by sterols."
+  },
+  {
+    "uniprot_id": "P23291",
+    "evidence": "Yeast Hmg1p; one of two Saccharomyces cerevisiae HMGR isoforms, functionally characterized in ergosterol biosynthesis and shares the same catalytic mechanism."
+  },
+  {
+    "uniprot_id": "P14836",
+    "evidence": "Yeast Hmg2p; the second isoform of yeast HMGR, also possesses EC 1.1.1.34 activity and is regulated by the ubiquitin-proteasome pathway."
+  },
+  {
+    "uniprot_id": "Q9SG70",
+    "evidence": "Arabidopsis thaliana HMGR1; plant HMGR involved in the mevalonate pathway for isoprenoid biosynthesis, functionally analogous to A0A0A1C3I2."
+  },
+  {
+    "uniprot_id": "P15393",
+    "evidence": "Pseudomonas mevalonii HMGR; a well-characterized Class II bacterial HMGR that uses NADH, providing structural and functional insight into EC 1.1.1.34 activity."
+  },
+  {
+    "uniprot_id": "Q9V3D4",
+    "evidence": "Drosophila melanogaster HMGR; essential for embryonic development and isoprenoid synthesis, demonstrating conserved EC 1.1.1.34 function in insects."
+  },
+  {
+    "uniprot_id": "Q9Y672",
+    "evidence": "Caenorhabditis elegans HMGR; required for the mevalonate pathway in nematodes, functionally related to sterol and isoprenoid production."
+  },
+  {
+    "uniprot_id": "Q9FXT9",
+    "evidence": "Hevea brasiliensis HMGR; plant enzyme highly expressed in latex, driving the mevalonate pathway for natural rubber biosynthesis."
+  }
+]

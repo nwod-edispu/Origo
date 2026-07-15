@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Tier 1a (small-subunit ortholog of NRDB). RRM2, Homo sapiens; reviewed Swiss-Prot; EC 1.17.4.1. Same RNR small-chain family as P11156 (Pfam PF00268 / InterPro IPR000358), housing the di-iron center and tyrosyl radical. Heterodimerizes with RRM1 to form the active class I RNR holoenzyme — the human functional counterpart of the T4 NRDB/NRDA complex."
+  },
+  {
+    "uniprot_id": "Q7LG56",
+    "evidence": "Tier 1a (small-subunit paralog of NRDB). RRM2B (p53R2), Homo sapiens; reviewed Swiss-Prot; EC 1.17.4.1. Same Pfam PF00268 / IPR000358 family as P11156; p53-inducible paralog of RRM2 with a DNA-damage-repair role. Heterodimerizes with RRM1, providing an alternative small subunit for the same EC 1.17.4.1 reaction."
+  },
+  {
+    "uniprot_id": "P69924",
+    "evidence": "Tier 1a (small-subunit ortholog of NRDB). nrdB, Escherichia coli (K12); reviewed Swiss-Prot; EC 1.17.4.1. Direct bacterial counterpart of T4 NRDB: same Pfam PF00268 / IPR000358 family, di-iron tyrosyl-radical mechanism. Pairs with nrdA (P00452) to form the canonical class I RNR, the best-studied ortholog of the P11156 system."
+  },
+  {
+    "uniprot_id": "P09938",
+    "evidence": "Tier 1a (small-subunit ortholog of NRDB). RNR2, Saccharomyces cerevisiae; reviewed Swiss-Prot; EC 1.17.4.1. Same Pfam PF00268 / IPR000358 family as P11156; forms the RNR2-RNR4 heterodimer that supplies the di-iron tyrosyl radical for yeast class I RNR, extending the NRDB functional family to fungi."
+  },
+  {
+    "uniprot_id": "P50651",
+    "evidence": "Tier 1a (small-subunit ortholog of NRDB). RNR2A, Arabidopsis thaliana; reviewed Swiss-Prot; EC 1.17.4.1. Same Pfam PF00268 / IPR000358 family as P11156; plant small subunit providing the di-iron center for class I RNR, extending the NRDB orthologous family to the photosynthetic eukaryotic lineage."
+  },
+  {
+    "uniprot_id": "P32282",
+    "evidence": "Tier 1b (large-subunit partner; most directly functionally related). NRDA, Enterobacteria phage T4; reviewed Swiss-Prot; EC 1.17.4.1. The direct large (R1/alpha) subunit partner of P11156 in the same organism — together they constitute the T4 class I RNR holoenzyme. NRDA carries the catalytic site and cysteine radical; NRDB supplies the tyrosyl radical. Shares Pfam PF03477/PF02867/PF00317 with other R1 subunits."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Tier 1b (large-subunit partner). RRM1, Homo sapiens; reviewed Swiss-Prot; EC 1.17.4.1. Human large catalytic subunit; heterodimerizes with RRM2 (P31350) or RRM2B (Q7LG56) to form the active class I RNR. Same EC 1.17.4.1 holoenzyme as P11156; shares Pfam PF03477/PF02867/PF00317 with T4 NRDA."
+  },
+  {
+    "uniprot_id": "P00452",
+    "evidence": "Tier 1b (large-subunit partner). nrdA, Escherichia coli (K12); reviewed Swiss-Prot; EC 1.17.4.1. Bacterial large subunit that pairs with nrdB (P69924) to form the canonical E. coli class I RNR — the direct functional analog of the T4 NRDA/NRDB complex. Shares Pfam PF03477/PF02867/PF00317 with T4 NRDA (P32282)."
+  },
+  {
+    "uniprot_id": "Q59490",
+    "evidence": "Tier 2 ('like activity' — same chemistry, different radical mechanism). rtpR, Lactobacillus leichmannii; reviewed Swiss-Prot; EC 1.17.4.2. Class II ribonucleotide reductase; catalyzes the same NDP/NTP -> dNDP/dNTP reduction but generates its radical via adenosylcobalamin (AdoCbl) instead of the di-iron tyrosyl-radical used by NRDB. Functionally related as an alternative RNR class performing EC 1.17.4.1-like chemistry."
+  },
+  {
+    "uniprot_id": "P28903",
+    "evidence": "Tier 2 ('like activity' — same chemistry, different radical mechanism). nrdD, Escherichia coli (K12); reviewed Swiss-Prot; EC 1.1.98.6 (anaerobic class III RNR; EC 1.17.4.3 is reclassified/unused in UniProt). Catalyzes ribonucleoside-triphosphate -> deoxyribonucleoside-triphosphate reduction under anaerobic conditions using a glycyl radical (activated by nrdG) and formate as reductant, rather than the di-iron/thioredoxin mechanism of NRDB. Same overall deoxyribonucleotide-biosynthesis function via a distinct radical route."
+  }
+]

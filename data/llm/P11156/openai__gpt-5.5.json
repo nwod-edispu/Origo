@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P0A7Y4",
+    "evidence": "E. coli K-12 NrdA, the catalytic alpha partner of NRDB/P11156 in class Ia ribonucleoside-diphosphate reductase; directly forms the EC 1.17.4.1 holoenzyme with NrdB."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Human RRM2/RIR2 is a reviewed class Ia ribonucleotide reductase small subunit; NRDB-like beta subunit with conserved di-iron/tyrosyl-radical center required for EC 1.17.4.1 activity with RRM1."
+  },
+  {
+    "uniprot_id": "P23921",
+    "evidence": "Human RRM1/RIR1 is the large catalytic subunit of ribonucleoside-diphosphate reductase; functional partner of RRM2/RRM2B and annotated for EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "Q7LG56",
+    "evidence": "Human RRM2B/p53R2 is an NRDB-like small subunit of ribonucleotide reductase; supplies the radical-generating beta function for deoxyribonucleotide synthesis, especially DNA repair/mitochondrial dNTP supply."
+  },
+  {
+    "uniprot_id": "P09938",
+    "evidence": "Saccharomyces cerevisiae RNR2 is a reviewed ribonucleotide reductase small subunit; homologous to bacterial NrdB and part of the class Ia EC 1.17.4.1 enzyme complex."
+  },
+  {
+    "uniprot_id": "P21524",
+    "evidence": "Saccharomyces cerevisiae RNR1 is the major catalytic large subunit of ribonucleoside-diphosphate reductase; pairs with RNR2/RNR4 small subunits for EC 1.17.4.1-like activity."
+  },
+  {
+    "uniprot_id": "P21672",
+    "evidence": "Saccharomyces cerevisiae RNR3 is an inducible ribonucleotide reductase large subunit; paralog of RNR1 and functionally connected to RNR2/RNR4-dependent EC 1.17.4.1 activity during DNA-damage response."
+  },
+  {
+    "uniprot_id": "P49723",
+    "evidence": "Saccharomyces cerevisiae RNR4 is an RNR small-subunit beta-like protein; forms the active RNR2-RNR4 small-subunit complex needed by RNR1/RNR3 for class Ia ribonucleotide reduction."
+  },
+  {
+    "uniprot_id": "P04293",
+    "evidence": "Human herpesvirus 1 UL39/ICP6 is a viral ribonucleotide reductase large subunit; forms a class I RNR with UL40, supporting EC 1.17.4.1-like deoxyribonucleotide production during infection."
+  },
+  {
+    "uniprot_id": "P03176",
+    "evidence": "Human herpesvirus 1 UL40 is the viral ribonucleotide reductase small subunit; NRDB-like beta component that partners with UL39 and contains conserved motifs for class I RNR radical chemistry."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Glycine max chalcone isomerase (CHI) involved in the biosynthesis of flavonoid precursors, sharing high sequence similarity and conserved active site residues with Q8VZW3."
+  },
+  {
+    "uniprot_id": "P08113",
+    "evidence": "Phaseolus vulgaris chalcone isomerase, a well-characterized enzyme catalyzing the cyclization of chalcones to flavanones (EC 5.5.1.6), highly homologous to Arabidopsis CHI."
+  },
+  {
+    "uniprot_id": "P11285",
+    "evidence": "Petunia hybrida chalcone isomerase A, essential for flower pigmentation, shares the characteristic chalcone isomerase fold and catalytic mechanism with Q8VZW3."
+  },
+  {
+    "uniprot_id": "Q43755",
+    "evidence": "Dianthus caryophyllus chalcone isomerase, catalyzes the intramolecular cyclization of chalcone, showing strong sequence and functional conservation with Arabidopsis CHI."
+  },
+  {
+    "uniprot_id": "O22443",
+    "evidence": "Medicago sativa chalcone isomerase, involved in legume flavonoid/isoflavonoid biosynthesis, structurally and functionally related to Q8VZW3."
+  },
+  {
+    "uniprot_id": "P14878",
+    "evidence": "Callistephus chinensis chalcone isomerase, catalyzes the conversion of chalcones to flavanones, sharing conserved substrate-binding residues with Q8VZW3."
+  },
+  {
+    "uniprot_id": "Q9S7B5",
+    "evidence": "Arabidopsis thaliana chalcone isomerase-like protein (CHIL), a non-catalytic auxiliary protein that physically interacts with CHI (Q8VZW3) to enhance its isomerase activity."
+  },
+  {
+    "uniprot_id": "Q8W4B9",
+    "evidence": "Oryza sativa chalcone isomerase, involved in the rice flavonoid pathway, possessing conserved catalytic residues essential for EC 5.5.1.6 activity."
+  },
+  {
+    "uniprot_id": "Q9SEB5",
+    "evidence": "Solanum lycopersicum chalcone isomerase, key enzyme in tomato flavonoid biosynthesis, highly homologous to Q8VZW3 with conserved active site architecture."
+  },
+  {
+    "uniprot_id": "Q9XHR3",
+    "evidence": "Zea mays chalcone isomerase, involved in maize anthocyanin biosynthesis, sharing high sequence identity and functional characteristics with Arabidopsis CHI."
+  }
+]

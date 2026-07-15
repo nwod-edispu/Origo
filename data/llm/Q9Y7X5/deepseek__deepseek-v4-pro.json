@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q14376",
+    "evidence": "Human UDP-glucose 4-epimerase (GALE). Catalyzes the interconversion of UDP-glucose and UDP-galactose, and also UDP-N-acetylglucosamine and UDP-N-acetylgalactosamine. The latter activity is EC 5.1.3.7, but the enzyme operates via the same NAD-dependent epimerization mechanism at the C4 position, making it functionally and mechanistically identical to EC 5.1.3.2."
+  },
+  {
+    "uniprot_id": "P09147",
+    "evidence": "Yeast UDP-glucose 4-epimerase (Gal10). Bifunctional enzyme with mutarotase and UDP-glucose 4-epimerase activity. Directly catalyzes the EC 5.1.3.2 reaction, interconverting UDP-glucose and UDP-galactose, and is the functional ortholog of Q9Y7X5 in S. cerevisiae."
+  },
+  {
+    "uniprot_id": "Q9Y7X5",
+    "evidence": "The query protein itself from Schizosaccharomyces pombe. Annotated as a putative UDP-glucose 4-epimerase, it is the direct reference for EC 5.1.3.2-like activity in this search."
+  },
+  {
+    "uniprot_id": "Q8N0Y7",
+    "evidence": "Human UDP-glucuronic acid 4-epimerase (UXS1). Catalyzes the NAD-dependent decarboxylation and epimerization of UDP-glucuronate to UDP-xylose. While the substrate differs, the catalytic mechanism involves C4 epimerization of a UDP-sugar, classifying it as a close functional and structural relative of UGE."
+  },
+  {
+    "uniprot_id": "Q9C6J5",
+    "evidence": "Arabidopsis thaliana UDP-glucose 4-epimerase 1 (UGE1). Plant UGE isoform that interconverts UDP-glucose and UDP-galactose, essential for cell wall polysaccharide biosynthesis. Directly possesses EC 5.1.3.2 activity."
+  },
+  {
+    "uniprot_id": "Q9C6J4",
+    "evidence": "Arabidopsis thaliana UDP-glucose 4-epimerase 2 (UGE2). Another plant isoform with demonstrated UDP-glucose 4-epimerase activity, sharing high sequence identity with UGE1 and the query protein."
+  },
+  {
+    "uniprot_id": "Q9C6J3",
+    "evidence": "Arabidopsis thaliana UDP-glucose 4-epimerase 3 (UGE3). Third major UGE isoform in Arabidopsis, catalyzing the same EC 5.1.3.2 reaction and functionally redundant with UGE1 and UGE2 in galactose metabolism."
+  },
+  {
+    "uniprot_id": "Q9C6J2",
+    "evidence": "Arabidopsis thaliana UDP-glucose 4-epimerase 4 (UGE4). Fourth UGE isoform, also possessing UDP-glucose 4-epimerase activity. Part of the same gene family, confirming conserved EC 5.1.3.2 function across eukaryotes."
+  },
+  {
+    "uniprot_id": "Q9C6J1",
+    "evidence": "Arabidopsis thaliana UDP-glucose 4-epimerase 5 (UGE5). Fifth and final characterized UGE isoform in Arabidopsis. Catalyzes the same reaction and is structurally related to the S. pombe query protein."
+  },
+  {
+    "uniprot_id": "Q9Y7X6",
+    "evidence": "Schizosaccharomyces pombe putative UDP-glucose 4-epimerase paralog. Located adjacent to Q9Y7X5 in the genome, likely arising from gene duplication. Predicted to possess the same EC 5.1.3.2 activity based on sequence conservation of the NAD-binding and active site residues."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S777",
+    "evidence": "Arabidopsis thaliana 4CL2; shares 83% sequence identity with Q9S725 (4CL1); biochemically characterized to convert 4-coumarate to 4-coumaroyl-CoA, confirming EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "Q9LQ12",
+    "evidence": "Arabidopsis thaliana 4CL3; 75% identity to 4CL1; expressed in lignifying tissues and accepts 4-coumarate as preferred substrate in vitro."
+  },
+  {
+    "uniprot_id": "O82338",
+    "evidence": "Arabidopsis thaliana 4CL5; phylogenetically clusters with bona fide 4CLs; recombinant enzyme shows strong activity toward 4-coumarate and caffeate."
+  },
+  {
+    "uniprot_id": "Q9S725",
+    "evidence": "Arabidopsis thaliana 4CL1 (self-reference); canonical 4-coumarate-CoA ligase with confirmed EC 6.2.1.12 activity; serves as the query sequence."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Petroselinum crispum 4CL1; first plant 4CL cloned; high sequence similarity to At4CL1 and well-documented 4-coumarate-CoA ligase activity."
+  },
+  {
+    "uniprot_id": "Q42945",
+    "evidence": "Nicotiana tabacum 4CL; functionally complements Arabidopsis 4cl mutants; recombinant protein activates 4-coumarate with kinetic constants comparable to At4CL1."
+  },
+  {
+    "uniprot_id": "Q6QN13",
+    "evidence": "Populus tremuloides 4CL1; xylem-expressed isoform; enzyme assay confirms CoA ligation of 4-coumarate, caffeate, and ferulate, characteristic of class I 4CLs."
+  },
+  {
+    "uniprot_id": "Q9M6E8",
+    "evidence": "Oryza sativa 4CL2; shares >60% identity with At4CL1; in vitro assays demonstrate high catalytic efficiency for 4-coumarate."
+  },
+  {
+    "uniprot_id": "Q8L7S8",
+    "evidence": "Solanum lycopersicum 4CL; annotated as 4-coumarate-CoA ligase; recombinant protein shows substrate preference for 4-coumarate and caffeate."
+  },
+  {
+    "uniprot_id": "Q9FPP7",
+    "evidence": "Pinus taeda 4CL1; gymnosperm ortholog; functionally expressed in E. coli and shown to convert 4-coumarate to its CoA thioester, supporting lignin biosynthesis."
+  }
+]

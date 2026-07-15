@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30073",
+    "evidence": "Medicago sativa chalcone synthase paralog of P30074; annotated as naringenin-chalcone synthase/EC 2.3.1.74-type III polyketide synthase, directly supporting CHS-like activity."
+  },
+  {
+    "uniprot_id": "P30075",
+    "evidence": "Medicago sativa CHS isoform closely related to P30074; flavonoid-pathway type III PKS annotated with chalcone synthase-like function."
+  },
+  {
+    "uniprot_id": "P13114",
+    "evidence": "Arabidopsis thaliana TT4/CHS; experimentally characterized chalcone synthase in flavonoid biosynthesis, annotated EC 2.3.1.74."
+  },
+  {
+    "uniprot_id": "P07278",
+    "evidence": "Petunia hybrida chalcone synthase; classic plant CHS involved in anthocyanin/flavonoid production and annotated as EC 2.3.1.74."
+  },
+  {
+    "uniprot_id": "P10243",
+    "evidence": "Antirrhinum majus chalcone synthase; flavonoid biosynthetic enzyme with CHS/type III PKS annotation consistent with EC 2.3.1.74 activity."
+  },
+  {
+    "uniprot_id": "P19147",
+    "evidence": "Glycine max chalcone synthase family member; annotated CHS involved in isoflavonoid/flavonoid biosynthesis, functionally analogous to P30074."
+  },
+  {
+    "uniprot_id": "P24824",
+    "evidence": "Zea mays C2 chalcone synthase; genetically and functionally linked to anthocyanin biosynthesis, with CHS/EC 2.3.1.74-type activity."
+  },
+  {
+    "uniprot_id": "P06408",
+    "evidence": "Petroselinum crispum chalcone synthase; well-studied parsley CHS induced in phenylpropanoid/flavonoid metabolism and annotated as EC 2.3.1.74."
+  },
+  {
+    "uniprot_id": "P51092",
+    "evidence": "Vitis vinifera chalcone synthase; plant flavonoid-pathway type III polyketide synthase annotated with chalcone synthase activity."
+  },
+  {
+    "uniprot_id": "P15688",
+    "evidence": "Triticum aestivum chalcone synthase; grass CHS homolog associated with flavonoid biosynthesis and expected EC 2.3.1.74-like activity."
+  }
+]

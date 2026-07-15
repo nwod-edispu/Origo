@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Directly annotated as EC 1.17.4.1 in UniProt. This is the small subunit (R2) of ribonucleotide reductase in mammals, forming an active heterodimer with the large subunit RRM1, functionally identical to NrdB."
+  },
+  {
+    "uniprot_id": "P11157",
+    "evidence": "This is the small subunit of ribonucleotide reductase in hamster (R2). It is a direct ortholog of yeast NrdB and possesses EC 1.17.4.1 activity as part of the active enzyme complex."
+  },
+  {
+    "uniprot_id": "P49723",
+    "evidence": "This is the small subunit of ribonucleotide reductase in mouse (R2). It provides the tyrosyl radical necessary for ribonucleotide reduction, the hallmark of EC 1.17.4.1 catalysis."
+  },
+  {
+    "uniprot_id": "Q02871",
+    "evidence": "This is the small subunit of ribonucleotide reductase in chicken (R2). It directly corresponds to NrdB and harbors the same dinuclear iron center and tyrosyl radical required for its EC 1.17.4.1 function."
+  },
+  {
+    "uniprot_id": "P49022",
+    "evidence": "This is the small subunit of ribonucleotide reductase in C. elegans (R2). It functions with the large subunit to reduce ribonucleotides to deoxyribonucleotides, a reaction catalyzed by EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P48591",
+    "evidence": "This is the small subunit of ribonucleotide reductase in Drosophila melanogaster (R2). Its sequence and conserved active site residues confirm it as an NrdB homolog with EC 1.17.4.1 activity."
+  },
+  {
+    "uniprot_id": "P36574",
+    "evidence": "This is the small subunit of ribonucleotide reductase in Dictyostelium discoideum (R2). It is a clear ortholog of yeast NrdB and is annotated to contribute to EC 1.17.4.1 catalytic activity."
+  },
+  {
+    "uniprot_id": "Q9VPP8",
+    "evidence": "This is the small subunit of ribonucleotide reductase in Anopheles gambiae (R2). It is structurally and functionally homologous to NrdB, containing the essential diferric-tyrosyl radical cofactor for EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "Q5Z865",
+    "evidence": "This is the small subunit of ribonucleotide reductase in Xenopus tropicalis (R2). It is a direct NrdB homolog, providing the radical species essential for the ribonucleotide reduction reaction described by EC 1.17.4.1."
+  },
+  {
+    "uniprot_id": "P11156",
+    "evidence": "This is the query protein itself (yeast NrdB/Rnr2). It is the canonical small subunit of ribonucleotide reductase, directly possessing EC 1.17.4.1 activity when complexed with the large subunit Rnr1."
+  }
+]

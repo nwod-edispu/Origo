@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9LR44",
+    "evidence": "Arabidopsis UGT73B3, glycosyltransferase family 1, transfers UDP-glucose to flavonoid/phenolic acceptors; high sequence identity to UGT73B6, EC 2.4.1.- activity."
+  },
+  {
+    "uniprot_id": "Q9LZ40",
+    "evidence": "Arabidopsis UGT73B4, family 1 UDP-glycosyltransferase with PSPG motif; close paralog of UGT73B6 sharing flavonol glucosylation function."
+  },
+  {
+    "uniprot_id": "Q9LZ41",
+    "evidence": "Arabidopsis UGT73B5, UDP-glucose:flavonoid glycosyltransferase in same UGT73B subfamily, EC 2.4.1.x activity, near-identical to Q6QDB6."
+  },
+  {
+    "uniprot_id": "Q9SBQ8",
+    "evidence": "Arabidopsis UGT73B2, glucosyltransferase acting on hydroxycinnamic acids/flavonoids, member of UGT73B cluster functionally related to UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9SJL5",
+    "evidence": "Arabidopsis UGT73B1, family 1 GT with conserved PSPG box, UDP-glucose donor specificity, paralogous to UGT73B6."
+  },
+  {
+    "uniprot_id": "Q9LVW8",
+    "evidence": "Arabidopsis UGT73C6, UDP-glucose:flavonol 7-O-glucosyltransferase, same UGT73 clade, EC 2.4.1.- activity functionally analogous."
+  },
+  {
+    "uniprot_id": "Q9ZQ95",
+    "evidence": "Arabidopsis UGT73C5 (brassinosteroid/zearalenone glucosyltransferase), family 1 GT with broad small-molecule glucosylation, related to UGT73B6."
+  },
+  {
+    "uniprot_id": "P56725",
+    "evidence": "Crocus/plant UDP-glucose flavonoid glycosyltransferase, classic GT1 PSPG-motif enzyme with EC 2.4.1.x activity homologous to UGT73 family."
+  },
+  {
+    "uniprot_id": "Q9FE39",
+    "evidence": "Plant flavonoid 3-O-glucosyltransferase, family 1 UGT performing UDP-glucose transfer to phenolic acceptors, functionally comparable to UGT73B6."
+  },
+  {
+    "uniprot_id": "P51094",
+    "evidence": "Maize UDP-glucose:flavonoid 3-O-glucosyltransferase (Bz1), well-characterized GT1 EC 2.4.1.91 enzyme, mechanistic homolog of UGT73B6."
+  }
+]

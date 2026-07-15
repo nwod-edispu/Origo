@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O24541",
+    "evidence": "Paralog of 4CL1 with high sequence identity (~85%); experimentally confirmed EC 6.2.1.12 activity; functions in lignin biosynthesis pathway alongside 4CL1."
+  },
+  {
+    "uniprot_id": "Q9S7U5",
+    "evidence": "A. thaliana 4CL family member; biochemically characterized with confirmed 4-coumarate-CoA ligase activity; preferentially involved in flavonoid biosynthesis rather than lignin."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Pioneering 4CL clone from parsley; extensively biochemically characterized; confirmed EC 6.2.1.12 activity with 4-coumarate, caffeate, and ferulate as substrates."
+  },
+  {
+    "uniprot_id": "Q43654",
+    "evidence": "Well-studied 4CL from quaking aspen; key enzyme in lignin biosynthesis in woody angiosperms; experimentally verified 4-coumaroyl-CoA formation with high catalytic efficiency."
+  },
+  {
+    "uniprot_id": "Q9LQ03",
+    "evidence": "A. thaliana 4CL gene family member; contains conserved adenylate-forming enzyme catalytic motifs (SSGTT-GxPKG); phylogenetically clusters with functionally validated class I 4CLs."
+  },
+  {
+    "uniprot_id": "Q8L4N1",
+    "evidence": "A. thaliana 4CL family member; shares conserved AMP-binding domain and catalytic residues with characterized 4CLs; predicted hydroxycinnamate-CoA ligase activity based on structural homology."
+  },
+  {
+    "uniprot_id": "Q9FGC4",
+    "evidence": "Rice 4CL ortholog; conserved AMP-binding and CoA-binding domain architecture; key phenylpropanoid pathway enzyme in monocots with high sequence similarity to validated dicot 4CLs."
+  },
+  {
+    "uniprot_id": "B8A2G4",
+    "evidence": "Maize 4CL candidate with high sequence homology to biochemically characterized 4CLs; contains signature motifs of hydroxycinnamate-CoA ligases; implicated in lignin biosynthesis in maize."
+  },
+  {
+    "uniprot_id": "Q84P42",
+    "evidence": "Poplar 4CL closely related to aspen Q43654; characterized in lignin biosynthesis studies; conserved active site residues for 4-coumarate activation and CoA thioester formation."
+  },
+  {
+    "uniprot_id": "Q9M0D8",
+    "evidence": "4CL family member with high sequence similarity to validated 4CLs; contains conserved adenylate-forming domain; predicted to activate hydroxycinnamic acids based on phylogenetic clustering with known 4CLs."
+  }
+]

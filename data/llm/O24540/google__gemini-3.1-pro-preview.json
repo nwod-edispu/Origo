@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S777",
+    "evidence": "4-coumarate--CoA ligase 2 (4CL2) from Arabidopsis thaliana. It is a direct paralog to O24540 (4CL1) and shares high sequence identity, functioning alongside it in the phenylpropanoid pathway for lignin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9S775",
+    "evidence": "4-coumarate--CoA ligase 3 (4CL3) from Arabidopsis thaliana. It is an isozyme of O24540 that specifically channels precursors into flavonoid biosynthesis rather than lignin, possessing confirmed EC 6.2.1.12 activity."
+  },
+  {
+    "uniprot_id": "Q9S7M4",
+    "evidence": "4-coumarate--CoA ligase 4 (4CL4) from Arabidopsis thaliana. A functionally related homolog to O24540 that exhibits distinct substrate specificity, preferring sinapate, but retains the conserved AMP-binding domain characteristic of 4CLs."
+  },
+  {
+    "uniprot_id": "O24145",
+    "evidence": "4-coumarate--CoA ligase 1 from Nicotiana tabacum. Shares the highly conserved AMP-binding domain and catalytic residues with Arabidopsis 4CL1, experimentally verified to catalyze the formation of 4-coumaroyl-CoA."
+  },
+  {
+    "uniprot_id": "Q42770",
+    "evidence": "4-coumarate--CoA ligase 1 from Glycine max (Soybean). An ortholog of O24540 that catalyzes the same EC 6.2.1.12 reaction, playing a critical role in the production of isoflavonoids and lignin in legumes."
+  },
+  {
+    "uniprot_id": "Q8H0G9",
+    "evidence": "4-coumarate--CoA ligase 1 from Oryza sativa (Rice). Represents a monocot ortholog of O24540, essential for the biosynthesis of monolignols and flavonoids, with confirmed 4-coumarate-CoA ligase activity."
+  },
+  {
+    "uniprot_id": "Q43074",
+    "evidence": "4-coumarate--CoA ligase 1 from Populus tremuloides (Quaking aspen). Functionally analogous to O24540, it is highly expressed in differentiating xylem and is a key enzyme for wood formation and lignin synthesis."
+  },
+  {
+    "uniprot_id": "P14912",
+    "evidence": "4-coumarate--CoA ligase from Petunia hybrida. Experimentally characterized to possess EC 6.2.1.12 activity, sharing significant structural and functional homology with Arabidopsis 4CL enzymes."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "4-coumarate--CoA ligase 1 from Solanum tuberosum (Potato). Involved in suberin and lignin synthesis in response to wounding or infection, sharing high sequence homology and identical catalytic function with O24540."
+  },
+  {
+    "uniprot_id": "P43312",
+    "evidence": "4-coumarate--CoA ligase from Pinus taeda (Loblolly pine). Represents a gymnosperm ortholog with conserved EC 6.2.1.12 activity, demonstrating the deep evolutionary conservation of the 4CL function relative to O24540."
+  }
+]

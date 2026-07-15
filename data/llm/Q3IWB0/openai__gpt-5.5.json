@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "A5FJN4",
+    "evidence": "Flavobacterium johnsoniae MIO-dependent aromatic amino-acid ammonia-lyase commonly used as FjTAL; experimentally reported to deaminate L-tyrosine to p-coumarate, making it a strong EC 4.3.1.23-like candidate related to Q3IWB0."
+  },
+  {
+    "uniprot_id": "Q8GHB1",
+    "evidence": "Sam8 from Saccharothrix espanaensis; characterized tyrosine ammonia-lyase in the coumarin/phenylpropanoid pathway, catalyzing L-tyrosine ammonia elimination to p-coumaric acid."
+  },
+  {
+    "uniprot_id": "Q9K4F7",
+    "evidence": "SgcC4 from Streptomyces globisporus; characterized MIO-dependent L-tyrosine ammonia-lyase involved in C-1027 biosynthesis, directly matching EC 4.3.1.23-type chemistry."
+  },
+  {
+    "uniprot_id": "Q3M5Z3",
+    "evidence": "Anabaena variabilis aromatic ammonia-lyase/AvPAL; biochemically characterized PAL/TAL enzyme with measurable L-tyrosine deamination and conserved MIO active-site motif."
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Rhodotorula/Rhodosporidium phenylalanine ammonia-lyase family enzyme with reported tyrosine ammonia-lyase side activity; shares the MIO-dependent PAL/TAL catalytic scaffold."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Arabidopsis thaliana PAL1; experimentally characterized aromatic amino-acid ammonia-lyase with conserved MIO motif and reported promiscuous tyrosine deamination, functionally related to TAL enzymes."
+  },
+  {
+    "uniprot_id": "P45724",
+    "evidence": "Arabidopsis thaliana PAL2; close PAL/TAL-family homolog of PAL1, MIO-dependent, phenylpropanoid-pathway enzyme with potential/observed TAL-like L-tyrosine ammonia-lyase activity."
+  },
+  {
+    "uniprot_id": "P45725",
+    "evidence": "Arabidopsis thaliana PAL3; MIO-forming aromatic amino-acid ammonia-lyase in the same PAL/TAL superfamily, making it a plausible EC 4.3.1.23-like tyrosine-deaminating candidate."
+  },
+  {
+    "uniprot_id": "P19142",
+    "evidence": "Petroselinum crispum PAL isoenzyme; classic experimentally characterized plant MIO-dependent PAL with known low-level TAL side activity and strong mechanistic similarity to Q3IWB0."
+  },
+  {
+    "uniprot_id": "P24481",
+    "evidence": "Petroselinum crispum PAL isoenzyme; conserved aromatic ammonia-lyase/MIO catalytic machinery and phenylpropanoid function support likely TAL-like tyrosine ammonia-lyase activity."
+  }
+]

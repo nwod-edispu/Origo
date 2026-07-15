@@ -1,0 +1,52 @@
+[
+  {
+    "uniprot_id": "A0A2U7XUE3",
+    "score": 0.94874,
+    "pdb_path": "A0A2U7XUE3.1.pdb"
+  },
+  {
+    "uniprot_id": "A4F1Q8",
+    "score": 0.87345,
+    "pdb_path": "A4F1Q8.pdb"
+  },
+  {
+    "uniprot_id": "A5HBK6",
+    "score": 0.87,
+    "pdb_path": "A5HBK6.pdb"
+  },
+  {
+    "uniprot_id": "Q2PF16",
+    "score": 0.868655,
+    "pdb_path": "Q2PF16.pdb"
+  },
+  {
+    "uniprot_id": "P11651",
+    "score": 0.86815,
+    "pdb_path": "P11651.pdb"
+  },
+  {
+    "uniprot_id": "Q6BEH3",
+    "score": 0.86809,
+    "pdb_path": "Q6BEH3.pdb"
+  },
+  {
+    "uniprot_id": "Q8H0G1",
+    "score": 0.86673,
+    "pdb_path": "Q8H0G1.pdb"
+  },
+  {
+    "uniprot_id": "Q93XE6",
+    "score": 0.86429,
+    "pdb_path": "Q93XE6.pdb"
+  },
+  {
+    "uniprot_id": "P14298",
+    "score": 0.863755,
+    "pdb_path": "P14298.pdb"
+  },
+  {
+    "uniprot_id": "Q6QHK0",
+    "score": 0.861495,
+    "pdb_path": "Q6QHK0.pdb"
+  }
+]

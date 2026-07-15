@@ -1,0 +1,92 @@
+[
+  {
+    "uniprot_id": "Q9SIX1",
+    "protein_name": "3-ketoacyl-CoA synthase 9",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "paralog",
+    "sequence_identity_to_kcs17_pct": 81.5,
+    "evidence": "3-ketoacyl-CoA synthase 9 (Arabidopsis thaliana); 82% sequence identity to KCS17; FAE domain / chalcone-stilbene synthase family member; experimental evidence of VLCFA elongation: Involved in the elongation of C22 to C24 fatty acids, which are precursors for the biosynthesis of cuticular waxes, aliphatic suberins, and membrane lipids, including sphingolipids and phospholipids"
+  },
+  {
+    "uniprot_id": "Q38860",
+    "protein_name": "3-ketoacyl-CoA synthase 18",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "paralog",
+    "sequence_identity_to_kcs17_pct": 63.9,
+    "evidence": "3-ketoacyl-CoA synthase 18 (Arabidopsis thaliana); 64% sequence identity to KCS17; FAE domain / chalcone-stilbene synthase family member; experimental evidence of VLCFA elongation: Contributes to fatty acids elongation and stockage in developing seeds. Active on both saturated and mono-unsaturated acyl-CoAs of 16 and 18 carbons. Required for the elongation of C18 to C20 and of C"
+  },
+  {
+    "uniprot_id": "Q9FG87",
+    "protein_name": "3-ketoacyl-CoA synthase 20",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "paralog",
+    "sequence_identity_to_kcs17_pct": 63.2,
+    "evidence": "3-ketoacyl-CoA synthase 20 (Arabidopsis thaliana); 63% sequence identity to KCS17; FAE domain / chalcone-stilbene synthase family member; experimental evidence of VLCFA elongation: Mediates the synthesis of VLCFAs from 22 to 26 carbons in length (e.g. C22, C24, C26) (PMID:15277688). Functionally redundant with KCS2 in the two-carbon elongation of C22 fatty acids that is requir"
+  },
+  {
+    "uniprot_id": "Q5XEP9",
+    "protein_name": "3-ketoacyl-CoA synthase 2",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "paralog",
+    "sequence_identity_to_kcs17_pct": 63.0,
+    "evidence": "3-ketoacyl-CoA synthase 2 (Arabidopsis thaliana); 63% sequence identity to KCS17; FAE domain / chalcone-stilbene synthase family member; experimental evidence of VLCFA elongation: Mediates the synthesis of VLCFAs from 22 to 26 carbons in length (e.g. C22, C24, C26) (PMID:15277688). Involved in the elongation of C20 fatty acid suberin precursors (PMID:18786002). Functionally"
+  },
+  {
+    "uniprot_id": "O48780",
+    "protein_name": "3-ketoacyl-CoA synthase 11",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "paralog",
+    "sequence_identity_to_kcs17_pct": 60.6,
+    "evidence": "3-ketoacyl-CoA synthase 11 (Arabidopsis thaliana); 61% sequence identity to KCS17; FAE domain / chalcone-stilbene synthase family member; experimental evidence of VLCFA elongation: Active on both saturated and mono-unsaturated acyl chains C16 to C20"
+  },
+  {
+    "uniprot_id": "Q9XF43",
+    "protein_name": "3-ketoacyl-CoA synthase 6",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "paralog",
+    "sequence_identity_to_kcs17_pct": 59.8,
+    "evidence": "3-ketoacyl-CoA synthase 6 (Arabidopsis thaliana); 60% sequence identity to KCS17; FAE domain / chalcone-stilbene synthase family member; experimental evidence of VLCFA elongation: Contributes to cuticular wax and suberin biosynthesis. Involved in both decarbonylation and acyl-reduction wax synthesis pathways. Required for elongation of C24 fatty acids, an essential step of the "
+  },
+  {
+    "uniprot_id": "Q9C6L5",
+    "protein_name": "3-ketoacyl-CoA synthase 5",
+    "organism": "Arabidopsis thaliana",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "paralog",
+    "sequence_identity_to_kcs17_pct": 58.5,
+    "evidence": "3-ketoacyl-CoA synthase 5 (Arabidopsis thaliana); 58% sequence identity to KCS17; FAE domain / chalcone-stilbene synthase family member; experimental evidence of VLCFA elongation: Mediates mostly the synthesis of VLCFAs from 26 to 30 carbons in length (e.g. C20:1, C26, C28, C30)"
+  },
+  {
+    "uniprot_id": "Q9BW60",
+    "protein_name": "Very long chain fatty acid elongase 1",
+    "organism": "Homo sapiens",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "functional analog",
+    "sequence_identity_to_kcs17_pct": 28.0,
+    "evidence": "Very long chain fatty acid elongase 1 (Homo sapiens); 28% sequence identity to KCS17; ELO family functional analog catalyzing the same EC 2.3.1.199 reaction; experimental evidence of VLCFA elongation: Catalyzes the first and rate-limiting reaction of the four reactions that constitute the long-chain fatty acids elongation cycle (PMID:29496980, PMID:30487246). This endoplasmic reticulum-bound en"
+  },
+  {
+    "uniprot_id": "Q9HB03",
+    "protein_name": "Very long chain fatty acid elongase 3",
+    "organism": "Homo sapiens",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "functional analog",
+    "sequence_identity_to_kcs17_pct": 26.7,
+    "evidence": "Very long chain fatty acid elongase 3 (Homo sapiens); 27% sequence identity to KCS17; ELO family functional analog catalyzing the same EC 2.3.1.199 reaction; experimental evidence of VLCFA elongation: Catalyzes the first and rate-limiting reaction of the four reactions that constitute the long-chain fatty acids elongation cycle. This endoplasmic reticulum-bound enzymatic process allows the addition"
+  },
+  {
+    "uniprot_id": "Q9GZR5",
+    "protein_name": "Very long chain fatty acid elongase 4",
+    "organism": "Homo sapiens",
+    "ec_number": "2.3.1.199",
+    "relationship_to_kcs17": "functional analog",
+    "sequence_identity_to_kcs17_pct": 25.5,
+    "evidence": "Very long chain fatty acid elongase 4 (Homo sapiens); 26% sequence identity to KCS17; ELO family functional analog catalyzing the same EC 2.3.1.199 reaction; experimental evidence of VLCFA elongation: Catalyzes the first and rate-limiting reaction of the four reactions that constitute the long-chain fatty acids elongation cycle. This endoplasmic reticulum-bound enzymatic process allows the addition"
+  }
+]

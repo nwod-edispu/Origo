@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P13114",
+    "evidence": "Annotated as Chalcone synthase A in Petunia hybrida, sharing high sequence identity and conserved catalytic triad with P30074."
+  },
+  {
+    "uniprot_id": "P06515",
+    "evidence": "Experimentally characterized chalcone synthase from Antirrhinum majus, catalyzing the same EC 2.3.1.74 reaction."
+  },
+  {
+    "uniprot_id": "P43282",
+    "evidence": "Arabidopsis thaliana chalcone synthase (TT4), a well-studied ortholog essential for flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P24824",
+    "evidence": "Hordeum vulgare chalcone synthase 1, functionally related to P30074 in the phenylpropanoid pathway."
+  },
+  {
+    "uniprot_id": "P11135",
+    "evidence": "Glycine max chalcone synthase 1, shares the type III polyketide synthase fold and EC 2.3.1.74 activity."
+  },
+  {
+    "uniprot_id": "P08894",
+    "evidence": "Phaseolus vulgaris chalcone synthase 1, a closely related legume ortholog to Medicago sativa CHS."
+  },
+  {
+    "uniprot_id": "P14164",
+    "evidence": "Pisum sativum chalcone synthase, another legume ortholog with confirmed EC 2.3.1.74 activity."
+  },
+  {
+    "uniprot_id": "P51092",
+    "evidence": "Vitis vinifera chalcone synthase, key enzyme in grape flavonoid production with conserved CHS active site."
+  },
+  {
+    "uniprot_id": "P24512",
+    "evidence": "Zea mays chalcone synthase C2, a monocot ortholog demonstrating conserved EC 2.3.1.74 function across angiosperms."
+  },
+  {
+    "uniprot_id": "P30072",
+    "evidence": "Solanum tuberosum chalcone synthase 1, shares high homology and identical catalytic function in plant specialized metabolism."
+  }
+]

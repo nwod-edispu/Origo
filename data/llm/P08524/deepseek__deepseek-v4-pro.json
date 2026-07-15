@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P87263",
+    "evidence": "Encodes the enzyme (2Z,6E)-farnesyl diphosphate synthase (cis-FPPS), which catalyzes the condensation of isopentenyl diphosphate (IPP) with dimethylallyl diphosphate (DMAPP) and geranyl diphosphate (GPP) to yield primarily (2Z,6E)-farnesyl diphosphate (Z,E-FPP). This is mechanistically identical to the reaction catalyzed by ERG20 (all-trans-FPP synthase), and its EC classification (EC 2.5.1.92) is a functional subclass within the broader EC 2.5.1.10 category, displaying highly similar substrate specificity and catalytic mechanism."
+  },
+  {
+    "uniprot_id": "Q60351",
+    "evidence": "Bifunctional enzyme that catalyzes the sequential condensation of IPP with DMAPP and GPP to form FPP (EC 2.5.1.10/FPP synthase activity). It is the functional ortholog of yeast ERG20 in the archaeal isoprenoid pathway, sharing the exact enzymatic activity and a conserved aspartate-rich DDXXD motif essential for substrate binding and catalysis."
+  },
+  {
+    "uniprot_id": "Q9WYA3",
+    "evidence": "Catalyzes the formation of isoprenoid chains, specifically synthesizing FPP from IPP and GPP (EC 2.5.1.10 activity). As an archaeal FPP synthase, it shares substantial sequence homology with eukaryotic FPP synthases and is functionally equivalent to ERG20 in the mevalonate pathway, representing an ancient conserved version of the enzyme."
+  },
+  {
+    "uniprot_id": "Q8WN63",
+    "evidence": "FPP synthase enzyme directly catalyzing the EC 2.5.1.10 reaction (DMAPP/IPP to FPP via GPP). This eukaryote enzyme shares 100% identical enzymatic function with yeast ERG20 and operates in the same mevalonate pathway for sterol biosynthesis, demonstrating obvious orthologous functional relationship."
+  },
+  {
+    "uniprot_id": "Q6EMB9",
+    "evidence": "Geranyltranstransferase (EC 2.5.1.10) that catalyzes the formation of both GPP and FPP. This enzyme is directly functionally identical to ERG20 and is involved in the biosynthesis of monoterpenoids and sesquiterpenoids. It shows strong sequence and structural conservation with other eukaryotic FPP synthases, including the DDXXD motifs."
+  },
+  {
+    "uniprot_id": "O95990",
+    "evidence": "FPP synthase mitochondrial isozyme, catalyzing the EC 2.5.1.10 reaction directly. It is a classic eukaryotic FPP synthase, functionally paralogous to ERG20's cytosolic activity, providing a direct link to essential FPP-dependent prenylation, dolichol, and ubiquinone synthesis, thereby functionally complementing ERG20 deletions."
+  },
+  {
+    "uniprot_id": "Q92216",
+    "evidence": "Type I geranylgeranyl diphosphate synthase that, in addition to its primary EC 2.5.1.29 activity, possesses innate promiscuity allowing it to accept DMAPP/GPP and catalyze precursor-chain elongation. It is mechanistically analogous to ERG20, utilizing the same trans-1,4-prenyltransferase mechanism, but with an extended chain-length specificity. Structural similarity to FPP synthases is high."
+  },
+  {
+    "uniprot_id": "Q9UVY1",
+    "evidence": "Solanapyrone synthase, a specialized iterative type I polyketide synthase-like enzyme that utilizes FPP as a direct starter substrate. While not a transferase, its functional dependence on ERG20's product (FPP) places it directly downstream, and relevant for studying FPP-consuming pathways. Its selection highlights a direct functional connection where ERG20 activity is critical."
+  },
+  {
+    "uniprot_id": "Q9UUW7",
+    "evidence": "Short-chain Z-isoprenyl diphosphate synthase catalyzing formation of Z-FPP from IPP and GPP. While generating a different geometric isomer than ERG20, it performs the identical 1,4-trans condensation but with cis stereochemistry, showing a mechanistically related activity (EC 2.5.1.87) that diverges within the broader prenyltransferase family. Key DDXXD motifs are conserved."
+  },
+  {
+    "uniprot_id": "Q07356",
+    "evidence": "Zeta-carotene desaturase, a carotene biosynthetic enzyme that requires FPP or GGPP-derived precursors for carotenoid synthesis. It is functionally related to ERG20 through its essential dependence on FPP-derived phytoene for activity in downstream terpenoid biosynthesis, representing a critical metabolic sink for the primary FPP synthase product."
+  }
+]

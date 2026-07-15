@@ -1,0 +1,62 @@
+[
+  {
+    "uniprot_id": "A0A1C9J6A7",
+    "protein_name": "(R)-limonene synthase 1, chloroplastic",
+    "organism": "Citrus sinensis",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0034002 (R)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:28272875, PubMed:28272876); catalyzes GPP cyclization to limonene/monoterpenes; UniRef90 homolog of Q8L5K3 (>=90% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "A0A1D6LTV0",
+    "protein_name": "Alpha-terpineol synthase, chloroplastic",
+    "organism": "Zea mays",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:18218975, PubMed:30187155); catalyzes GPP cyclization to limonene/monoterpenes; UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "A7IZZ1",
+    "protein_name": "(-)-limonene synthase TPS1, chloroplastic",
+    "organism": "Cannabis sativa",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; GO:0034002 (R)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:31138625); catalyzes GPP cyclization to limonene/monoterpenes; UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "O22340",
+    "protein_name": "Limonene synthase, chloroplastic",
+    "organism": "Abies grandis",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:9539701); UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "Q9M7C9",
+    "protein_name": "Limonene/alpha-pinene synthase, chloroplastic",
+    "organism": "Abies grandis",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:10441373, PubMed:11404343, PubMed:9539701); UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "A0A1V0QSF9",
+    "protein_name": "(-)-limonene synthase TPS1FN, chloroplastic",
+    "organism": "Cannabis sativa",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:28355238); catalyzes GPP cyclization to limonene/monoterpenes; UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "A0A1V0QSG0",
+    "protein_name": "Myrcene synthase TPS5FN",
+    "organism": "Cannabis sativa",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:28355238); catalyzes GPP cyclization to limonene/monoterpenes; UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "Q2XSC6",
+    "protein_name": "(R)-limonene synthase",
+    "organism": "Lavandula angustifolia",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0034002 (R)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:17662687); catalyzes GPP cyclization to limonene/monoterpenes; UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "Q20HU7",
+    "protein_name": "(-)-limonene synthase, chloroplastic",
+    "organism": "Picea sitchensis",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:16415217); catalyzes GPP cyclization to limonene/monoterpenes; UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  },
+  {
+    "uniprot_id": "F6M8I0",
+    "protein_name": "(+)-alpha-terpineol synthase",
+    "organism": "Santalum album",
+    "evidence": "Annotated with EC 4.2.3.20 via GO:0050552 (4S)-limonene synthase activity; Swiss-Prot reviewed; experimentally validated (PubMed:18541135); catalyzes GPP cyclization to limonene/monoterpenes; UniRef50 homolog of Q8L5K3 (>=50% identity); shares PF01397/PF03936 terpene synthase domain architecture with Q8L5K3"
+  }
+]

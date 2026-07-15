@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "O64782",
+    "evidence": "Arabidopsis KCS1, a 3-ketoacyl-CoA synthase (EC 2.3.1.199) catalyzing condensation step in VLCFA elongation; close paralog of KCS17 in same gene family."
+  },
+  {
+    "uniprot_id": "Q9LMA1",
+    "evidence": "Arabidopsis KCS2/DAISY, fatty acid elongase condensing enzyme with EC 2.3.1.199 activity, member of the same KCS family as KCS17."
+  },
+  {
+    "uniprot_id": "Q570B4",
+    "evidence": "Arabidopsis KCS20, 3-ketoacyl-CoA synthase involved in VLCFA elongation, redundant with KCS2; same FAE1-type condensing enzyme family."
+  },
+  {
+    "uniprot_id": "Q9FMW4",
+    "evidence": "Arabidopsis KCS6/CER6/CUT1, condensing enzyme (EC 2.3.1.199) required for cuticular wax VLCFA biosynthesis; functional ortholog within KCS family."
+  },
+  {
+    "uniprot_id": "Q08891",
+    "evidence": "Arabidopsis FAE1 (KCS18), prototype 3-ketoacyl-CoA synthase catalyzing seed VLCFA elongation; defining member of the family containing KCS17."
+  },
+  {
+    "uniprot_id": "Q9CAY3",
+    "evidence": "Arabidopsis KCS9, 3-ketoacyl-CoA synthase extending C22 to C24 VLCFAs; shares EC 2.3.1.199 activity and FAE1-type domain with KCS17."
+  },
+  {
+    "uniprot_id": "Q9SDM6",
+    "evidence": "Arabidopsis KCS10/FDH (FIDDLEHEAD), condensing enzyme of the KCS family involved in epidermal VLCFA/wax synthesis with predicted EC 2.3.1.199 activity."
+  },
+  {
+    "uniprot_id": "Q9LV56",
+    "evidence": "Arabidopsis KCS4, 3-ketoacyl-CoA synthase paralog within the same 21-member KCS gene family as KCS17, catalyzing fatty acid elongation condensation."
+  },
+  {
+    "uniprot_id": "Q9SKR9",
+    "evidence": "Arabidopsis KCS5/CER60, FAE1-type condensing enzyme implicated in cuticular wax VLCFA elongation; functionally related ketoacyl-CoA synthase to KCS17."
+  },
+  {
+    "uniprot_id": "Q9FZ19",
+    "evidence": "Arabidopsis KCS16, 3-ketoacyl-CoA synthase generating ultralong-chain fatty acids; close family member sharing the condensing enzyme activity of KCS17."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q3IWB0",
+    "evidence": "Reference TAL from Rhodobacter sphaeroides; phenylalanine/tyrosine ammonia-lyase with established EC 4.3.1.23/4.3.1.25 activity; template for functional relatives."
+  },
+  {
+    "uniprot_id": "P21201",
+    "evidence": "Phenylalanine ammonia-lyase (PAL) from Rhodosporidium toruloides; shares ~60% sequence identity with TAL; same lyase fold and MIO cofactor; broad substrate scope includes tyrosine."
+  },
+  {
+    "uniprot_id": "P45724",
+    "evidence": "PAL2 from Arabidopsis thaliana; MIO-containing lyase; phylogenetically close to TAL clade; catalytic mechanism conserved with EC 4.3.1.23."
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "PAL1 from Petroselinum crispum; classic plant PAL; MIO domain architecture identical to TAL; can deaminate tyrosine under certain conditions."
+  },
+  {
+    "uniprot_id": "Q9M568",
+    "evidence": "PAL from Trifolium pratense; MIO-dependent ammonia lyase; sequence clustering with bacterial TAL/PAL family; mechanistic homology."
+  },
+  {
+    "uniprot_id": "P14164",
+    "evidence": "PAL from Streptomyces maritimus; bacterial MIO lyase; high structural similarity to TAL; substrate promiscuity toward tyrosine documented."
+  },
+  {
+    "uniprot_id": "Q8G9B6",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase from Anabaena variabilis; dual-substrate specificity; directly annotated with EC 4.3.1.23 activity."
+  },
+  {
+    "uniprot_id": "Q6L6B1",
+    "evidence": "TAL from Sorangium cellulosum; confirmed tyrosine-specific ammonia lyase; MIO cofactor; functional ortholog of Q3IWB0."
+  },
+  {
+    "uniprot_id": "A0A0H3M2X5",
+    "evidence": "Putative phenylalanine/tyrosine ammonia-lyase from Nostoc sp.; MIO domain; genome context in aromatic amino acid metabolism; phylogenetic proximity to characterized TALs."
+  },
+  {
+    "uniprot_id": "B1H0I5",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase from Burkholderia thailandensis; MIO-containing lyase; predicted EC 4.3.1.23/4.3.1.25; structural modeling aligns with TAL active site."
+  }
+]
