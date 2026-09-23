@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q94C57",
+    "evidence": "UDP-glucosyl transferase 73B2 (UGT73B2), same UGT73B subfamily as UGT73B6; possesses EC 2.4.1.237 (flavonol 7-O-glucosyltransferase) activity, confirming UDP-glycosyltransferase function."
+  },
+  {
+    "uniprot_id": "Q7Y232",
+    "evidence": "UDP-glycosyltransferase 73B4 (UGT73B4), same UGT73B subfamily as UGT73B6; dual EC 2.4.1.- and EC 2.4.1.91 (flavonol 3-O-glucosyltransferase), phylogenetically closest clade."
+  },
+  {
+    "uniprot_id": "Q9ZQG4",
+    "evidence": "UDP-glycosyltransferase 73B5 (UGT73B5), same UGT73B subfamily; EC 2.4.1.- and EC 2.4.1.91 (flavonol 3-O-glucosyltransferase), high sequence homology with UGT73B6."
+  },
+  {
+    "uniprot_id": "Q8W491",
+    "evidence": "UDP-glycosyltransferase 73B3 (UGT73B3), same UGT73B subfamily; EC 2.4.1.- and EC 2.4.1.91 (flavonol 3-O-glucosyltransferase), direct ortholog in Arabidopsis."
+  },
+  {
+    "uniprot_id": "Q9ZQ94",
+    "evidence": "UDP-glycosyltransferase 73C5 (UGT73C5), UGT73 family member; EC 2.4.1.-, involved in small molecule O-glucosylation including zeatin and deoxynivalenol detoxification."
+  },
+  {
+    "uniprot_id": "O22820",
+    "evidence": "Flavonol 7-O-beta-glucosyltransferase UGT74F1, closely related UGT74 clade (sister to UGT73); EC 2.4.1.237 with confirmed flavonoid glycosylation activity."
+  },
+  {
+    "uniprot_id": "Q9SYK9",
+    "evidence": "UDP-glycosyltransferase 74E2 (UGT74E2), UGT74 clade; EC 2.4.1.-, phylogenetically close to UGT73B6 with conserved PSPG motif for UDP-sugar binding."
+  },
+  {
+    "uniprot_id": "O22822",
+    "evidence": "UDP-glycosyltransferase 74F2 (UGT74F2/AtSGT1), salicylic acid glucosyltransferase; EC 2.4.1.-, structurally and functionally related to UGT73B6 glycosylation of phenolic compounds."
+  },
+  {
+    "uniprot_id": "K7NBW3",
+    "evidence": "UDP-glycosyltransferase 74AC1 (SgUGT74AC1) from Siraitia grosvenorii; EC 2.4.1.350 (mogroside I-E synthase), non-Arabidopsis plant UGT with confirmed glycosyltransferase activity on triterpenoid substrates."
+  },
+  {
+    "uniprot_id": "O48676",
+    "evidence": "UDP-glycosyltransferase 74B1 (UGT74B1), N-hydroxythioamide S-beta-glucosyltransferase; EC 2.4.1.195, demonstrates the same UDP-glycosyltransferase fold and catalytic mechanism as UGT73B6."
+  }
+]

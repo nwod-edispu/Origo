@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q8GMG0",
+    "evidence": "Annotated with EC 4.3.1.23 in UniProt (alternative name: Tyrosine ammonia-lyase); experimentally characterized tyrosine ammonia-lyase activity (PubMed:20577998); belongs to TAL/TAM family; contains MIO prosthetic group"
+  },
+  {
+    "uniprot_id": "Q0VZ68",
+    "evidence": "Annotated with EC 4.3.1.23 in UniProt (alternative name: Tyrosine ammonia-lyase); experimentally characterized ammonia-lyase activity on L-tyrosine (PubMed:19222035); belongs to TAL/TAM family"
+  },
+  {
+    "uniprot_id": "B8ZV93",
+    "evidence": "Annotated with EC 4.3.1.23 in UniProt (alternative name: Tyrosine ammonia-lyase); experimentally characterized ammonia-lyase activity (PubMed:19222035); belongs to TAL/TAM family"
+  },
+  {
+    "uniprot_id": "B8ZV94",
+    "evidence": "Annotated with EC 4.3.1.23 in UniProt (alternative name: Tyrosine ammonia-lyase); experimentally characterized ammonia-lyase activity (PubMed:19222035); belongs to TAL/TAM family"
+  },
+  {
+    "uniprot_id": "Q1LRV9",
+    "evidence": "Primary EC 4.3.1.23 (Tyrosine ammonia-lyase) in UniProt; experimentally characterized ammonia-lyase activity, preferred over aminomutase activity (PubMed:19222035); belongs to TAL/TAM family"
+  },
+  {
+    "uniprot_id": "P11544",
+    "evidence": "Bifunctional phenylalanine/tyrosine ammonia-lyase (EC 4.3.1.25); experimentally characterized with TAL activity on L-tyrosine (PubMed:5102931); belongs to PAL/histidase family (PF00221); structurally characterized with MIO cofactor"
+  },
+  {
+    "uniprot_id": "Q8VXG7",
+    "evidence": "Bifunctional phenylalanine/tyrosine ammonia-lyase (EC 4.3.1.25); experimentally characterized with TAL activity on L-tyrosine (PubMed:9008393); belongs to PAL/histidase family (PF00221)"
+  },
+  {
+    "uniprot_id": "P0DO55",
+    "evidence": "Phenylalanine/tyrosine ammonia-lyase 1 (EC 4.3.1.25); experimentally characterized with TAL activity on L-tyrosine (PubMed:35643154); belongs to PAL/histidase family (PF00221); contains MIO prosthetic group"
+  },
+  {
+    "uniprot_id": "A0A1M4XLJ3",
+    "evidence": "Aromatic ammonia-lyase (EC 4.3.1.-); experimentally characterized to catalyze L-tyrosine deamination to (E)-4-coumarate (PubMed:38415939); belongs to PAL/histidase family (PF00221); contains MIO prosthetic group; structurally related to Q3IWB0"
+  },
+  {
+    "uniprot_id": "Q3M5Z3",
+    "evidence": "Phenylalanine ammonia-lyase (EC 4.3.1.24); classified in UniProt FunFam 1.20.200.10:FF:000012 (Tyrosine ammonia-lyase family); belongs to PAL/histidase family (PF00221); structurally characterized with MIO cofactor; high structural similarity to Q3IWB0 as both are MIO-dependent aromatic ammonia-lyases"
+  }
+]

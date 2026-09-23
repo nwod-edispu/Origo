@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "A7IZZ1",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (Swiss-Prot)"
+  },
+  {
+    "uniprot_id": "E2E2N7",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (Swiss-Prot)"
+  },
+  {
+    "uniprot_id": "I7GPX8",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (Swiss-Prot)"
+  },
+  {
+    "uniprot_id": "A0A1C9J6A7",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (Swiss-Prot)"
+  },
+  {
+    "uniprot_id": "Q2XSC6",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (Swiss-Prot)"
+  },
+  {
+    "uniprot_id": "Q8L5K3",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (Swiss-Prot)"
+  },
+  {
+    "uniprot_id": "A0A2G9GEG6",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (TrEMBL)"
+  },
+  {
+    "uniprot_id": "A0A2G9HPL8",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (TrEMBL)"
+  },
+  {
+    "uniprot_id": "A0A6M9BIX0",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (TrEMBL)"
+  },
+  {
+    "uniprot_id": "A0A2G9GQ38",
+    "evidence": "Annotated with EC 4.2.3.20 in UniProtKB (TrEMBL)"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q14376",
+    "evidence": "UniProt reviewed entry Q14376 (GALE_HUMAN), UDP-glucose 4-epimerase, from Homo sapiens, with EC 5.1.3.2, 5.1.3.7"
+  },
+  {
+    "uniprot_id": "Q9W0P5",
+    "evidence": "UniProt reviewed entry Q9W0P5 (GALE_DROME), UDP-glucose 4-epimerase, from Drosophila melanogaster, with EC 5.1.3.2, 5.1.3.7"
+  },
+  {
+    "uniprot_id": "P04397",
+    "evidence": "UniProt reviewed entry P04397 (GAL10_YEAST), Bifunctional protein GAL10, from Saccharomyces cerevisiae (strain ATCC 204508 / S288c), with EC 5.1.3.2, 5.1.3.3"
+  },
+  {
+    "uniprot_id": "Q42605",
+    "evidence": "UniProt reviewed entry Q42605 (UGE1_ARATH), Bifunctional UDP-glucose 4-epimerase and UDP-xylose 4-epimerase 1, from Arabidopsis thaliana, with EC 5.1.3.2, 5.1.3.5"
+  },
+  {
+    "uniprot_id": "P09147",
+    "evidence": "UniProt reviewed entry P09147 (GALE_ECOLI), UDP-glucose 4-epimerase, from Escherichia coli (strain K12), with EC 5.1.3.2"
+  },
+  {
+    "uniprot_id": "P55180",
+    "evidence": "UniProt reviewed entry P55180 (GALE_BACSU), UDP-glucose 4-epimerase, from Bacillus subtilis (strain 168), with EC 5.1.3.2, 5.1.3.7"
+  },
+  {
+    "uniprot_id": "Q8LDN8",
+    "evidence": "UniProt reviewed entry Q8LDN8 (UGE3_ARATH), Bifunctional UDP-glucose 4-epimerase and UDP-xylose 4-epimerase 3, from Arabidopsis thaliana, with EC 5.1.3.2, 5.1.3.5"
+  },
+  {
+    "uniprot_id": "Q9C7W7",
+    "evidence": "UniProt reviewed entry Q9C7W7 (UGE4_ARATH), UDP-glucose 4-epimerase 4, from Arabidopsis thaliana, with EC 5.1.3.2"
+  },
+  {
+    "uniprot_id": "Q9SN58",
+    "evidence": "UniProt reviewed entry Q9SN58 (UGE5_ARATH), UDP-glucose 4-epimerase 5, from Arabidopsis thaliana, with EC 5.1.3.2"
+  },
+  {
+    "uniprot_id": "Q564Q1",
+    "evidence": "UniProt reviewed entry Q564Q1 (GALE_CAEEL), UDP-glucose 4-epimerase, from Caenorhabditis elegans, with EC 5.1.3.2, 5.1.3.7"
+  }
+]

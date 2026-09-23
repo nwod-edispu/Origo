@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9SVG4",
+    "evidence": "Annotated as Berberine bridge enzyme-like 19 (AtBBE-like 19), also named Reticuline oxidase-like protein. Contains FAD-binding PCMH-type domain and predicted oxidoreductase activity similar to EC 1.21.3.3."
+  },
+  {
+    "uniprot_id": "O64743",
+    "evidence": "Berberine bridge enzyme-like 13 (AtBBE-like 13). FAD-dependent oxidoreductase with bicovalent FAD linkage, characteristic of reticuline oxidase (EC 1.21.3.3)."
+  },
+  {
+    "uniprot_id": "Q9FZC4",
+    "evidence": "Berberine bridge enzyme-like 24 (AtBBE-like 24). Member of the oxygen-dependent FAD-linked oxidoreductase family, sharing structural features with EC 1.21.3.3 enzymes."
+  },
+  {
+    "uniprot_id": "Q9SUC6",
+    "evidence": "Berberine bridge enzyme-like 15 (AtBBE-like 15). Contains conserved FAD-binding and PCMH-type domains typical of berberine bridge enzymes."
+  },
+  {
+    "uniprot_id": "Q9FZC5",
+    "evidence": "Berberine bridge enzyme-like 25 (AtBBE-like 25). Predicted FAD-dependent oxidoreductase with sequence similarity to reticuline oxidase (EC 1.21.3.3)."
+  },
+  {
+    "uniprot_id": "Q9FZC8",
+    "evidence": "Berberine bridge enzyme-like 22 (AtBBE-like 22). Possesses bicovalent FAD binding motif and PCMH-type domain, indicative of EC 1.21.3.3-like activity."
+  },
+  {
+    "uniprot_id": "Q9FZC7",
+    "evidence": "Berberine bridge enzyme-like 23 (AtBBE-like 23). FAD-linked oxidoreductase structurally related to berberine bridge enzyme (EC 1.21.3.3)."
+  },
+  {
+    "uniprot_id": "Q9LPC3",
+    "evidence": "Berberine bridge enzyme-like 18 (AtBBE-like 18). Annotated as a secreted FAD-dependent oxidoreductase with similarity to reticuline oxidase."
+  },
+  {
+    "uniprot_id": "Q93ZA3",
+    "evidence": "Berberine bridge enzyme-like 14 (AtBBE-like 14). Contains the characteristic FAD-binding PCMH-type domain and is predicted to catalyze oxidative cyclization like EC 1.21.3.3."
+  },
+  {
+    "uniprot_id": "Q9FI25",
+    "evidence": "Berberine bridge enzyme-like 27 (AtBBE-like 27). Shares high sequence identity with BBE (Q9FI21) and possesses conserved FAD cofactor binding site."
+  }
+]

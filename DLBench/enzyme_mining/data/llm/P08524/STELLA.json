@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human FDPS, direct ortholog of yeast ERG20 (P08524). Primary EC 2.5.1.10 FPP synthase. Extensively characterized experimentally with multiple crystal structures. Key enzyme in isoprenoid biosynthesis. Drug target for bisphosphonates. Mutations cause Porokeratosis 9."
+  },
+  {
+    "uniprot_id": "Q920E5",
+    "evidence": "Mouse Fdps, ortholog of yeast ERG20. Experimentally confirmed FPP synthase (EC 2.5.1.10) and dimethylallyltranstransferase activity. Cholesterol-regulated. Interacts with RSAD2/viperin for antiviral activity."
+  },
+  {
+    "uniprot_id": "P05369",
+    "evidence": "Rat Fdps, ortholog of yeast ERG20. One of the earliest characterized FPP synthases (cloned 1987). Cholesterol-repressible. Highly expressed in testis, liver, kidney, brain, and adrenal gland."
+  },
+  {
+    "uniprot_id": "Q09152",
+    "evidence": "Arabidopsis thaliana FPS1, plant ortholog of ERG20. Experimentally confirmed FPP synthase (EC 2.5.1.10). Mitochondrial and cytoplasmic isoforms via alternative initiation. Cloned by functional complementation in yeast."
+  },
+  {
+    "uniprot_id": "Q43315",
+    "evidence": "Arabidopsis thaliana FPS2, second plant FPP synthase. Experimentally confirmed EC 2.5.1.10 activity. Differentially expressed from FPS1. Cytoplasmic localization. Multiple isoforms via alternative splicing."
+  },
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human GGPS1, trifunctional prenyltransferase catalyzing DMAPP to GPP (EC 2.5.1.1), GPP to FPP (EC 2.5.1.10), and FPP to GGPP (EC 2.5.1.29). Contains ERG20-like FPP synthase activity within its catalytic cycle. Homohexamer. Crystallized at 2.1 A."
+  },
+  {
+    "uniprot_id": "Q9WTN0",
+    "evidence": "Mouse Ggps1, ortholog of human GGPS1. Confirmed FPP synthase (EC 2.5.1.10) and GGPP synthase activity. Homohexamer. Essential gene - mutagenesis at Tyr-259 causes prenatal lethality."
+  },
+  {
+    "uniprot_id": "Q12051",
+    "evidence": "Yeast BTS1, GGPP synthase in the same organism as ERG20. Catalyzes the same FPP synthase intermediate step (EC 2.5.1.10) before extending to GGPP. Required for membrane attachment of YPT1 and SEC4. Extensively crystallized (25+ PDB structures)."
+  },
+  {
+    "uniprot_id": "O06428",
+    "evidence": "M. tuberculosis nonaprenyl diphosphate synthase (grcC1/Rv0562). Experimentally confirmed EC 2.5.1.10 activity. Catalyzes sequential IPP condensations through FPP to GGPP to nonaprenyl-PP (C45). Contains canonical DDxxD motifs. Crystallized at 1.89 A."
+  },
+  {
+    "uniprot_id": "O14230",
+    "evidence": "S. pombe (fission yeast) ERG20/FPS1, direct ortholog of S. cerevisiae ERG20. Experimentally confirmed FPP synthase (EC 2.5.1.10). Forms heteromer with Spo9 (GGPP synthase). Part of ergosterol biosynthesis."
+  }
+]

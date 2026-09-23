@@ -1,0 +1,10 @@
+{
+  "name": "mcp-config",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP servers for PDB, UniProt, KEGG",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0"
+  }
+}

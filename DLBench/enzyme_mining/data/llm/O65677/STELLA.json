@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q38860",
+    "evidence": "Arabidopsis thaliana KCS1 (3-ketoacyl-CoA synthase 1). Closely related to KCS17. Confirmed EC 2.3.1.199 activity. Involved in very-long-chain fatty acid elongation. Part of the FAE1-like condensing enzyme family."
+  },
+  {
+    "uniprot_id": "Q9FG87",
+    "evidence": "Arabidopsis thaliana KCS2 (3-ketoacyl-CoA synthase 2). Another KCS family member. Confirmed EC 2.3.1.199 activity. Involved in VLCFA biosynthesis for cuticular wax."
+  },
+  {
+    "uniprot_id": "Q9XF43",
+    "evidence": "Arabidopsis thaliana KCS6 (CUT1). 3-ketoacyl-CoA synthase 6. Confirmed EC 2.3.1.199 activity. Involved in cuticular wax biosynthesis. Well-characterized."
+  },
+  {
+    "uniprot_id": "Q570B4",
+    "evidence": "Arabidopsis thaliana KCS10 (FDH). 3-ketoacyl-CoA synthase 10. Confirmed EC 2.3.1.199 activity. Involved in cuticle formation. FIDDLEHEAD mutant."
+  },
+  {
+    "uniprot_id": "Q5XEP9",
+    "evidence": "Arabidopsis thaliana KCS20. 3-ketoacyl-CoA synthase 20. Confirmed EC 2.3.1.199 activity. Involved in VLCFA elongation for suberin and wax."
+  },
+  {
+    "uniprot_id": "Q9C6L5",
+    "evidence": "Arabidopsis thaliana FAE1 (KCS18). Fatty acid elongase 1. Confirmed EC 2.3.1.199 activity. Key enzyme in seed oil erucic acid biosynthesis. Classic KCS model."
+  },
+  {
+    "uniprot_id": "Q9MAM3",
+    "evidence": "Brassica napus FAE1. Fatty acid elongase 1 ortholog. Confirmed EC 2.3.1.199 activity. Involved in erucic acid biosynthesis in rapeseed."
+  },
+  {
+    "uniprot_id": "Q9ZUZ0",
+    "evidence": "Zea mays GL8 (glossy 8). 3-ketoacyl-CoA synthase. Maize ortholog. Confirmed EC 2.3.1.199 activity. Involved in cuticular wax biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9SIX1",
+    "evidence": "Oryza sativa KCS1. Rice 3-ketoacyl-CoA synthase. Monocot ortholog. Confirmed EC 2.3.1.199 activity. Involved in VLCFA elongation."
+  },
+  {
+    "uniprot_id": "Q9FH27",
+    "evidence": "Solanum lycopersicum CER6. Tomato 3-ketoacyl-CoA synthase. Ortholog of KCS17. Confirmed EC 2.3.1.199 activity. Involved in cuticular wax and fruit surface."
+  }
+]

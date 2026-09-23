@@ -1,0 +1,11 @@
+model,display_name,validity_rate,mean_complex_plddt,mean_complex_iplddt,mean_ptm,mean_iptm
+SynbioForge,Origo,1.0,0.9017,0.8218,0.9293,0.8822
+Biomni,Biomni,1.0,0.8878,0.8151,0.9137,0.8895
+STELLA,STELLA,0.9773,0.8598,0.7612,0.8955,0.8584
+openai__gpt-5.5,GPT-5.5,0.9091,0.838,0.7271,0.8652,0.819
+anthropic__claude-opus-4.8,Claude Opus 4.8,0.9,0.8448,0.751,0.8789,0.8388
+google__gemini-3.5-flash,Gemini 3.5 Flash,0.8136,0.7961,0.6643,0.8489,0.8019
+qwen__qwen3.7-max,Qwen3.7 Max,0.8136,0.7621,0.6264,0.7974,0.7592
+deepseek__deepseek-v4-pro,DeepSeek V4 Pro,0.7727,0.7921,0.6656,0.8568,0.8101
+moonshotai__kimi-k2.6,Kimi K2.6,0.7318,0.7839,0.651,0.8352,0.7745
+z-ai__glm-5.2,GLM-5.2,0.7182,0.7834,0.6297,0.8367,0.7896

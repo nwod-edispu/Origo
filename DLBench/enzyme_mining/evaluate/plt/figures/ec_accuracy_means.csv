@@ -1,0 +1,11 @@
+model,display_name,ec1_accuracy,ec2_accuracy,ec3_accuracy,ec4_accuracy
+SynbioForge,Origo,0.9955,0.9636,0.9227,0.6591
+Biomni,Biomni,0.9619,0.9286,0.8762,0.5571
+STELLA,STELLA,0.8818,0.8227,0.8045,0.55
+anthropic__claude-opus-4.8,Claude Opus 4.8,0.6364,0.5591,0.5136,0.3364
+openai__gpt-5.5,GPT-5.5,0.5045,0.4455,0.4364,0.3
+google__gemini-3.5-flash,Gemini 3.5 Flash,0.3682,0.2727,0.2636,0.1955
+deepseek__deepseek-v4-pro,DeepSeek V4 Pro,0.3409,0.2909,0.2727,0.1909
+moonshotai__kimi-k2.6,Kimi K2.6,0.2955,0.2091,0.1818,0.1273
+z-ai__glm-5.2,GLM-5.2,0.2545,0.1591,0.1545,0.0955
+qwen__qwen3.7-max,Qwen3.7 Max,0.2273,0.1273,0.1227,0.0773

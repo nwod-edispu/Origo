@@ -1,0 +1,32 @@
+# Maps template_id (chosen by knowledge_router) to knowledge file path.
+# Only the two workflows in the Origo paper are exposed.
+default_template: none
+
+templates:
+  enzyme_mining:
+    path: knowledge/enzyme_mining.txt
+    summary: |
+      Reaction-level enzyme mining from a reference enzyme: structure homology,
+      sequence homology, candidate clustering, and structure-based screening.
+    tasks:
+      - enzyme_structure_analysis
+      - enzyme_sequence_analysis
+      - enzyme_candidate_clustering
+      - enzyme_screening
+
+  denovo_sbml_generation:
+    path: knowledge/denovo_sbml_generation.txt
+    summary: |
+      De novo genome-scale metabolic model construction from a target molecule:
+      pathway design, SBML assembly, gap repair, and FBA refinement.
+    tasks:
+      - GEMs_Pathway_Design
+      - GEMs_Assemble
+      - GEMs_Repair
+      - GEMs_Refinement
+
+  none:
+    path: null
+    summary: |
+      Query is outside GEM generation and enzyme mining, or too vague to classify.
+      No dedicated template file will be loaded.

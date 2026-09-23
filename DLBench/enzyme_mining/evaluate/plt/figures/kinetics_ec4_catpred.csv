@@ -1,0 +1,4 @@
+predictor,model,display_name,log_kcat,log_km,log_kcat_km
+CatPred,SynbioForge,Origo,0.06633,-1.398053,1.464384
+CatPred,Biomni,Biomni,-0.05661,-1.414528,1.357918
+CatPred,STELLA,STELLA,-0.046625,-1.388362,1.341737

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9FFQ5",
+    "evidence": "Flavonol synthase 3 (AtFLS3) from Arabidopsis thaliana (same species as Q96330). Experimentally validated EC 1.14.20.6 activity with direct evidence (PubMed:19433090). Functions in flavonoid biosynthesis pathway, catalyzing dihydrokaempferol and dihydroquercetin to kaempferol and quercetin respectively. Protein-level evidence with annotation score 4.0. Closest functional paralog to Q96330 (FLS1)."
+  },
+  {
+    "uniprot_id": "Q9FFQ4",
+    "evidence": "Probable flavonol synthase 5 from Arabidopsis thaliana (same species as Q96330). Annotated with EC 1.14.20.6, catalyzing conversion of dihydroflavonols to flavonols. Shares the flavonoid biosynthesis pathway. Transcript-level evidence with annotation score 4.0. Arabidopsis FLS paralog closely related to Q96330."
+  },
+  {
+    "uniprot_id": "Q41452",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase (FLS) from Solanum tuberosum. Possesses dual EC 1.14.20.6 and EC 1.14.11.9 activities, identical to Q96330. Catalyzes formation of flavonols (kaempferol, quercetin, myricetin) from dihydroflavonols. Shares the flavonoid biosynthesis pathway. Annotation score 4.0."
+  },
+  {
+    "uniprot_id": "Q07512",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase (FLS) from Petunia hybrida. Possesses dual EC 1.14.20.6 and EC 1.14.11.9 activities identical to Q96330. Catalyzes dihydroflavonol to flavonol conversion in flavonoid biosynthesis. Annotation score 4.0. Well-characterized FLS ortholog."
+  },
+  {
+    "uniprot_id": "Q9ZWQ9",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase (CitFLS) from Citrus unshiu. Dual EC 1.14.20.6 and EC 1.14.11.9 activities matching Q96330. Protein-level evidence with experimental validation (PubMed:12620339). Functions in flavonoid biosynthesis producing kaempferol, quercetin, and myricetin. Annotation score 4.0."
+  },
+  {
+    "uniprot_id": "Q7XZQ6",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase from Petroselinum crispum. Dual EC 1.14.20.6 and EC 1.14.11.9 activities with direct experimental evidence (PubMed:12782296). Protein-level evidence. Catalyzes naringenin and dihydrokaempferol conversion to kaempferol. Key reference sequence for FLS enzyme characterization."
+  },
+  {
+    "uniprot_id": "Q9XHG2",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase (FLS) from Malus domestica. Dual EC 1.14.20.6 and EC 1.14.11.9 activities identical to Q96330. Catalyzes dihydrokaempferol, dihydroquercetin, and dihydromyricetin to respective flavonols. Flavonoid biosynthesis pathway. Annotation score 3.0."
+  },
+  {
+    "uniprot_id": "A0A4D6Q440",
+    "evidence": "Flavonol synthase 1 (CcFLS1) from Crocosmia x crocosmiiflora. Experimentally validated EC 1.14.20.6 activity with direct evidence (PubMed:31004005). Protein-level evidence. Catalyzes dihydrokaempferol, dihydroquercetin, and dihydromyricetin to kaempferol, quercetin, and myricetin respectively. Well-characterized substrate specificity."
+  },
+  {
+    "uniprot_id": "O04395",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase (FLS) from Matthiola incana. Dual EC 1.14.20.6 and EC 1.14.11.9 activities matching Q96330. Catalyzes formation of flavonols from dihydroflavonols in the flavonoid biosynthesis pathway. Annotation score 3.0."
+  },
+  {
+    "uniprot_id": "Q9M547",
+    "evidence": "Flavonol synthase/flavanone 3-hydroxylase (FLS) from Eustoma russellianum. Dual EC 1.14.20.6 and EC 1.14.11.9 activities identical to Q96330. Catalyzes dihydrokaempferol, dihydroquercetin, and dihydromyricetin to respective flavonols. Flavonoid biosynthesis pathway. Annotation score 3.0."
+  }
+]

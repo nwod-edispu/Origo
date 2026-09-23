@@ -1,0 +1,12 @@
+hierarchical: false
+memory: false
+# SSE MCP servers: true = use local_url (localhost), false = use public_url (synbioforge.space)
+mcp_use_local_url: true
+output_files_dir: "./outputs/"
+base_dir: "."
+mcp_config_path: "./mcp_config/config.yaml"
+feedback_similarity_threshold: 0.5
+feedback_max_count: 10000  # Maximum number of feedbacks to keep
+feedback_unused_days: 90  # Days before unused feedback is deleted
+feedback_cleanup_on_init: true  # Run cleanup on initialization
+exa_key: '315c2de0-f1cc-4da1-a423-bc405bcf40b0'

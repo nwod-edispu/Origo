@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P69924",
+    "evidence": "Ribonucleoside-diphosphate reductase 1 subunit beta (nrdB) from E. coli K12; shares EC 1.17.4.1, Pfam PF00268 (Ribonuc_red_sm), InterPro IPR000358 with P11156 (NRDB); class Ia RNR small subunit containing the diiron-tyrosyl radical cofactor; forms active tetramer with large subunit nrdA."
+  },
+  {
+    "uniprot_id": "P31350",
+    "evidence": "Ribonucleoside-diphosphate reductase subunit M2 (RRM2) from Homo sapiens; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; class Ia RNR small subunit with diiron center and tyrosyl radical."
+  },
+  {
+    "uniprot_id": "P11157",
+    "evidence": "Ribonucleoside-diphosphate reductase subunit M2 from Mus musculus; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; mammalian ortholog of the small RNR subunit containing the iron-tyrosyl radical center."
+  },
+  {
+    "uniprot_id": "P09938",
+    "evidence": "Ribonucleoside-diphosphate reductase small chain 1 (RNR2) from Saccharomyces cerevisiae; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; provides the diiron-tyrosyl radical center."
+  },
+  {
+    "uniprot_id": "P49723",
+    "evidence": "Ribonucleoside-diphosphate reductase small chain 2 (RNR4) from Saccharomyces cerevisiae; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; required for proper folding of RNR2."
+  },
+  {
+    "uniprot_id": "P50651",
+    "evidence": "Ribonucleoside-diphosphate reductase small chain A (RNR2A) from Arabidopsis thaliana; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; plant class Ia RNR small subunit with diiron center."
+  },
+  {
+    "uniprot_id": "P36603",
+    "evidence": "Ribonucleoside-diphosphate reductase small chain (suc22) from Schizosaccharomyces pombe; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; fission yeast RNR small subunit."
+  },
+  {
+    "uniprot_id": "Q7LG56",
+    "evidence": "Ribonucleoside-diphosphate reductase subunit M2 B (RRM2B/p53R2) from Homo sapiens; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; p53-inducible RNR small subunit for DNA repair."
+  },
+  {
+    "uniprot_id": "P9WH71",
+    "evidence": "Ribonucleoside-diphosphate reductase subunit beta nrdF2 from Mycobacterium tuberculosis; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; class Ib RNR small subunit."
+  },
+  {
+    "uniprot_id": "P37146",
+    "evidence": "Ribonucleoside-diphosphate reductase 2 subunit beta (nrdF) from Escherichia coli K12; shares EC 1.17.4.1, Pfam PF00268, InterPro IPR000358 with P11156; class Ib RNR small subunit from alternative nrdEF operon."
+  }
+]

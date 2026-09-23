@@ -1,0 +1,93 @@
+GEMs SBML Generation — pathway selection + assembly + repair + refinement.
+
+workflows:
+  - name: "GEMs SBML Model Generation"
+    description: "Build a complete genome-scale metabolic model from KEGG pathways, add product biosynthesis, and refine via FBA. Four sequential tasks: design → assemble → repair → refinement."
+
+    plan:
+      - task_name: "GEMs_Pathway_Design"
+        description: "Select pathways and write design_spec.json. Use the JSON template EXACTLY — all media fields (glucose, ammonia, phosphate, sulfate, oxygen, product_export) are REQUIRED."
+        step 1:
+          - tool_to_use: "list_denovo_pathways"
+          - purpose: "Get exact pathway names from the catalog."
+          - IMPORTANT: "Copy pathway names WITHOUT the [category] prefix — use only the plain name, e.g. 'Pyruvate metabolism', NOT '[central_carbon] Pyruvate metabolism'."
+        step 2:
+          - tool_to_use: "write_file"
+          - purpose: "Write design_spec.json with the ~36 core pathways (central carbon, amino acids, nucleotides, cofactors, lipids, cell wall, energy, terpenoid backbone) + EXACTLY ONE product-specific pathway. Total 30-45 pathways — NEVER the whole catalog. media MUST include: glucose, ammonia, phosphate, sulfate, oxygen, product_export."
+
+      - task_name: "GEMs_Assemble"
+        description: "Build the SBML model from the design specification. ONE tool call."
+        step 1:
+          - tool_to_use: "build_denovo_model"
+          - purpose: "Build the complete SBML model from design_spec.json. Pass design_spec_path='design_spec.json'. The output contains a BUILD_RESULT block with verdict, reactions, growth, product_has_producer, and product_flux. Copy these values into the answer."
+          - note: "If product_has_producer=false or product_flux=0.0, set Verdict=NEEDS_REPAIR."
+
+      - task_name: "GEMs_Repair"
+        description: "Fix the model so product flux > 0. Research the best available pathway first — exact enzymes and real intermediates preferred. Rough/approximate reactions are the LAST RESORT when the exact pathway is unknown after thorough research."
+        step 1:
+          - tool_to_use: "diagnose_denovo_model"
+          - purpose: "Check current model state."
+          - note: "If product_flux > 0, DONE immediately."
+        step 2:
+          - tool_to_use: "trace_product_pathway"
+          - purpose: "CRITICAL. Pinpoint EXACT dead-end precursor. Do NOT skip."
+          - note: "If product NOT FOUND in the model at all: research its biosynthesis via search_metabolite_reactions / search_academic_content / resolve_compound_id (closest SEED derivative). Build the best available pathway. Fall back to an approximate reaction only after research is exhausted."
+        step 3:
+          - tool_to_use: "fix_product_export"
+          - purpose: "Ensure transport+exchange. Re-diagnose, if flux>0 DONE."
+        step 4:
+          - tool_to_use: "BUILD PATHWAY — use the FIRST successful approach, don't try all"
+          - strategy_A_DATABASE: "search_metabolite_reactions(dead_end_name, 'producing'). If results found → add_reactions_to_sbml immediately. 1-2 calls max."
+          - strategy_B_LITERATURE: "search_academic_content or plan_product_route or search_retrosynthesis_route. Extract reaction details."
+          - strategy_C_BIOCHEMICAL_INFERENCE: "Based on compound structure (benzene ring? terpene unit? sugar?), propose a PRECURSOR from central metabolism and write a BALANCED overall reaction. ATP/NADPH/cofactors included. Rough reactions ARE ACCEPTABLE — a model with approximate flux > 0 is MUCH better than flux=0."
+          - ID_VERIFICATION_RULE: "After resolve_compound_id, ALWAYS read the Name column. If the SEED name is NOT your compound (wanted Rebaudioside D but got '5-(methylsulfanyl)pentanenitrile'), the ID is WRONG — do not use it. If SEED genuinely lacks your compound, create a synthetic species M_<PlainName>_c with ALL non-letter/digit chars stripped: 'α-Neoclovene' → M_Neoclovene_c (drop α). Use the SAME canonical spelling in every reaction — never alternate spellings. Convert the closest REAL SEED precursor into the synthetic species."
+          - AFTER_ANY_STRATEGY: "search_seed_compounds for all metabolites → add_reactions_to_sbml → diagnose_denovo_model to verify. If flux still 0, trace_product_pathway again and fix next dead-end."
+        step 5:
+          - tool_to_use: "diagnose_denovo_model"
+          - purpose: "Final confirmation. growth > 0, product_flux > 0, product_has_producer=true."
+          - CRITICAL: "A model with product_flux=0.1 and an approximate reaction is a SUCCESS. A model with product_flux=0 is a FAILURE. Always prefer an approximate pathway over no pathway."
+
+      - task_name: "GEMs_Refinement"
+        description: "Polish the model: remove dead reactions, tune flux bounds, and enrich annotations for memote quality."
+        step 1:
+          - tool_to_use: "diagnose_denovo_model"
+          - purpose: "Check current growth and product_flux before changes."
+        step 2:
+          - tool_to_use: "tune_product_flux_bounds"
+          - purpose: "If product_flux > 10.0, set realistic bounds (max 10.0)."
+        step 3:
+          - tool_to_use: "prune_reactions_from_sbml"
+          - purpose: "Remove blocked (zero-flux) reactions to make the model leaner. The tool protects product-pathway reactions from deletion."
+        step 4:
+          - tool_to_use: "FormatCompleter"
+          - purpose: "MANDATORY final enrichment: SBO terms, identifiers.org annotations from ModelSEED, gene products with GPR, formulas, subsystem notes. Additive and safe — never changes reactions or bounds."
+        step 5:
+          - tool_to_use: "diagnose_denovo_model"
+          - purpose: "Confirm final growth > 0 and product_flux > 0."
+
+READRetro CLASSIFICATION
+------------------------
+When calling search_retrosynthesis_route, classify the target product and provide building_block_names:
+  - Terpenoids: "IPP, DMAPP, GPP, FPP, GGPP, acetyl-CoA, NADPH"
+  - Phenylpropanoids: "L-phenylalanine, p-coumaric acid, cinnamic acid, malonyl-CoA"
+  - Alkaloids: "L-tryptophan, tryptamine, secologanin, L-tyrosine, dopamine"
+  - Polyketides: "acetyl-CoA, malonyl-CoA, NADPH"
+  - Other: use biochemical knowledge to identify 3-8 likely precursors
+
+DESIGN SPEC FORMAT
+------------------
+MUST follow this exact structure. ALL media fields are REQUIRED — missing fields cause broken models (g=0).
+{"model_id":"product_bacterial",
+ "pathways":["Glycolysis / Gluconeogenesis", ...25 core + 1 product-specific...],
+ "media":{"glucose":10,"ammonia":10,"phosphate":10,"sulfate":10,"oxygen":20,
+          "product_export":"target product name"},
+ "extra_reactions":[], "custom_reactions":[], "mnx_reactions":[]}
+
+COMMON COFACTOR SEED IDs
+------------------------
+For building reactions with add_reactions_to_sbml:
+  ATP: cpd00002 | ADP: cpd00008 | AMP: cpd00018
+  NADPH: cpd00005 | NADP+: cpd00006 | NADH: cpd00004 | NAD+: cpd00003
+  O2: cpd00007 | H2O: cpd00001 | H+: cpd00067 | CO2: cpd00011
+  SAM: cpd00019 | SAH: cpd00021 | CoA: cpd00010
+  Acetyl-CoA: cpd00028 | Malonyl-CoA: cpd00173 | Pi: cpd00009

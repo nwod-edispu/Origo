@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q12051",
+    "evidence": "Yeast BTS1, canonical fungal GGPPS. Catalyzes DMAPP+IPP->GPP (EC 2.5.1.1) as first step of GGPP synthesis. Experimentally characterized. Required for YPT1/SEC4 membrane attachment."
+  },
+  {
+    "uniprot_id": "Q6F5E6",
+    "evidence": "Neocamarosporium betae GGS, filamentous ascomycete GGPPS. Part of aphidicolin biosynthetic cluster. Confirmed EC 2.5.1.1/2.5.1.10/2.5.1.29 activities."
+  },
+  {
+    "uniprot_id": "B2DBE9",
+    "evidence": "Diaporthe amygdali GGS-D, same fungal class (Sordariomycetes) as Q92236. Catalyzes trans-addition of 3 IPP onto DMAPP. Experimentally characterized."
+  },
+  {
+    "uniprot_id": "A0A2L0VXR5",
+    "evidence": "Clitopilus passeckerianus GGPS, basidiomycete fungal GGPPS. Pleuromutilin biosynthetic cluster. Confirmed EC 2.5.1.1 activity. Cross-phylum fungal coverage."
+  },
+  {
+    "uniprot_id": "O95749",
+    "evidence": "Human GGPS1, medically important ortholog. Catalyzes GPP synthesis (EC 2.5.1.1) as intermediate in GGPP production. Crystallized. Mutations cause MDHLO syndrome."
+  },
+  {
+    "uniprot_id": "Q9WTN0",
+    "evidence": "Mouse Ggps1, model organism ortholog. Confirmed EC 2.5.1.1 activity. Essential gene (prenatal lethality upon mutagenesis). Homolog of human GGPS1."
+  },
+  {
+    "uniprot_id": "Q6F596",
+    "evidence": "Rat Ggps1, rodent GGPPS ortholog. Inferred EC 2.5.1.1 activity by similarity. Part of isoprenoid biosynthesis pathway like Q92236."
+  },
+  {
+    "uniprot_id": "P56966",
+    "evidence": "Bovine GGPS1, artiodactyl mammalian GGPPS. Conserved EC 2.5.1.1/2.5.1.10/2.5.1.29. Represents ungulate lineage of GGPPS family."
+  },
+  {
+    "uniprot_id": "Q54BK1",
+    "evidence": "Dictyostelium discoideum ggps1, protist GGPPS. Provides evolutionary breadth (Amoebozoa). Catalyzes DMAPP+IPP->GPP as first condensation step, same family as Q92236."
+  },
+  {
+    "uniprot_id": "P14324",
+    "evidence": "Human FDPS, farnesyl diphosphate synthase with confirmed EC 2.5.1.1 activity. Catalyzes DMAPP+IPP->GPP as first step. Closely related prenyltransferase in same FPP/GGPP synthase family."
+  }
+]

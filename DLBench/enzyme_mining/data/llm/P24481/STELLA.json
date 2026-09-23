@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P45724",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Arabidopsis thaliana, EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase 2"
+  },
+  {
+    "uniprot_id": "P35510",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Arabidopsis thaliana, EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase 1"
+  },
+  {
+    "uniprot_id": "P45725",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Arabidopsis thaliana, EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase 3"
+  },
+  {
+    "uniprot_id": "A0A4Y6HUD7",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Pleurotus ostreatus, EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase 2"
+  },
+  {
+    "uniprot_id": "B2J528",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Nostoc punctiforme (strain ATCC 29133 / PCC 73102), EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase"
+  },
+  {
+    "uniprot_id": "Q6GZ04",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Taxus canadensis, EC: ['5.4.3.10'], name: Phenylalanine aminomutase (L-beta-phenylalanine forming)"
+  },
+  {
+    "uniprot_id": "Q3M5Z3",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Trichormus variabilis (strain ATCC 29413 / PCC 7937), EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase"
+  },
+  {
+    "uniprot_id": "Q68G84",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Taxus chinensis, EC: ['5.4.3.10'], name: Phenylalanine aminomutase (L-beta-phenylalanine forming)"
+  },
+  {
+    "uniprot_id": "Q9SS45",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Arabidopsis thaliana, EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase 4"
+  },
+  {
+    "uniprot_id": "A0A4Y6HUI7",
+    "evidence": "Reviewed Swiss-Prot, protein existence: 1: Evidence at protein level, organism: Pleurotus ostreatus, EC: ['4.3.1.24'], name: Phenylalanine ammonia-lyase 1"
+  }
+]

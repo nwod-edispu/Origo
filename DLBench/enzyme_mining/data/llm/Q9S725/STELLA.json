@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9S725",
+    "evidence": "Arabidopsis thaliana 4CL1, the reference protein itself. Catalyzes 4-coumarate + CoA + ATP to 4-coumaroyl-CoA + AMP + diphosphate (EC 6.2.1.12). Key enzyme in phenylpropanoid pathway. Well-characterized."
+  },
+  {
+    "uniprot_id": "Q9S777",
+    "evidence": "Arabidopsis thaliana 4CL2. Second Arabidopsis 4CL isoform. Experimentally confirmed EC 6.2.1.12 activity. Prefers 4-coumarate and caffeate as substrates. Part of lignin and flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9LQ12",
+    "evidence": "Arabidopsis thaliana 4CL3. Third Arabidopsis 4CL isoform. Catalyzes CoA ligation of 4-coumarate and other hydroxycinnamates. Part of phenylpropanoid pathway. AMP-binding domain."
+  },
+  {
+    "uniprot_id": "P31684",
+    "evidence": "Petroselinum crispum (parsley) 4CL1. Parsley 4-coumarate-CoA ligase. One of the earliest characterized 4CL enzymes. Induced by UV and elicitor treatment. Key to flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P31685",
+    "evidence": "Petroselinum crispum (parsley) 4CL2. Second parsley 4CL isoform. Shows differential substrate specificity from 4CL1. Part of the stress-induced phenylpropanoid response."
+  },
+  {
+    "uniprot_id": "Q6ZAC7",
+    "evidence": "Oryza sativa (rice) 4CL1. Rice 4-coumarate-CoA ligase. Monocot plant ortholog. Confirmed EC 6.2.1.12 activity. Key to lignin biosynthesis in grasses."
+  },
+  {
+    "uniprot_id": "Q0JG87",
+    "evidence": "Oryza sativa (rice) 4CL2. Second rice 4CL isoform. Experimentally characterized. Involved in flavonoid and lignin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M6E1",
+    "evidence": "Nicotiana tabacum (tobacco) 4CL. Tobacco 4-coumarate-CoA ligase. Induced during pathogen response. Key to cell wall reinforcement and antimicrobial compound synthesis."
+  },
+  {
+    "uniprot_id": "Q9LFF9",
+    "evidence": "Populus tremuloides (aspen) 4CL. Aspen 4-coumarate-CoA ligase. Important for lignin biosynthesis in trees. Well-characterized substrate specificity profile."
+  },
+  {
+    "uniprot_id": "Q6QN18",
+    "evidence": "Solanum tuberosum (potato) 4CL. Potato 4-coumarate-CoA ligase. Confirmed EC 6.2.1.12 activity. Involved in suberin and wound-healing responses."
+  }
+]

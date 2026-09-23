@@ -1,0 +1,43 @@
+workflows:
+  - name: "Enzyme Mining and Phylogenetic Analysis"
+    description: "A workflow to identify novel enzyme candidates by searching sequence databases, constructing a phylogenetic tree to understand their evolutionary relationships, and selecting a diverse set for further study or experimental validation."
+
+    query_patterns:
+      - "find new enzymes for [reaction type]"
+      - "mine enzymes similar to [protein ID or name]"
+      - "discover novel [enzyme family] proteins"
+      - "perform phylogenetic analysis of [enzyme name]"
+
+    plan:
+      - task_name: "enzyme_structure_analysis"
+        description: "Find homologous structures"
+        step 1:
+          - tool_to_use: "foldseek search"
+          - purpose: "To rapidly search a large protein database for structures that are homologous (evolutionarily related) to the user's query enzyme."
+      
+      - task_name: "enzyme_sequence_analysis"
+        description: "Find homologous sequences"
+          step 1:
+            - tool_to_use: "mmseqs search"
+            - purpose: "To rapidly search a large protein database for sequences that are homologous (evolutionarily related) to the user's query enzyme."
+          step 2:
+            - tool_to_use: "mmseqs cluster"
+            - purpose: "cluster the searching results for representative sequences"
+
+      - task_name: "enzyme_candidate_clustering"
+        description: "Construct an evolutionary tree and select promising, diverse candidates from it."
+        step 1:
+          - tool_to_use: "ProstT5"
+          - purpose: "Calculate the embeddings of the searching sequences."
+        step 2:
+          - tool_to_use: "cluster the sequence and build tree "
+          - purpose: "To analyze the phylogenetic tree to strategically select a diverse set of enzyme candidates for experimental validation. This approach maximizes the functional diversity of the tested proteins by picking representatives from different evolutionary branches."
+
+      - task_name； "enzyme_screening"
+        description: "Predict the property of the enzyme to perform further filtering."
+        step 1:
+          - tool_to_use: "Boltz"
+          - purpose: "Model the 3D structure of the enzyme"
+        step 2:
+          - tool_to_use: "TMalign"
+          - purpose: "Compare the TM-score to the query structure"

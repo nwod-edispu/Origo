@@ -1,0 +1,62 @@
+[
+  {
+    "uniprot_id": "Q42524",
+    "protein_name": "4-coumarate--CoA ligase 1 (At4CL1)",
+    "organism": "Arabidopsis thaliana",
+    "evidence": "Experimentally validated 4-coumarate-CoA ligase with EC 6.2.1.12. Key enzyme in phenylpropanoid pathway. Shares same catalytic mechanism as O24540: two-step adenylation and thioesterification. Arabidopsis is a model dicot with well-characterized 4CL gene family."
+  },
+  {
+    "uniprot_id": "Q9S725",
+    "protein_name": "4-coumarate--CoA ligase 2 (At4CL2)",
+    "organism": "Arabidopsis thaliana",
+    "evidence": "Experimentally confirmed EC 6.2.1.12 with demonstrated catalytic activity on 4-coumarate, caffeate, and ferulate. Part of the same phenylpropanoid metabolic network as O24540. Shares substrate specificity for hydroxycinnamic acids."
+  },
+  {
+    "uniprot_id": "Q9S777",
+    "protein_name": "4-coumarate--CoA ligase 3 (At4CL3)",
+    "organism": "Arabidopsis thaliana",
+    "evidence": "Validated EC 6.2.1.12 enzyme with (E)-ferulate--CoA ligase activity (EC 6.2.1.34). Functionally redundant with O24540 in activating 4-coumarate and related phenylpropanoids for secondary metabolite biosynthesis."
+  },
+  {
+    "uniprot_id": "O24146",
+    "protein_name": "4-coumarate--CoA ligase 2 (Nt4CL-2)",
+    "organism": "Nicotiana tabacum",
+    "evidence": "Well-characterized 4CL with EC 6.2.1.12, experimentally shown to act on 4-coumarate, caffeate, cinnamate, and ferulate. Tobacco is a Solanaceae, providing phylogenetic diversity. Functionally equivalent to O24540 in CoA ligation."
+  },
+  {
+    "uniprot_id": "P14912",
+    "protein_name": "4-coumarate--CoA ligase 1 (Pc4CL-1)",
+    "organism": "Petroselinum crispum (Parsley)",
+    "evidence": "Classic 4CL from parsley, a key reference enzyme for EC 6.2.1.12. Apiaceae family member. Shares the conserved AMP-binding domain and two-step catalytic mechanism with O24540."
+  },
+  {
+    "uniprot_id": "P17814",
+    "protein_name": "4-coumarate--CoA ligase 1 (Os4CL1)",
+    "organism": "Oryza sativa subsp. japonica (Rice)",
+    "evidence": "Experimentally validated EC 6.2.1.12 enzyme from monocot (Poaceae). Demonstrated activity on 4-coumarate and ferulate. Represents monocot 4CL diversity, functionally homologous to O24540 in phenylpropanoid metabolism."
+  },
+  {
+    "uniprot_id": "P31684",
+    "protein_name": "4-coumarate--CoA ligase 1 (St4CL-1)",
+    "organism": "Solanum tuberosum (Potato)",
+    "evidence": "EC 6.2.1.12 enzyme from Solanaceae. Catalyzes the same reaction as O24540: activation of 4-coumarate to 4-coumaroyl-CoA, a critical step in lignin and flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "M4ISH0",
+    "protein_name": "4-coumarate--CoA ligase CCL1 (HlCCL1)",
+    "organism": "Humulus lupulus (Hop)",
+    "evidence": "Experimentally characterized EC 6.2.1.12 enzyme from Cannabaceae. Catalyzes 4-coumarate-CoA ligation essential for bitter acid and flavonoid biosynthesis. Functionally analogous to O24540."
+  },
+  {
+    "uniprot_id": "Q9LU36",
+    "protein_name": "4-coumarate--CoA ligase 4 (At4CL4)",
+    "organism": "Arabidopsis thaliana",
+    "evidence": "Verified EC 6.2.1.12 enzyme with additional sinapate--CoA ligase activity. Part of Arabidopsis 4CL family that is functionally equivalent to vanilla O24540. Demonstrates the substrate promiscuity typical of 4CL enzymes."
+  },
+  {
+    "uniprot_id": "P41636",
+    "protein_name": "4-coumarate--CoA ligase (Pt4CL)",
+    "organism": "Pinus taeda (Loblolly pine)",
+    "evidence": "Gymnosperm 4CL with EC 6.2.1.12. Represents a phylogenetically distinct lineage from O24540 (orchid). Essential for lignin biosynthesis in conifers. Shares conserved AMP-binding fold and catalytic residues."
+  }
+]

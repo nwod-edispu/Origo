@@ -1,0 +1,135 @@
+enzyme_structure_analysis:
+  description: >
+    Conduct a comprehensive structural analysis of {user_query}.
+    Focus on three-dimensional biomolecular structures and structure-based insights.
+    Depending on the input, perform relevant analyses such as:
+    - predicting or retrieving 3D structures of proteins, nucleic acids, or complexes;
+    - identifying structural homologs using structure similarity search;
+    - analyzing molecular interfaces, binding pockets, active sites, or ligand interactions;
+    - evaluating structural features relevant to molecular function, engineering, or synthetic biology applications.
+    
+    Select appropriate structural bioinformatics tools and provide biologically meaningful interpretations
+    rather than only reporting raw tool outputs.
+
+  expected_output: >
+    List the tool used and provide a summary based on the tool output.
+enzyme_sequence_analysis:
+  description: >
+    Conduct a comprehensive sequence-based analysis of {user_query}.
+    Focus on enzyme sequence information and sequence-derived biological insights.
+    Depending on the input, perform relevant analyses such as:
+    - sequence similarity search and homolog identification;
+    - multiple sequence alignment and evolutionary conservation analysis;
+    - domain, motif, and functional annotation;
+    - sequence-based prediction of biological properties or engineering potential.
+    
+    Select appropriate sequence analysis tools and interpret the biological meaning
+    of the obtained results instead of only collecting raw outputs.
+
+  expected_output: >
+    List the tool used and provide a summary based on the tool output.
+enzyme_candidate_clustering:
+  description: >
+    Cluster and organize protein candidates based on sequence similarity and evolutionary relationships.
+    This task analyzes retrieved homologous proteins or candidate sequences using approaches such as:
+    - embedding-based clustering with protein language models;
+    - sequence similarity clustering;
+    - phylogenetic analysis using multiple sequence alignment and tools such as IQ-TREE.
+
+    The goal is to identify distinct protein families, evolutionary groups, and representative candidates,
+    enabling diversity-aware selection of proteins for downstream functional analysis or engineering.
+
+  expected_output: >
+    List the tool used and provide a summary based on the tool output.
+enzyme_screening:
+  description: >
+    Select and prioritize enzyme candidates from clustered protein groups using
+    structure-based or functional relevance criteria.
+
+    This task evaluates candidate enzymes obtained from sequence or embedding-based
+    clustering and identifies the most promising representatives by integrating:
+    - structural similarity metrics such as TM-score, RMSD, and fold-level similarity;
+    - active site and catalytic residue conservation;
+    - distances and geometric relationships between key functional residues;
+    - ligand-binding pocket similarity and protein-ligand interaction patterns;
+    - sequence, evolutionary, and biochemical information when available.
+
+    The goal is to select diverse enzyme candidates that maintain the desired functional
+    characteristics while maximizing structural and functional relevance for downstream
+    characterization or engineering.
+
+  expected_output: >
+    List the tool used and provide a summary based on the tool output.
+GEMs_Pathway_Design:
+  description: >
+    AGENT ASSIGNMENT: denovo_sbml_specialist ONLY. Query: {user_query}.
+    Select the core pathways and write the design specification. Call
+    list_denovo_pathways() to obtain the exact pathway names from the catalog,
+    then write design_spec.json with the ~36 core pathways (central carbon,
+    amino acids, nucleotides, cofactors, lipids, cell wall, energy, terpenoid
+    backbone) plus exactly one product-specific pathway (30-45 pathways in
+    total), stripping the [category] prefix from each pathway name. The media
+    block must contain all six keys: carbon_source (glucose),
+    nitrogen_source (ammonia), phosphate, sulfate, oxygen, and product_export
+    set to the target compound name (not null, not empty). Write raw JSON
+    without markdown fences.
+  expected_output: '"design_spec.json written, N pathways."'
+  agent: denovo_sbml_specialist
+GEMs_Assemble:
+  description: >
+    AGENT ASSIGNMENT: denovo_sbml_specialist ONLY. Query: {user_query}.
+    Build the model with at most two tool calls: call
+    build_denovo_model(design_spec_path="design_spec.json"), then copy the
+    exact values from the BUILD_RESULT block at the end of the output
+    (verdict, reactions, growth, product_has_producer, product_flux) into the
+    answer. If product_has_producer=false or product_flux=0.0, set
+    Verdict=NEEDS_REPAIR regardless of growth; the repair task adds the
+    missing product pathway. Ignore dead-end warnings.
+  expected_output: '"Reactions: [N]. Growth: [G]. Product: [name] has_producer=[bool] flux=[P]. Verdict: [OK or NEEDS_REPAIR]."'
+  agent: denovo_sbml_specialist
+GEMs_Repair:
+  description: >
+    AGENT ASSIGNMENT: denovo_repair_specialist ONLY. Query: {user_query}.
+    Fix the model until the target product is biosynthesized and exported.
+    Never call build_denovo_model (the model already exists) and never finish
+    while product_flux=0. Diagnose first (diagnose_denovo_model); if
+    product_flux>0, finish immediately. Otherwise call trace_product_pathway
+    to pinpoint the exact blocking dead-end precursors (do not guess), and
+    fix_product_export to complete transport and export. If the product
+    metabolite is missing from the model entirely, research its biosynthesis
+    first (search_metabolite_reactions, search_academic_content,
+    resolve_compound_id for the closest SEED derivative), falling back to an
+    approximate reaction only when research is exhausted. For each blocking
+    dead-end (closest to the product first), build the missing pathway in
+    prioritized order: (a) database retrieval with
+    search_metabolite_reactions / plan_product_route (at most 1-2 calls),
+    adding found reactions with add_reactions_to_sbml; (b) literature
+    research via search_academic_content; (c) biochemical class inference
+    from compound structure (terpenoids -> IPP/DMAPP from MVA/MEP, alkaloids
+    -> amino-acid derivatives, glycosides -> aglycone + UDP-sugar,
+    phenylpropanoids -> Phe/Tyr -> cinnamate, polyketides -> acetyl-CoA +
+    malonyl-CoA), writing complete equations with cofactors. Verify every
+    compound ID by name with search_seed_compounds / resolve_compound_id
+    before use, and create synthetic species M_<PlainName>_c with one
+    canonical spelling when SEED lacks the compound. After every addition,
+    re-diagnose and re-trace recursively until the product connects to
+    central metabolism.
+  expected_output: '"Growth: [G]. Product flux: [P]. product_has_producer=true. Verdict: OK."'
+  agent: denovo_repair_specialist
+GEMs_Refinement:
+  description: >
+    AGENT ASSIGNMENT: denovo_refine_specialist ONLY. Query: {user_query}.
+    Polish the model with focused tool calls. STEP 1:
+    diagnose_denovo_model(sbml_path="model.xml") to check the current state.
+    STEP 2: if product_flux>10.0, call tune_product_flux_bounds(
+    sbml_path="model.xml", max_product_flux=10.0). STEP 3: call
+    prune_reactions_from_sbml(sbml_path="model.xml", strategy="blocked") to
+    remove dead reactions. STEP 4 (mandatory): call FormatCompleter(
+    sbml_path="model.xml") to add SBO terms, identifiers.org database
+    annotations, gene products with GPR rules, chemical formulas, and
+    subsystem notes; it is additive and safe, never touching reactions,
+    bounds, growth, or product flux. STEP 5: diagnose_denovo_model(
+    sbml_path="model.xml") to confirm final growth>0 and product_flux>0.
+    Never add new biosynthesis reactions.
+  expected_output: '"Growth: [G]. Product flux: [P]. Reactions: [N]. Verdict: OK."'
+  agent: denovo_refine_specialist

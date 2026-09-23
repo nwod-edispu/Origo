@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P30073",
+    "evidence": "Medicago sativa CHS1. Alfalfa chalcone synthase isoform 1. Experimentally confirmed EC 2.3.1.74 activity. Highly similar to CHS2 (P30074). Part of flavonoid/isoflavonoid pathway."
+  },
+  {
+    "uniprot_id": "P13114",
+    "evidence": "Petroselinum crispum (parsley) CHS. One of the first cloned and characterized CHS enzymes. Type III PKS. Induced by UV light. Crystallized. Key model for understanding CHS mechanism."
+  },
+  {
+    "uniprot_id": "P24826",
+    "evidence": "Arabidopsis thaliana CHS (TT4). Transparent Testa 4. Confirmed EC 2.3.1.74 activity. Mutants lack flavonoid pigments in seed coat. Part of flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "P30080",
+    "evidence": "Zea mays (maize) C2/CHS. Maize chalcone synthase. Confirmed EC 2.3.1.74 activity. Involved in anthocyanin biosynthesis. Classic model for plant secondary metabolism."
+  },
+  {
+    "uniprot_id": "P51090",
+    "evidence": "Vitis vinifera (grape) stilbene synthase (STS). EC 2.3.1.95. Closely related type III PKS. Catalyzes 4-coumaroyl-CoA + 3 malonyl-CoA -> resveratrol. Shares same substrates as CHS but different cyclization. Single amino acid change can switch CHS to STS activity."
+  },
+  {
+    "uniprot_id": "P48407",
+    "evidence": "Arachis hypogaea (peanut) stilbene synthase. Type III PKS. Produces resveratrol. Structurally and mechanistically homologous to CHS. Same starter and extender substrates."
+  },
+  {
+    "uniprot_id": "Q9FUB7",
+    "evidence": "Ruta graveolens acridone synthase (ACS). Type III PKS. Uses N-methylanthraniloyl-CoA instead of 4-coumaroyl-CoA. Closely related to CHS in structure and mechanism. Demonstrates substrate promiscuity of type III PKS family."
+  },
+  {
+    "uniprot_id": "Q9FCA3",
+    "evidence": "Gerbera hybrida 2-pyrone synthase (2-PS). Type III PKS. Uses acetyl-CoA as starter. Related to CHS. Shows how minor changes in active site alter product specificity."
+  },
+  {
+    "uniprot_id": "P0C8P1",
+    "evidence": "Streptomyces griseus RppA (1,3,6,8-tetrahydroxynaphthalene synthase). Bacterial type III PKS. Uses malonyl-CoA only. Structurally homologous to plant CHS. Demonstrates evolutionary conservation of type III PKS fold across kingdoms."
+  },
+  {
+    "uniprot_id": "P30077",
+    "evidence": "Petunia hybrida CHS. Petunia chalcone synthase. Confirmed EC 2.3.1.74 activity. Classic model for flower pigmentation studies. Type III PKS. Part of anthocyanin biosynthesis."
+  }
+]

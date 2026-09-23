@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P41088",
+    "evidence": "Arabidopsis thaliana CHI1, direct paralog of Q8VZW3, annotated EC 5.5.1.6, PDB structure 4DOI at 1.55 Å resolution, same flavonoid pathway."
+  },
+  {
+    "uniprot_id": "Q9FKW3",
+    "evidence": "Arabidopsis thaliana CHI2, direct paralog, annotated EC 5.5.1.6, chalcone isomerase activity confirmed by IMP evidence."
+  },
+  {
+    "uniprot_id": "A0A2U7XUH7",
+    "evidence": "Humulus lupulus CHIL1, chalcone isomerase-like protein 1, annotated EC 5.5.1.6, contains FAP1 domain, structurally CHI3-like."
+  },
+  {
+    "uniprot_id": "A0A2U7XUE3",
+    "evidence": "Humulus lupulus CHIL2, chalcone isomerase-like protein 2, annotated EC 5.5.1.6, member of CHI3-like InterPro family IPR044191, cytoplasmic localization (IDA)."
+  },
+  {
+    "uniprot_id": "O22651",
+    "evidence": "Raphanus sativus CHI, Brassicaceae family (same as Arabidopsis), annotated EC 5.5.1.6, 247 aa."
+  },
+  {
+    "uniprot_id": "Q9LKC3",
+    "evidence": "Arabidopsis lyrata subsp. petraea CHI, closest species relative to A. thaliana, annotated EC 5.5.1.6, 244 aa ortholog."
+  },
+  {
+    "uniprot_id": "P28012",
+    "evidence": "Medicago sativa CHI1, extensively structurally characterized (9 PDBs), annotated EC 5.5.1.6, reference for CHI structural biology."
+  },
+  {
+    "uniprot_id": "Q08704",
+    "evidence": "Zea mays CHI, monocot CHI, annotated EC 5.5.1.6, important for comparative angiosperm CHI studies."
+  },
+  {
+    "uniprot_id": "Q84T92",
+    "evidence": "Oryza sativa subsp. japonica CHI, model monocot, annotated EC 5.5.1.6, complete CHI InterPro domain set."
+  },
+  {
+    "uniprot_id": "A0A2I2F2J6",
+    "evidence": "Aspergillus candidus cfoK, fungal chalcone isomerase, annotated EC 5.5.1.6, represents evolutionary diversity outside plants, part of chlorflavonin biosynthesis gene cluster."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q8VY26",
+    "evidence": "Arabidopsis CCD8: directly annotated with EC 1.13.11.69 (9-cis-10'-apo-beta-carotenal 13,14-cleaving dioxygenase) and EC 1.13.11.70; cleaves carotenoids to produce carlactone in strigolactone biosynthesis; member of carotenoid cleavage dioxygenase family functionally linked to CCD1."
+  },
+  {
+    "uniprot_id": "Q8LIY8",
+    "evidence": "Rice CCD8B: directly annotated with EC 1.13.11.69 and EC 1.13.11.70; ortholog of Arabidopsis CCD8; catalyzes carlactone formation from 9-cis-10'-apo-beta-carotenal; shares carotenoid cleavage mechanism with CCD1."
+  },
+  {
+    "uniprot_id": "Q7XJM2",
+    "evidence": "Arabidopsis CCD7: annotated with EC 1.13.11.68 (carotenoid 9',10'-cleavage); produces the substrate for CCD8 in strigolactone pathway; closely related CCD family member with overlapping substrate specificity akin to CCD1."
+  },
+  {
+    "uniprot_id": "Q7XU29",
+    "evidence": "Rice CCD7: EC 1.13.11.68; cleaves beta-carotene at 9',10' double bond producing 10'-apo-beta-carotenal; functionally complements Arabidopsis max3 mutant; shares CCD family fold and Fe2+ cofactor with CCD1."
+  },
+  {
+    "uniprot_id": "C3VEQ4",
+    "evidence": "Oncidium CCD1 ortholog: EC 1.14.99.n4; cleaves carotenoids symmetrically at 9-10 and 9'-10' double bonds identical to Arabidopsis CCD1 (O65572); likely possesses promiscuous cleavage activity resembling EC 1.13.11.69."
+  },
+  {
+    "uniprot_id": "Q94IR2",
+    "evidence": "Phaseolus vulgaris CCD1: EC 1.14.99.n4; cleaves diverse carotenoids at 9-10 and 9'-10' positions; direct functional ortholog of Arabidopsis CCD1 with documented neoxanthin cleavage activity."
+  },
+  {
+    "uniprot_id": "Q84KG5",
+    "evidence": "Crocus sativus CCD: EC 1.14.99.n4; symmetrically cleaves zeaxanthin and other carotenoids at 9-10/9'-10' positions; biochemically characterized CCD1-like enzyme producing apocarotenoid products."
+  },
+  {
+    "uniprot_id": "O49675",
+    "evidence": "Arabidopsis CCD4: predicted carotenoid cleavage activity; member of CCD family closely related to CCD1; chloroplast-localized with conserved Fe2+-binding histidine residues typical of CCD1/CCD8."
+  },
+  {
+    "uniprot_id": "Q93VD5",
+    "evidence": "Rice CCD8A: annotated as EC 1.13.11.-; ortholog of CCD8 involved in strigolactone biosynthesis; highly similar to CCD8 (Q8VY26) and thus predicted to possess EC 1.13.11.69-like activity."
+  },
+  {
+    "uniprot_id": "Q9M9F5",
+    "evidence": "Arabidopsis NCED9: EC 1.13.11.51 (9-cis-epoxycarotenoid cleavage); member of carotenoid cleavage dioxygenase family; shares catalytic mechanism and Fe2+ cofactor with CCD1; contributes to carotenoid-derived hormone biosynthesis."
+  }
+]

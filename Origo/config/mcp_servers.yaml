@@ -1,0 +1,40 @@
+mcp_servers:
+  enzyme_server:
+    type: sse
+    public_url: "http://mcp6.synbioforge.space/sse"
+    local_url: "http://localhost:8176/sse"
+    transport: "sse"
+    timeout: 7200
+
+  synbiopathway_server:
+    type: sse
+    public_url: "http://mcp5.synbioforge.space/sse"
+    local_url: "http://localhost:9175/sse"
+    transport: "sse"
+    timeout: 7200
+
+  # stdio servers: use ${NODE_BIN} for portability
+  KEGG_server:
+    type: stdio
+    command: "${NODE_BIN}"
+    args:
+      - "./mcp_config/kegg_server_index.js"
+    env:
+      UV_PYTHON: "3.12"
+
+  Uniprot_server:
+    type: stdio
+    command: "${NODE_BIN}"
+    args:
+      - "./mcp_config/uniprot_index.js"
+    env:
+      UV_PYTHON: "3.12"
+
+  PDB_server:
+    type: stdio
+    command: "${NODE_BIN}"
+    args:
+      - "./mcp_config/pdb_index.js"
+    env:
+      UV_PYTHON: "3.12"
+

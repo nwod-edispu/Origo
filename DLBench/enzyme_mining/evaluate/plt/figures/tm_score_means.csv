@@ -1,0 +1,11 @@
+model,display_name,structure_tm_score,pocket_tm_score
+SynbioForge,Origo,0.903659,0.650487
+Biomni,Biomni,0.808971,0.554509
+STELLA,STELLA,0.751622,0.513211
+anthropic__claude-opus-4.8,Claude Opus 4.8,0.616851,0.428994
+openai__gpt-5.5,GPT-5.5,0.523663,0.364238
+deepseek__deepseek-v4-pro,DeepSeek V4 Pro,0.440879,0.287891
+google__gemini-3.5-flash,Gemini 3.5 Flash,0.437767,0.302577
+moonshotai__kimi-k2.6,Kimi K2.6,0.433125,0.305492
+z-ai__glm-5.2,GLM-5.2,0.373224,0.249568
+qwen__qwen3.7-max,Qwen3.7 Max,0.316522,0.197094

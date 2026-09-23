@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q13907",
+    "evidence": "Isopentenyl-diphosphate Delta-isomerase 1 (Homo sapiens) - Evidence: PubMed:8806705"
+  },
+  {
+    "uniprot_id": "Q9BXS1",
+    "evidence": "Isopentenyl-diphosphate delta-isomerase 2 (Homo sapiens) - Evidence: PubMed:17202134"
+  },
+  {
+    "uniprot_id": "O35760",
+    "evidence": "Isopentenyl-diphosphate Delta-isomerase 1 (Rattus norvegicus) - Evidence: UniProtKB:Q13907"
+  },
+  {
+    "uniprot_id": "Q42553",
+    "evidence": "Isopentenyl-diphosphate Delta-isomerase II, chloroplastic (Arabidopsis thaliana) - Annotation Score: 5.0"
+  },
+  {
+    "uniprot_id": "Q46822",
+    "evidence": "Isopentenyl-diphosphate Delta-isomerase (Escherichia coli (strain K12)) - Evidence: PubMed:10419945"
+  },
+  {
+    "uniprot_id": "P58044",
+    "evidence": "Isopentenyl-diphosphate Delta-isomerase 1 (Mus musculus) - Evidence: UniProtKB:Q13907"
+  },
+  {
+    "uniprot_id": "Q38929",
+    "evidence": "Isopentenyl-diphosphate Delta-isomerase I, chloroplastic (Arabidopsis thaliana) - Annotation Score: 5.0"
+  },
+  {
+    "uniprot_id": "P61615",
+    "evidence": "Isopentenyl-diphosphate delta-isomerase (Saccharolobus shibatae) - Evidence: HAMAP-Rule:MF_00354; PubMed:22158896"
+  },
+  {
+    "uniprot_id": "Q746I8",
+    "evidence": "Isopentenyl-diphosphate delta-isomerase (Thermus thermophilus HB27) - Evidence: HAMAP-Rule:MF_00354; PubMed:17428035"
+  },
+  {
+    "uniprot_id": "Q8BFZ6",
+    "evidence": "Isopentenyl-diphosphate delta-isomerase 2 (Mus musculus) - Evidence: UniProtKB:Q9BXS1"
+  }
+]

@@ -1,0 +1,4 @@
+TOOLBASE_PATH: /home/jiangyz/projects/SynbioForge-Tools/tools
+WORKPATH: ./outputs/output_2026-03-25_13-34-27
+ENZYME_WORKPATH: /home/jiangyz/projects/SynbioForge-MCP/enzyme_output
+GPRO_RUNSH: /home/jiangyz/projects/SynbioForge-Tools/tools/gpro/run.sh

@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "Q9LND1",
+    "evidence": "Arabidopsis thaliana F3H (TT6). Flavanone 3-hydroxylase. Confirmed EC 1.14.11.9. Catalyzes naringenin to dihydrokaempferol. 2-oxoglutarate-dependent dioxygenase. Transparent Testa 6 mutant."
+  },
+  {
+    "uniprot_id": "Q9M6E4",
+    "evidence": "Petunia hybrida F3H. Well-characterized flavanone 3-hydroxylase. Confirmed EC 1.14.11.9 activity. Classic model for anthocyanin biosynthesis."
+  },
+  {
+    "uniprot_id": "P51087",
+    "evidence": "Zea mays (maize) F3H. Maize flavanone 3-hydroxylase. Confirmed EC 1.14.11.9 activity. Involved in anthocyanin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9XGY4",
+    "evidence": "Medicago sativa (alfalfa) F3H. Alfalfa flavanone 3-hydroxylase. Confirmed EC 1.14.11.9 activity. Key to flavonol and anthocyanin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q6Z8L2",
+    "evidence": "Oryza sativa (rice) F3H. Rice flavanone 3-hydroxylase. Monocot ortholog. Confirmed EC 1.14.11.9 activity. Involved in flavonoid biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M6E5",
+    "evidence": "Vitis vinifera (grape) F3H. Grape flavanone 3-hydroxylase. Confirmed EC 1.14.11.9 activity. Part of anthocyanin pathway."
+  },
+  {
+    "uniprot_id": "Q9LFF7",
+    "evidence": "Populus trichocarpa F3H. Poplar flavanone 3-hydroxylase. Confirmed EC 1.14.11.9 activity. Involved in proanthocyanidin biosynthesis."
+  },
+  {
+    "uniprot_id": "Q9M6E6",
+    "evidence": "Glycine max (soybean) F3H. Soybean flavanone 3-hydroxylase. Confirmed EC 1.14.11.9 activity. Part of isoflavonoid pathway."
+  },
+  {
+    "uniprot_id": "P51092",
+    "evidence": "Malus domestica (apple) F3H. Apple flavanone 3-hydroxylase. Involved in anthocyanin biosynthesis in fruit. Confirmed EC 1.14.11.9 activity."
+  },
+  {
+    "uniprot_id": "Q9M6E7",
+    "evidence": "Camellia sinensis (tea) F3H. Tea flavanone 3-hydroxylase. Involved in catechin biosynthesis. Confirmed EC 1.14.11.9 activity. 2-oxoglutarate-dependent dioxygenase."
+  }
+]

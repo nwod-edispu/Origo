@@ -1,0 +1,477 @@
+{
+  "literature_retrieval": {
+
+  },
+  "enzyme_optimization_pre-analysis": {
+
+  },
+  "pathway_design_pre-analysis": {
+    "KEGG_server": [
+      "get_database_info",
+      "list_organisms",
+      "search_pathways",
+      "get_pathway_info",
+      "get_pathway_genes",
+      "search_genes",
+      "get_gene_info",
+      "search_compounds",
+      "get_compound_info",
+      "search_reactions",
+      "get_reaction_info",
+      "search_enzymes",
+      "get_enzyme_info",
+      "search_diseases",
+      "get_disease_info",
+      "search_drugs",
+      "get_drug_info",
+      "get_drug_interactions",
+      "search_modules",
+      "get_module_info",
+      "search_ko_entries",
+      "get_ko_info",
+      "search_glycans",
+      "get_glycan_info",
+      "search_brite",
+      "get_brite_info",
+      "get_pathway_compounds",
+      "get_pathway_reactions",
+      "get_compound_reactions",
+      "get_gene_orthologs",
+      "batch_entry_lookup",
+      "convert_identifiers",
+      "find_related_entries"
+    ]
+  },
+  "strain_design_pre-analysis": {
+    "synbiopathway_server": [
+      "download_biGG_model_by_organism",
+      "find_metabolite_ids_by_name",
+      "get_reactions_for_metabolite",
+      "search_reactions_by_gene_name",
+      "get_and_print_reaction_info",
+      "search"
+    ]
+  },
+  "strain_design_based_on_computational_method": {
+    "synbiopathway_server": [
+      "download_biGG_model_by_organism",
+      "find_metabolite_ids_by_name",
+      "get_reactions_for_metabolite",
+      "search_reactions_by_gene_name",
+      "get_and_print_reaction_info",
+      "optknock_design",
+      "mcs_design",
+      "search"
+    ]
+  },
+  "pathway_database_search": {
+    "KEGG_server": [
+      "get_database_info",
+      "list_organisms",
+      "search_pathways",
+      "get_pathway_info",
+      "get_pathway_genes",
+      "search_genes",
+      "get_gene_info",
+      "search_compounds",
+      "get_compound_info",
+      "search_reactions",
+      "get_reaction_info",
+      "search_enzymes",
+      "get_enzyme_info",
+      "search_diseases",
+      "get_disease_info",
+      "search_drugs",
+      "get_drug_info",
+      "get_drug_interactions",
+      "search_modules",
+      "get_module_info",
+      "search_ko_entries",
+      "get_ko_info",
+      "search_glycans",
+      "get_glycan_info",
+      "search_brite",
+      "get_brite_info",
+      "get_pathway_compounds",
+      "get_pathway_reactions",
+      "get_compound_reactions",
+      "get_gene_orthologs",
+      "batch_entry_lookup",
+      "convert_identifiers",
+      "find_related_entries"
+    ]
+  },
+  "pathway_evaluation": {
+    "KEGG_server": [
+      "get_database_info",
+      "list_organisms",
+      "search_pathways",
+      "get_pathway_info",
+      "get_pathway_genes",
+      "search_genes",
+      "get_gene_info",
+      "search_compounds",
+      "get_compound_info",
+      "search_reactions",
+      "get_reaction_info",
+      "search_enzymes",
+      "get_enzyme_info",
+      "search_diseases",
+      "get_disease_info",
+      "search_drugs",
+      "get_drug_info",
+      "get_drug_interactions",
+      "search_modules",
+      "get_module_info",
+      "search_ko_entries",
+      "get_ko_info",
+      "search_glycans",
+      "get_glycan_info",
+      "search_brite",
+      "get_brite_info",
+      "get_pathway_compounds",
+      "get_pathway_reactions",
+      "get_compound_reactions",
+      "get_gene_orthologs",
+      "batch_entry_lookup",
+      "convert_identifiers",
+      "find_related_entries"
+    ]
+  },
+  "enzyme_structure_analysis": {
+    "enzyme_server": [
+      "run_foldseek_search",
+      "run_boltz_complex_structure_prediction",
+      "extract_pocket",
+      "run_boltz_protein_structure_prediction_mul",
+      "filter_scaffolding_results"
+    ]
+  },
+  "enzyme_sequence_analysis": {
+    "enzyme_server": [
+      "run_mmseqs_search",
+      "run_mmseqs_cluster"
+    ]
+  },
+  "enzyme_candidate_clustering": {
+    "enzyme_server": [
+      "run_prostt5",
+      "cluster_sequences_and_build_tree"
+    ]
+  },
+  "protein_design": {
+    "enzyme_server": [
+      "run_rfdiffusion_scaffolding",
+      "run_ligandmpnn_redesign_mul",
+      "download_uniprot_seq"
+    ]
+  },
+  "variant_functional_prediction": {
+    "enzyme_server": [
+      "finetune_esm_with_fsfp",
+      "run_esm_mutation_prediction",
+      "run_foldx_mutation_prediction",
+      "run_rosetta_mutation_prediction",
+      "filter_esm_score_by_ddg"
+    ]
+  },
+  "enzyme_screening": {
+    "enzyme_server": [
+      "run_boltz_protein_structure_prediction_mul",
+      "run_boltz_complex_structure_prediction",
+      "run_tmalign_against_directory",
+      "run_boltz_complex_structure_prediction",
+      "filter_cif_by_atom_distance"
+    ]
+  },
+  "genetic_part_selection": {
+    "builtin_tools": [
+      "exa_search_tool"
+    ]
+  },
+  "codon_optimization": {
+    "builtin_tools": [
+      "exa_search_tool"
+    ]
+  },
+  "flux_simulation": {
+    "synbiopathway_server": [
+      "download_biGG_model_by_organism",
+      "find_metabolite_ids_by_name",
+      "get_reactions_for_metabolite",
+      "rpfba",
+      "rpthermo"
+    ]
+  },
+  "genome_editing_design": {
+    "builtin_tools": [
+      "exa_search_tool"
+    ]
+  },
+  "Retropath_pathway_discovery": {
+    "synbiopathway_server": [
+      "get_compound_inchi",
+      "download_biGG_model_by_organism",
+      "extract_sink_from_sbml",
+      "get_retrorules",
+      "run_retropath",
+      "extract_pathways_from_scope",
+      "rpcompletion"
+    ],
+    "builtin_tools": [
+      "docs_tool"
+    ]
+  },
+  "Retropath_pathway_evaluation": {
+    "synbiopathway_server": [
+      "rpfba",
+      "rpthermo",
+      "rpscore"
+    ],
+    "builtin_tools": [
+      "docs_tool"
+    ]
+  },
+  "Retropath_pathway_visualization": {
+    "synbiopathway_server": [
+      "rpreport",
+      "rpviz"
+    ],
+    "builtin_tools": [
+      "docs_tool"
+    ]
+  },
+  "Retropath_pathway_enzyme_finding": {
+    "synbiopathway_server": [
+      "get_taxid",
+      "extract_reaction_smiles",
+      "get_enzyme",
+      "get_compound_name"
+    ],
+    "KEGG_server": [
+      "search_pathways",
+      "get_pathway_info",
+      "get_pathway_genes",
+      "search_genes",
+      "get_gene_info",
+      "search_compounds",
+      "get_compound_info",
+      "search_reactions",
+      "get_reaction_info",
+      "search_enzymes",
+      "get_enzyme_info",
+      "get_pathway_compounds",
+      "get_pathway_reactions",
+      "get_compound_reactions",
+      "get_gene_orthologs",
+      "convert_identifiers",
+      "find_related_entries"
+    ],
+    "builtin_tools": [
+      "docs_tool"
+    ]
+  },
+  "PDB_database_search": {
+    "PDB_server": [
+      "search_structures",
+      "get_structure_info",
+      "download_structure",
+      "search_by_uniprot",
+      "get_structure_quality"
+    ]
+  },
+  "Uniprot_database_search": {
+    "Uniprot_server": [
+      "search_proteins",
+      "get_protein_info",
+      "search_by_gene",
+      "get_protein_sequence",
+      "get_protein_features",
+      "compare_proteins",
+      "get_protein_homologs",
+      "get_protein_orthologs",
+      "get_phylogenetic_info",
+      "get_protein_structure",
+      "get_protein_domains_detailed",
+      "get_protein_variants",
+      "analyze_sequence_composition",
+      "get_protein_pathways",
+      "get_protein_interactions",
+      "search_by_function",
+      "search_by_localization",
+      "batch_protein_lookup",
+      "advanced_search",
+      "search_by_taxonomy",
+      "get_external_references",
+      "get_literature_references",
+      "get_annotation_confidence",
+      "export_protein_data",
+      "validate_accession",
+      "get_taxonomy_info"
+    ]
+  },
+  "pathway_construct_based_on_KEGG_database": {
+    "KEGG_server": [
+      "search_pathways",
+      "get_pathway_info",
+      "get_pathway_genes",
+      "search_genes",
+      "get_gene_info",
+      "search_compounds",
+      "get_compound_info",
+      "search_reactions",
+      "get_reaction_info",
+      "search_enzymes",
+      "get_enzyme_info",
+      "get_pathway_compounds",
+      "get_pathway_reactions",
+      "get_compound_reactions",
+      "get_gene_orthologs",
+      "convert_identifiers",
+      "find_related_entries"
+    ]
+  },
+  "Retrosynthesis_design_using_RetropathRL": {
+    "synbiopathway_server": [
+      "fuzzy_search_for_standard_name",
+      "produce_complementary_sinks_file",
+      "get_inchi_from_name",
+      "retropath_rl",
+      "get_compound_name",
+      "search"
+    ],
+    "KEGG_server": [
+      "search_pathways",
+      "get_pathway_info",
+      "get_pathway_genes",
+      "search_genes",
+      "get_gene_info",
+      "search_compounds",
+      "get_compound_info",
+      "search_reactions",
+      "get_reaction_info",
+      "search_enzymes",
+      "get_enzyme_info",
+      "get_pathway_compounds",
+      "get_pathway_reactions",
+      "get_compound_reactions",
+      "get_gene_orthologs",
+      "convert_identifiers",
+      "find_related_entries"
+    ],
+    "builtin_tools": [
+      "file_read_tool",
+      "docs_tool"
+    ]
+  },
+  "Retrosynthesis_design_using_BioNavi_NP": {
+    "synbiopathway_server": [
+      "fuzzy_search_smiles",
+      "get_smiles_from_name",
+      "bionavi_np",
+      "get_compound_name",
+      "search"
+    ],
+    "KEGG_server": [
+      "search_pathways",
+      "get_pathway_info",
+      "get_pathway_genes",
+      "search_genes",
+      "get_gene_info",
+      "search_compounds",
+      "get_compound_info",
+      "search_reactions",
+      "get_reaction_info",
+      "search_enzymes",
+      "get_enzyme_info",
+      "get_pathway_compounds",
+      "get_pathway_reactions",
+      "get_compound_reactions",
+      "get_gene_orthologs",
+      "convert_identifiers",
+      "find_related_entries"
+    ],
+    "builtin_tools": [
+      "file_read_tool",
+      "docs_tool"
+    ]
+  },
+  "Search_BioCyc_for_Pathway": {
+    "synbiopathway_server": [
+      "search_biocyc_pathways",
+      "download_biocyc_pathway_image"
+    ]
+  },
+  "Study_BiGG_model": {
+    "synbiopathway_server": [
+      "download_biGG_model_by_organism",
+      "find_metabolite_ids_by_name",
+      "get_reactions_for_metabolite",
+      "search_reactions_by_gene_name",
+      "get_and_print_reaction_info",
+      "search"
+    ]
+  },
+  "GEMs_Pathway_Design": {
+    "synbiopathway_server": [
+      "list_denovo_pathways",
+      "write_file"
+    ],
+    "builtin_tools": []
+  },
+  "GEMs_Assemble": {
+    "synbiopathway_server": [
+      "plan_product_route",
+      "build_denovo_model",
+      "diagnose_denovo_model",
+      "search_retrosynthesis_route",
+      "patch_denovo_model",
+      "write_file",
+      "search_metabolite_reactions",
+      "search_seed_compounds",
+      "resolve_compound_id",
+      "add_reactions_to_sbml",
+      "fix_product_export"
+    ],
+    "builtin_tools": [
+      "file_read_tool"
+    ]
+  },
+  "GEMs_Repair": {
+    "synbiopathway_server": [
+      "diagnose_denovo_model",
+      "trace_product_pathway",
+      "search_metabolite_reactions",
+      "search_transport_for_metabolite",
+      "search_retrosynthesis_route",
+      "plan_product_route",
+      "search_academic_content",
+      "write_file",
+      "search_seed_compounds",
+      "resolve_compound_id",
+      "add_reactions_to_sbml",
+      "fix_product_export"
+    ],
+    "builtin_tools": [
+      "file_read_tool",
+      "exa_search_tool"
+    ]
+  },
+  "GEMs_Refinement": {
+    "synbiopathway_server": [
+      "diagnose_denovo_model",
+      "tune_product_flux_bounds",
+      "prune_reactions_from_sbml",
+      "write_file",
+      "FormatCompleter"
+    ],
+    "builtin_tools": [
+      "file_read_tool"
+    ]
+  },
+  "search_web": {
+    "builtin_tools": [
+      "exa_search_tool"
+    ]
+  }
+}

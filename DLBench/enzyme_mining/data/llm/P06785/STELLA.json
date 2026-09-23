@@ -1,0 +1,42 @@
+[
+  {
+    "uniprot_id": "P9WG57",
+    "evidence": "Annotated with EC 2.1.1.148 (thymidylate synthase) in Mycobacterium tuberculosis, functionally equivalent to CDC21"
+  },
+  {
+    "uniprot_id": "Q9WYT0",
+    "evidence": "Annotated with EC 2.1.1.148 in Thermotoga maritima, a thermophilic bacterium, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "O26061",
+    "evidence": "Annotated with EC 2.1.1.148 in Helicobacter pylori, a human pathogen, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "P15808",
+    "evidence": "Annotated with EC 2.1.1.148 in Dictyostelium discoideum, a eukaryotic slime mold, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "O66883",
+    "evidence": "Annotated with EC 2.1.1.148 in Aquifex aeolicus, a deep-branching bacterium, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "Q8U3C9",
+    "evidence": "Annotated with EC 2.1.1.148 in Pyrococcus furiosus, a hyperthermophilic archaeon, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "Q9HQ52",
+    "evidence": "Annotated with EC 2.1.1.148 in Halobacterium salinarum, a halophilic archaeon, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "Q9YA75",
+    "evidence": "Annotated with EC 2.1.1.148 in Aeropyrum pernix, a hyperthermophilic archaeon, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "O41156",
+    "evidence": "Annotated with EC 2.1.1.148 in Paramecium bursaria Chlorella virus 1, a viral thymidylate synthase, functionally related to CDC21"
+  },
+  {
+    "uniprot_id": "P73053",
+    "evidence": "Annotated with EC 2.1.1.148 in Synechocystis sp. PCC 6803, a cyanobacterium, functionally related to CDC21"
+  }
+]

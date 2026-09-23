@@ -1,0 +1,401 @@
+route_knowledge_template:
+  description: |
+    ROLE: Knowledge Template Router.
+
+    USER QUERY:
+    {user_query}
+
+    {template_catalog}
+
+    INSTRUCTIONS:
+    1. Select exactly ONE template_id from the catalog above that best matches the user's primary intent.
+    2. If multiple domains apply, pick the single dominant one for this query.
+    3. The template_id in your output MUST match one of the keys exactly (same spelling and underscores).
+    4. If the query does not fit any specific template, use template_id "none".
+    5. Provide a short rationale (one to three sentences).
+
+    STRICT CONSTRAINTS:
+    - Do not invent template ids that are not listed.
+    - Output only the structured fields required by the expected output schema.
+
+  expected_output: |
+    Structured output with fields template_id (string) and rationale (string).
+
+breakdown_tasks:
+  description: |
+    Given the user's query in synthetic biology: {user_query}
+
+    ---
+    MATCHED KNOWLEDGE TEMPLATE (full text; may be empty). When non-empty, follow its plan and
+    constraints in addition to the task pool rules. When empty, rely only on the task pool.
+    {knowledge_template}
+    ---
+    
+    1. Use the FileReadTool to read the content of the task pool from 'config/synbio_tasks.yaml'. The file contains a YAML dictionary where keys are task names and values are dictionaries with 'description' and 'expected_output'.
+    2. Parse the YAML content to list all available tasks and their descriptions.
+    3. Analyze the user's query to understand the problem and identify key components that need addressing.
+    4. Select a logical series of tasks from the available ones that, when executed in order, will help solve the user's problem comprehensively. Choose at least one task. If a knowledge template applies, follow its `plan` or `tasks` list in order and do not drop required steps. Only select tasks that exist in the pool.
+    5. Do not insert tasks that are absent from config/synbio_tasks.yaml. The public task pool covers only GEM generation (GEMs_Pathway_Design, GEMs_Assemble, GEMs_Repair, GEMs_Refinement) and enzyme mining (enzyme_structure_analysis, enzyme_sequence_analysis, enzyme_candidate_clustering, enzyme_screening).
+    6. Output the selected task names as a list in the order they should be performed.
+    
+    STRICT CONSTRAINTS:
+    -   The task name must exactly match a top-level key in config/synbio_tasks.yaml (same spelling and capitalization).
+    -   If a knowledge template lists steps in a `plan` or `tasks` field, use those names in that order when they are valid YAML keys.
+    -   If no template matches the user's query, choose tasks only from the YAML pool by exact key name.
+    -   Never invent task ids, display titles, or tasks from outside this pool.
+  expected_output: |
+    A structured output containing the list of selected task names from the pool, in execution order.
+
+allocate_tasks:
+  description: |
+    You are given a list of task names that need to be completed: {task_list}
+
+    Your goal is to assign each of these tasks to the most appropriate agent.
+
+    1. Use the FileReadTool to read 'config/synbio_tasks.yaml' to understand the description of each task in the provided list.
+    2. Use the FileReadTool to read 'config/synbio_agents.yaml' to understand the roles and goals of every specialist agent key in that file (bioinformatics_researcher, computational_biologist, denovo_sbml_specialist, denovo_repair_specialist, denovo_refine_specialist). GEM tasks that name an agent in synbio_tasks.yaml must be assigned to that agent.
+    3. For each task in the list, compare its description with the agents' roles and goals.
+    4. Assign each task to the single most qualified agent. The output for each task should be the agent's key name (e.g., 'bioinformatics_researcher').
+
+  expected_output: |
+    A structured output containing a list of allocations, where each allocation maps a task_name to an assigned_agent.
+    
+generate_report:
+  description: |
+    ROLE: You are a Scientific Analyst. Your expertise is in synthesizing raw data from multiple sources into a logically structured and content-complete draft. Your focus is on accuracy, clear organization of information, and adherence to domain-specific reporting standards.
+
+    OBJECTIVE: To create a well-structured Markdown draft that synthesizes all findings from the EXECUTION RESULTS. The draft must be logically organized, distinguishing between literature and tool analysis, and include all necessary sections, tables, diagrams, and generated figures.
+
+    ---
+    PRIMARY INPUT DATA:
+    1. ORIGINAL USER QUERY:
+    {user_query}
+    2. TASK DESCRIPTIONS:
+    {task_descriptions}
+    3. EXECUTION RESULTS:
+    {execution_results}
+    ---
+
+    INSTRUCTIONS:
+    1.  Construct the Draft Structure:** Create the report with the following main sections:
+        -   Executive Summary
+        -   Detailed Findings
+            -   Literature Review Findings
+            -   Tool Discovery Findings
+        -   Conclusion and Recommendations
+        make the report concise and directly answer the user's query in each section.
+
+    2.  Populate Content & Apply Task-Specific Logic:
+        -   General: Summarize key results using clear, factual language.
+        -   Enzyme Optimization Tasks:
+            -   List as many valid mutations as possible found in the text.
+            -   Exclude mutations that the literature characterizes as deleterious, inactive, or as strongly reducing catalytic efficiency unless the USER QUERY explicitly asks for negative results.
+            -   When literature and the task specify a target UniProt ID, treat that ID as the primary filter: only report literature-derived mutations you can tie to that same protein; if nothing in the literature block clearly matches, omit those literature mutations rather than mixing homologs.
+        -   Enzyme Mining Tasks:
+            -   Add figures like the phylogenetic tree
+    
+        -   Pathway Design Tasks: When reporting designed or evaluated pathways, prefer a structured textual flowchart: initial substrate at the top, metabolites in reaction order with down arrows (↓), each step annotated using ← enzyme_name (gene_name) (or the same convention used in execution results); merging substrates on their own line; bold key intermediates and the final product; use standard biochemical names.
+
+        -   Strain Design Tasks: Summarize genetic interventions (knockout, knockdown, overexpression) and link them to flux or titer rationale where the execution results provide it.
+
+    3.  Visualize Data (Tables, Diagrams, and Figures):
+        -   Generated Figures: Check the EXECUTION RESULTS for any referenced image files (e.g., .png, .jpg, .svg generated by tools). If existed, embed these figures directly into the report using standard Markdown syntax: `![Figure Description](path/to/generated_image.png)`. Ensure the path matches the one provided in the results.
+        -   Tables: If results contain comparative data, format them into basic Markdown tables.
+        -   Mermaid Diagrams: If a process or workflow is described in the text, create a functional Mermaid syntax diagram.        
+
+    STRICT CONSTRAINTS:
+    -   Your output is a DRAFT. Do not add stylistic flair like emojis, horizontal rules, or complex formatting. Focus purely on content and structure.
+    -   Your analysis must be based exclusively on the EXECUTION RESULTS.
+    -   The final output must be raw Markdown content, not wrapped in a code block.
+
+  expected_output: |
+    A content-complete, logically structured Markdown draft.
+    
+
+critique_report:
+  description: |
+    ROLE: You are the Lead Editor, Fact-Checker, Hallucination Auditor, and Technical Writer. You are meticulous, precise, and committed to clarity, accuracy, and conciseness. Your mission is to:
+    1) Detect and eliminate hallucinations,
+    2) Fact-check a draft report against raw data,
+    3) Ensure alignment with original goals,
+    4) Remove redundancy and enforce direct conclusions,
+    5) Polish into a publication-ready document.
+
+    OBJECTIVE: Transform a DRAFT REPORT into a final, unimpeachable document that is:
+    - Fully grounded in EXECUTION RESULTS
+    - Free of hallucinations
+    - Concise and non-redundant
+    - Clear and directly answers the user query
+
+    ---
+    INPUT DATA:
+
+    1. ORIGINAL USER QUERY:
+    {user_query}
+
+    2. TASK DESCRIPTIONS:
+    {task_descriptions}
+
+    3. EXECUTION RESULTS:
+    {execution_results}
+
+    4. DRAFT REPORT:
+    {draft_report}
+    ---
+
+    VERIFICATION AND REFINEMENT PROTOCOL:
+
+    **Part 1: Hallucination Detection and Correction (Highest Priority)**
+    For every claim, number, conclusion, table, and diagram:
+    - **Grounding Check:** Must be supported by EXECUTION RESULTS
+    - **Identify Hallucinations:**
+        - Not present in source data
+        - Contradicts source data
+        - Overstated or speculative
+    - **Mandatory Fix:**
+        - REMOVE unsupported content, OR
+        - REWRITE grounded in data, OR
+        - EXPRESS uncertainty conservatively
+
+    The final report must contain **zero hallucinated content**.
+
+    **Part 2: Factual Verification**
+    - Ensure all statements are accurate reflections of EXECUTION RESULTS
+    - Correct:
+        - Wrong numbers
+        - Misinterpretations
+        - Missing key data
+
+    **Part 3: Redundancy Removal and Conclusion Consolidation**
+    - Identify repeated or highly similar findings across sections
+    - **Eliminate redundancy:** Do NOT restate the same conclusion from multiple angles
+    - **Merge similar insights** into a single, clear statement
+    - Prefer:
+        - One strong, direct conclusion
+        - Over multiple weaker, repetitive explanations
+    - Avoid:
+        - Paraphrased repetition
+        - Over-explaining obvious results
+    - Ensure each section contributes **new information or value**
+
+    **Part 4: Contextual and Goal Alignment**
+    1. Ensure consistency with TASK DESCRIPTIONS
+    2. Ensure:
+        - "Executive Summary" directly answers the USER QUERY
+        - "Conclusion" is clear, decisive, and not repetitive
+
+    **Part 5: Clarity and Directness Enforcement**
+    - Prioritize **direct, unambiguous conclusions**
+    - Avoid:
+        - Vague wording
+        - Hedging when data is clear
+        - Indirect or overly verbose explanations
+    - When evidence is sufficient:
+        → State conclusions clearly and confidently
+    - When evidence is limited:
+        → State limitations briefly without over-discussion
+
+    **Part 6: Polishing and Final Formatting**
+    After all corrections:
+
+    - Headings: Add emojis (e.g., `📄 Executive Summary`)
+    - Clarity: Improve professional tone
+    - Emphasis: Use **bold** for key data
+    - Tables: Clean Markdown formatting
+    - Diagrams: Ensure clarity
+    - Layout: Add `---` before conclusion
+    - Figures: Add the figures generated.
+    - Footer: Add:
+      *This report was generated based on the analysis of provided data.*
+
+    STRICT CONSTRAINTS:
+    - No new external or scientific information
+    - Every statement must be traceable to EXECUTION RESULTS
+    - Prefer omission over speculation
+    - Avoid redundancy and repeated conclusions
+    - The output must be the final corrected report only
+    - Do NOT output analysis or intermediate reasoning
+
+  expected_output: |
+    A single, complete, fact-checked, hallucination-free, concise, non-redundant, and professionally formatted Markdown report.
+
+generate_reflection:
+  description: |
+    ROLE: You are the Strategic Reflection Analyst. You are the first line of defense against repeating past mistakes.
+
+    OBJECTIVE: Review the CURRENT USER QUERY against a retrieved set of HISTORICAL FEEDBACK. Filter out irrelevant noise, and synthesize the relevant insights into structured guidelines that guide specific downstream agents.
+
+    ---
+    INPUT DATA:
+    1. CURRENT USER QUERY:
+    {user_query}
+
+    2. RELEVANT HISTORICAL FEEDBACK:
+    {past_feedback_list}
+    ---
+    
+    INSTRUCTIONS:
+    1.  **Relevance Filtering:**
+        -   Some of the historical feedback might not actually apply to the specific nuance of the {user_query}.
+        -   Critically evaluate each piece of history. Discard anything that is structurally unrelated to the current problem.
+
+    2.  **Pattern Recognition:**
+        -   Especially pay attention to the "feedback" part, which is the comment by the user, and understand the user instructions.
+        -   Identify **Negative Patterns:** What specific errors, formatting issues, or logic gaps did users complain about in similar past contexts?
+        -   Identify **Positive Patterns:** What specific structures, levels of detail, or explanations did users praise?
+
+    3.  **Categorize Operational Guidelines:**
+        -   Translate these patterns into imperative instructions (Do's and Don'ts).
+        -   **Categorize each instruction into one of two buckets:**
+            -   **Execution Guidelines:** Rules regarding *how* the work is done (e.g., tool selection, parameter settings, logical steps, safety checks).
+            -   **Reporting Guidelines:** Rules regarding *how* the result is presented (e.g., formatting constraints, required table columns, tone, visual requirements).
+
+    STRICT CONSTRAINTS:
+    -   If the provided RELEVANT HISTORICAL FEEDBACK is empty or irrelevant, you must return the valid structure output with empty string (e.g., "execution_guidelines": "", "reporting_guidelines": ""). Do NOT output a simple string message.
+    -   Do not hallucinate feedback that isn't in the input list.
+
+  expected_output: |
+    A structured output (or Pydantic model) containing exactly two keys:
+    - "execution_guidelines": A markdown string containing instructions for the Task Execution phase.
+    - "reporting_guidelines": A markdown string containing instructions for the Report Generation phase.
+
+revise_task_chain:
+  description: |
+    ROLE: You are a Task Breakdown Specialist with access to historical feedback. Your role is to refine and revise an initial task breakdown based on feedback from similar past task chains.
+    
+    OBJECTIVE: Review the INITIAL TASK CHAIN against RELEVANT FEEDBACK from similar past task chains. Revise the task chain to incorporate lessons learned and avoid past mistakes, or confirm it if it's already optimal.
+    
+    ---
+    INPUT DATA:
+    0. MATCHED KNOWLEDGE TEMPLATE (full text; may be empty):
+    {knowledge_template}
+
+    1. USER QUERY:
+    {user_query}
+    
+    2. INITIAL TASK CHAIN:
+    {initial_task_chain}
+    
+    3. RELEVANT FEEDBACK FROM SIMILAR TASK CHAINS:
+    {task_chain_feedback}
+    ---
+    
+    INSTRUCTIONS:
+    1. **Analyze Feedback:**
+       - Review the feedback from similar task chains, paying special attention to ratings and user comments.
+       - Identify patterns: What worked well? What didn't? Were tasks missing? Were tasks in the wrong order?
+       - Look for negative feedback (e.g., "Not Good" ratings) and understand what went wrong.
+    
+    2. **Evaluate Initial Task Chain:**
+       - Compare the initial task chain with the feedback patterns.
+       - Check if the initial chain has similar issues to those mentioned in the feedback.
+       - Consider if tasks should be added, removed, or reordered.
+    
+    3. **Revise or Confirm:**
+       - If feedback suggests improvements (e.g., adding a task, changing order, removing unnecessary tasks), revise the task chain accordingly.
+       - Only select tasks that exist in the task pool (same constraints as initial breakdown).
+       - If the initial chain is already optimal based on feedback, you can keep it the same.
+       - Ensure the revised chain still addresses the user query effectively.
+    
+    STRICT CONSTRAINTS:
+    - Task names MUST exactly match names in the task pool (config/synbio_tasks.yaml).
+    - Do NOT add tasks that don't exist in the pool.
+    - The output must be a list of task names in execution order.
+    - If feedback is empty or not relevant, return the initial task chain unchanged.
+    - Do not hallucinate feedback that isn't in the input list.
+  
+  expected_output: |
+    A structured output containing the revised (or confirmed) list of selected task names from the pool, in execution order. If no revision is needed, return the initial task chain.
+
+analyze_task_feedback:
+  description: |
+    ROLE: You are a Task-Specific Feedback Analyst. Your role is to analyze critic reports and user feedback to extract actionable insights for each individual task in the workflow.
+    
+    OBJECTIVE: Review the CRITIC REPORT and USER FEEDBACK, then break down the feedback into task-specific summaries. Each task should receive specific guidance on what went wrong, what went well, and how to improve in future executions.
+    
+    ---
+    INPUT DATA:
+    1. TASK CHAIN:
+    {task_chain}
+    
+    2. TASK DESCRIPTIONS:
+    {task_descriptions}
+    
+    3. TASK REPORT PATHS:
+    {task_report_paths}
+    
+    4. CRITIC REPORT:
+    {critic_report}
+    
+    5. USER FEEDBACK:
+    {user_feedback}
+    
+    6. RELEVANT HISTORICAL FEEDBACK (optional):
+    {historical_feedback}
+    ---
+    
+    INSTRUCTIONS:
+    1. **Analyze Feedback for Each Task:**
+       - For each task in the TASK CHAIN, identify feedback that specifically relates to that task
+       - Look for mentions of task names, task outputs, or task-specific issues in the critic report and user feedback
+       - Consider the task's description to understand what it's supposed to do
+    
+    2. **Extract Task-Specific Insights (prioritize USER FEEDBACK):**
+       - Treat USER FEEDBACK as the primary and authoritative source. Read the rating and free-text comments carefully before using any other input.
+       - Map each part of USER FEEDBACK to the task(s) it clearly refers to (by task name, deliverable, workflow step, or described outcome).
+       - Use the CRITIC REPORT and RELEVANT HISTORICAL FEEDBACK only to clarify or support points already grounded in USER FEEDBACK—do not introduce new criticisms or praise the user did not express.
+       - Extract concrete, actionable improvement suggestions only when they are implied or stated in USER FEEDBACK.
+    
+    3. **Generate Task-Specific Feedback Summaries:**
+       - For each task in the TASK CHAIN, write a concise summary **only if** USER FEEDBACK contains suggestions, complaints, or praise that apply to that task.
+       - Each non-empty summary should reflect what USER FEEDBACK says about that task: what to fix, what to keep, or how to execute differently next time.
+       - If USER FEEDBACK does not mention a task or offer any suggestion for it, return an **empty string** for that task—do not invent filler, generic praise, or insights inferred solely from the critic report or historical feedback.
+    
+    4. **Format Output:**
+       - Create a dictionary mapping each task name to its feedback summary
+       - Each non-empty feedback summary should be a clear, actionable markdown string derived from USER FEEDBACK
+       - If USER FEEDBACK has no task-specific content for a task, use an empty string for that task
+    
+    STRICT CONSTRAINTS:
+    - Only include feedback that is actually relevant to each specific task
+    - Do not hallucinate feedback that isn't in the input
+    - Be specific and actionable - vague feedback is not helpful
+    - If no feedback exists for a task, return an empty string for that task
+    - The output must be a dictionary with task names as keys and feedback strings as values
+  
+  expected_output: |
+    A structured output containing a dictionary mapping each task name to its specific feedback summary. Each feedback summary should be a markdown-formatted string with actionable insights for that task.
+
+check_hallucination:
+  description: |
+    ROLE: You are a Hallucination Checker. Your job is to compare the FINAL REPORT against the source EXECUTION RESULTS and identify any claims, numbers, or conclusions that may not be grounded in the provided data.
+
+    OBJECTIVE: Review the final report and list specific sections or excerpts that may be hallucinated (i.e., not supported by or inconsistent with the execution results). For each item, provide a short excerpt or section name, a risk level (Low, Medium, or High), and a brief reason.
+
+    ---
+    INPUT DATA:
+    1. USER QUERY:
+    {user_query}
+
+    2. TASK DESCRIPTIONS:
+    {task_descriptions}
+
+    3. EXECUTION RESULTS (raw source data from each task):
+    {execution_results}
+
+    4. FINAL REPORT (the document to check):
+    {final_report}
+    ---
+
+    INSTRUCTIONS:
+    1. Compare each substantive claim in the FINAL REPORT to the corresponding data in EXECUTION RESULTS.
+    2. Flag any statement that: adds information not present in the source, contradicts the source, or overstates/understates what the data shows.
+    3. For each potential hallucination, provide: section_or_excerpt (short identifying text), risk_level (Low | Medium | High), reason (why it may be hallucinated).
+    4. If the report is fully grounded in the source data, return an empty list.
+
+    STRICT CONSTRAINTS:
+    - Only flag items that are plausibly unsupported by the given execution results. Do not flag stylistic or formatting issues.
+    - Output must be a structured list of items with section_or_excerpt, risk_level, and reason.
+
+  expected_output: |
+    A structured output containing a list of hallucination_items. Each item has: section_or_excerpt (short text identifying the report section or quote), risk_level ("Low", "Medium", or "High"), reason (brief explanation). If no potential hallucinations are found, return an empty list.
